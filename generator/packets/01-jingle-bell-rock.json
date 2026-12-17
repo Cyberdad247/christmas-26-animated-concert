@@ -1,0 +1,490 @@
+{
+  "track": 1,
+  "title": "jingle bell rock",
+  "cover": false,
+  "act": 1,
+  "act_title": "Arrival",
+  "duration_s": 250.8,
+  "duration": "4:11",
+  "headline_cast": [
+    "resonance",
+    "breakout_boyz"
+  ],
+  "composition": "symmetry",
+  "audio": "01 - jingle bell rock.mp3",
+  "lyrics": "01-jingle-bell-rock.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 25.08,
+      "start_tc": "00:00:00",
+      "end_tc": "00:25:02",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 25.08,
+      "end_s": 80.26,
+      "start_tc": "00:25:02",
+      "end_tc": "01:20:06",
+      "start_frame": 602,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 80.26,
+      "end_s": 120.38,
+      "start_tc": "01:20:06",
+      "end_tc": "02:00:09",
+      "start_frame": 1926,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 120.38,
+      "end_s": 160.51,
+      "start_tc": "02:00:09",
+      "end_tc": "02:40:12",
+      "start_frame": 2889,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 160.51,
+      "end_s": 200.64,
+      "start_tc": "02:40:12",
+      "end_tc": "03:20:15",
+      "start_frame": 3852,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 200.64,
+      "end_s": 220.7,
+      "start_tc": "03:20:15",
+      "end_tc": "03:40:17",
+      "start_frame": 4815,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 220.7,
+      "end_s": 243.28,
+      "start_tc": "03:40:17",
+      "end_tc": "04:03:07",
+      "start_frame": 5297,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 243.28,
+      "end_s": 250.8,
+      "start_tc": "04:03:07",
+      "end_tc": "04:10:19",
+      "start_frame": 5839,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro",
+      "Gravelly Low Spoken - Chris",
+      "Deep Gutter-Soul Tenor - Sir Tayo",
+      "Velvet Male Baritone - Sir Jide",
+      "Tight live funk drums | warm B3 organ | clean guitar licks | punchy horn stabs",
+      "Velvet Male Baritone - Sir Jide",
+      "Soulful Funk Vocal - Sam",
+      "Pre-Chorus: Distortion & Falsetto Climb",
+      "Clean guitars switch to thick high-gain distortion | double-kick drum roll | soaring brass swell",
+      "Strained Rock Tenor - Alex & Falsetto - Sir Jide",
+      "Chorus: Full 7-Voice Holiday Clash",
+      "Full Resonance & Breakout Boyz Ensemble",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Fast Male Drill MC - Roger",
+      "Bridge: Bass Duel & Rock Ignition",
+      "Beat strips to elastic slap-bass solo, sliding 808 pulse, finger snaps, and B3 organ",
+      "Deep Gutter-Soul Tenor - Sir Tayo",
+      "Strained Rock Tenor - Alex",
+      "1-beat absolute silence — deafening brass & guitar chord",
+      "Chorus: Full 7-Voice Holiday Clash",
+      "Full Resonance & Breakout Boyz Ensemble",
+      "Outro",
+      "Distorted guitars drop to clean mathy EMO arpeggio, slap-bass groove, and crisp sleigh bells",
+      "Velvet Male Baritone - Sir Jide",
+      "Deep Gutter-Soul Tenor - Sir Tayo & Gravelly Spoken - Chris"
+    ],
+    "vocal_cues": [
+      "Gravelly Low Spoken - Chris",
+      "Deep Gutter-Soul Tenor - Sir Tayo",
+      "Velvet Male Baritone - Sir Jide",
+      "Tight live funk drums | warm B3 organ | clean guitar licks | punchy horn stabs",
+      "Velvet Male Baritone - Sir Jide",
+      "Soulful Funk Vocal - Sam",
+      "Clean guitars switch to thick high-gain distortion | double-kick drum roll | soaring brass swell",
+      "Strained Rock Tenor - Alex & Falsetto - Sir Jide",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Fast Male Drill MC - Roger",
+      "Beat strips to elastic slap-bass solo, sliding 808 pulse, finger snaps, and B3 organ",
+      "Deep Gutter-Soul Tenor - Sir Tayo",
+      "Strained Rock Tenor - Alex",
+      "1-beat absolute silence — deafening brass & guitar chord",
+      "Velvet Male Baritone - Sir Jide",
+      "Deep Gutter-Soul Tenor - Sir Tayo & Gravelly Spoken - Chris"
+    ],
+    "lyric_lines": 105
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Gravelly Low Spoken - Chris",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Tight live funk drums | warm B3 organ | clean guitar licks | punchy horn stabs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Soulful Funk Vocal - Sam",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Chorus: Distortion & Falsetto Climb",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Clean guitars switch to thick high-gain distortion | double-kick drum roll | soaring brass swell",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Strained Rock Tenor - Alex & Falsetto - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Full 7-Voice Holiday Clash",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Full Resonance & Breakout Boyz Ensemble",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Husky Mezzo-Soprano Rap - Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Fast Male Drill MC - Roger",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge: Bass Duel & Rock Ignition",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Beat strips to elastic slap-bass solo, sliding 808 pulse, finger snaps, and B3 organ",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Strained Rock Tenor - Alex",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "1-beat absolute silence — deafening brass & guitar chord",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Full 7-Voice Holiday Clash",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Full Resonance & Breakout Boyz Ensemble",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Outro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Distorted guitars drop to clean mathy EMO arpeggio, slap-bass groove, and crisp sleigh bells",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Gutter-Soul Tenor - Sir Tayo & Gravelly Spoken - Chris",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.32,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.68,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.219,
+          "y": 0.4,
+          "row": 1
+        },
+        {
+          "x": 0.781,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.32,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.68,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.219,
+          "y": 0.4,
+          "row": 1
+        },
+        {
+          "x": 0.781,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.32,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.68,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.219,
+          "y": 0.4,
+          "row": 1
+        },
+        {
+          "x": 0.781,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 7,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 7,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 7,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S0",
+    "runtime_s": 90,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 1 'jingle bell rock', Act 1, 4:11, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

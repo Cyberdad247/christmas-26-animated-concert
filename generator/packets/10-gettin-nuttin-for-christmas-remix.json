@@ -1,0 +1,368 @@
+{
+  "track": 10,
+  "title": "Gettin' Nuttin' For Christmas (Remix)",
+  "cover": true,
+  "act": 2,
+  "act_title": "Hearts",
+  "duration_s": 217.2,
+  "duration": "3:37",
+  "headline_cast": [
+    "mr_g"
+  ],
+  "composition": "asymmetry",
+  "audio": "10 - Gettin' Nuttin' For Christmas (Remix).mp3",
+  "lyrics": "10-Gettin-Nuttin-For-Christmas-Remix.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 21.72,
+      "start_tc": "00:00:00",
+      "end_tc": "00:21:17",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 21.72,
+      "end_s": 69.5,
+      "start_tc": "00:21:17",
+      "end_tc": "01:09:12",
+      "start_frame": 521,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 69.5,
+      "end_s": 104.26,
+      "start_tc": "01:09:12",
+      "end_tc": "01:44:06",
+      "start_frame": 1668,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 104.26,
+      "end_s": 139.01,
+      "start_tc": "01:44:06",
+      "end_tc": "02:19:00",
+      "start_frame": 2502,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 139.01,
+      "end_s": 173.76,
+      "start_tc": "02:19:00",
+      "end_tc": "02:53:18",
+      "start_frame": 3336,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 173.76,
+      "end_s": 191.14,
+      "start_tc": "02:53:18",
+      "end_tc": "03:11:03",
+      "start_frame": 4170,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 191.14,
+      "end_s": 210.68,
+      "start_tc": "03:11:03",
+      "end_tc": "03:30:16",
+      "start_frame": 4587,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 210.68,
+      "end_s": 217.2,
+      "start_tc": "03:30:16",
+      "end_tc": "03:37:05",
+      "start_frame": 5056,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Treehouse Roll Call",
+      "Walkie-talkie static click | sneaky pizzicato strings | low tuba stomp | icy sleigh bells | 808 swell",
+      "Bratty Kid Boy Vocal - Lil' Ricky",
+      "Gravelly Houston Baritone - Yung Gunna C.A.A.W.",
+      "Heavy handclap + sliding drill 808 slam!",
+      "Verse 1: Lil' Ricky & Maya \"Glitch\"",
+      "Bratty Kid Boy Vocal - Lil' Ricky",
+      "Sharp Kid Girl Vocal - Maya \"Glitch\"",
+      "Verse 2: The Sugar-Rush Twins & Chloe \"The Lookout\"",
+      "Comical tuba stabs | heavy 808 bounce | school-bell chime",
+      "Dual Kid Duo Chants - Sugar-Rush Twins",
+      "Sly Kid Girl Vocal - Chloe \"The Lookout\"",
+      "Massive sliding 808 sub-bass glides | low brass blasts | crisp handclaps | Kids Gang Chant",
+      "Kids Group Chant + Yung Gunna C.A.A.W.",
+      "Verse 3: Anti-Santa (Yung Gunna C.A.A.W.) — Approving the Crew",
+      "Heavy sliding 808 glides | elastic slap-bass | comical brass hits",
+      "Gravelly Houston Baritone - Yung Gunna C.A.A.W.",
+      "Bridge & Final Chorus: Chimney Heist Finale",
+      "Drums strip to tiptoe pizzicato strings & claps, then explode into final brass/808 drop",
+      "Kids Group Chant",
+      "1-beat silence — deafening brass fanfare + 808 drop!",
+      "Kids Group Chant + Yung Gunna C.A.A.W."
+    ],
+    "vocal_cues": [
+      "Walkie-talkie static click | sneaky pizzicato strings | low tuba stomp | icy sleigh bells | 808 swell",
+      "Bratty Kid Boy Vocal - Lil' Ricky",
+      "Gravelly Houston Baritone - Yung Gunna C.A.A.W.",
+      "Heavy handclap + sliding drill 808 slam!",
+      "Bratty Kid Boy Vocal - Lil' Ricky",
+      "Sharp Kid Girl Vocal - Maya \"Glitch\"",
+      "Comical tuba stabs | heavy 808 bounce | school-bell chime",
+      "Dual Kid Duo Chants - Sugar-Rush Twins",
+      "Sly Kid Girl Vocal - Chloe \"The Lookout\"",
+      "Massive sliding 808 sub-bass glides | low brass blasts | crisp handclaps | Kids Gang Chant",
+      "Kids Group Chant + Yung Gunna C.A.A.W.",
+      "Heavy sliding 808 glides | elastic slap-bass | comical brass hits",
+      "Gravelly Houston Baritone - Yung Gunna C.A.A.W.",
+      "Kids Group Chant",
+      "Kids Group Chant + Yung Gunna C.A.A.W."
+    ],
+    "lyric_lines": 111
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Treehouse Roll Call",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Walkie-talkie static click | sneaky pizzicato strings | low tuba stomp | icy sleigh bells | 808 swell",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bratty Kid Boy Vocal - Lil' Ricky",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Gravelly Houston Baritone - Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Heavy handclap + sliding drill 808 slam!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: Lil' Ricky & Maya \"Glitch\"",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Bratty Kid Boy Vocal - Lil' Ricky",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sharp Kid Girl Vocal - Maya \"Glitch\"",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: The Sugar-Rush Twins & Chloe \"The Lookout\"",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Comical tuba stabs | heavy 808 bounce | school-bell chime",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dual Kid Duo Chants - Sugar-Rush Twins",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sly Kid Girl Vocal - Chloe \"The Lookout\"",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Massive sliding 808 sub-bass glides | low brass blasts | crisp handclaps | Kids Gang Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Kids Group Chant + Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 3: Anti-Santa (Yung Gunna C.A.A.W.) — Approving the Crew",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Heavy sliding 808 glides | elastic slap-bass | comical brass hits",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Gravelly Houston Baritone - Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge & Final Chorus: Chimney Heist Finale",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Drums strip to tiptoe pizzicato strings & claps, then explode into final brass/808 drop",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Kids Group Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "1-beat silence — deafening brass fanfare + 808 drop!",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Kids Group Chant + Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S9",
+    "runtime_s": 50,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 10 'Gettin' Nuttin' For Christmas (Remix)', Act 2, 3:37, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

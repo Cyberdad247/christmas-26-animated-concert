@@ -1,0 +1,353 @@
+{
+  "track": 4,
+  "title": "mr.grinch",
+  "cover": false,
+  "act": 1,
+  "act_title": "Arrival",
+  "duration_s": 190.76,
+  "duration": "3:11",
+  "headline_cast": [
+    "mr_g"
+  ],
+  "composition": "asymmetry",
+  "audio": "04 - mr.grinch.mp3",
+  "lyrics": "04-mr-grinch.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 19.08,
+      "start_tc": "00:00:00",
+      "end_tc": "00:19:02",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 19.08,
+      "end_s": 61.04,
+      "start_tc": "00:19:02",
+      "end_tc": "01:01:01",
+      "start_frame": 458,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 61.04,
+      "end_s": 91.56,
+      "start_tc": "01:01:01",
+      "end_tc": "01:31:14",
+      "start_frame": 1465,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 91.56,
+      "end_s": 122.09,
+      "start_tc": "01:31:14",
+      "end_tc": "02:02:02",
+      "start_frame": 2198,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 122.09,
+      "end_s": 152.61,
+      "start_tc": "02:02:02",
+      "end_tc": "02:32:15",
+      "start_frame": 2930,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 152.61,
+      "end_s": 167.87,
+      "start_tc": "02:32:15",
+      "end_tc": "02:47:21",
+      "start_frame": 3663,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 167.87,
+      "end_s": 185.04,
+      "start_tc": "02:47:21",
+      "end_tc": "03:05:01",
+      "start_frame": 4029,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 185.04,
+      "end_s": 190.76,
+      "start_tc": "03:05:01",
+      "end_tc": "03:10:18",
+      "start_frame": 4441,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Orchestral Brass & Midwest Funk Ignition",
+      "Deep Narrator Baritone - Vizion Wealth",
+      "Talk-box synth whine — heavy trap handclap and drill hi-hat drop!",
+      "Verse 1: Vizion Wealth — The Narrator's Warning",
+      "Genre: Midwest Funk x Heavy 808 Trap | elastic slap-bass | low tuba counter-melody",
+      "Chorus: Vizion Wealth & Kids Gang Chant",
+      "Gully Trap-Drill x Midwest Funk Drop | heavy sliding 808s | talk-box lead | low brass blasts",
+      "Deep Narrator Baritone + Kids Crowd Chant",
+      "Verse 2: Yung Gunna C.A.A.W. — Mode: Grin & Ruckus",
+      "Beat shifts: stuttering drill hi-hats + heavy 808 glides + funky Rhodes chords",
+      "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "Deep Narrator Baritone - Vizion Wealth",
+      "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "Heartbeat 808 thump — heart grows three sizes — brass fanfare swells!",
+      "Chorus: Finale — Full Midwest Funk & Trap-Drill Celebration",
+      "Vizion Wealth, Yung Gunna C.A.A.W. & Kids Gang Chant",
+      "Outro",
+      "Beat strips to elastic Midwest slap-bass, talk-box synth fade, and crisp sleigh bells",
+      "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "Deep Narrator Baritone - Vizion Wealth"
+    ],
+    "vocal_cues": [
+      "Deep Narrator Baritone - Vizion Wealth",
+      "Genre: Midwest Funk x Heavy 808 Trap | elastic slap-bass | low tuba counter-melody",
+      "Deep Narrator Baritone + Kids Crowd Chant",
+      "Beat shifts: stuttering drill hi-hats + heavy 808 glides + funky Rhodes chords",
+      "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "Deep Narrator Baritone - Vizion Wealth",
+      "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "Heartbeat 808 thump — heart grows three sizes — brass fanfare swells!",
+      "Vizion Wealth, Yung Gunna C.A.A.W. & Kids Gang Chant",
+      "Beat strips to elastic Midwest slap-bass, talk-box synth fade, and crisp sleigh bells",
+      "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "Deep Narrator Baritone - Vizion Wealth"
+    ],
+    "lyric_lines": 104
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Orchestral Brass & Midwest Funk Ignition",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Deep Narrator Baritone - Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Talk-box synth whine — heavy trap handclap and drill hi-hat drop!",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Verse 1: Vizion Wealth — The Narrator's Warning",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Genre: Midwest Funk x Heavy 808 Trap | elastic slap-bass | low tuba counter-melody",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Vizion Wealth & Kids Gang Chant",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Gully Trap-Drill x Midwest Funk Drop | heavy sliding 808s | talk-box lead | low brass blasts",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Deep Narrator Baritone + Kids Crowd Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: Yung Gunna C.A.A.W. — Mode: Grin & Ruckus",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat shifts: stuttering drill hi-hats + heavy 808 glides + funky Rhodes chords",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Narrator Baritone - Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Heartbeat 808 thump — heart grows three sizes — brass fanfare swells!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Finale — Full Midwest Funk & Trap-Drill Celebration",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Vizion Wealth, Yung Gunna C.A.A.W. & Kids Gang Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Beat strips to elastic Midwest slap-bass, talk-box synth fade, and crisp sleigh bells",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Gravelly Southern Baritone - Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Narrator Baritone - Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S3",
+    "runtime_s": 50,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 4 'mr.grinch', Act 1, 3:11, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

@@ -1,0 +1,413 @@
+{
+  "track": 17,
+  "title": "most wonderful time",
+  "cover": false,
+  "act": 3,
+  "act_title": "The Long Night",
+  "duration_s": 241.6,
+  "duration": "4:02",
+  "headline_cast": [
+    "julian_sol",
+    "resonance"
+  ],
+  "composition": "symmetry",
+  "audio": "17 - most wonderful time.mp3",
+  "lyrics": "17-most-wonderful-time.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 24.16,
+      "start_tc": "00:00:00",
+      "end_tc": "00:24:04",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 24.16,
+      "end_s": 77.31,
+      "start_tc": "00:24:04",
+      "end_tc": "01:17:07",
+      "start_frame": 580,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 77.31,
+      "end_s": 115.97,
+      "start_tc": "01:17:07",
+      "end_tc": "01:55:23",
+      "start_frame": 1855,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 115.97,
+      "end_s": 154.62,
+      "start_tc": "01:55:23",
+      "end_tc": "02:34:15",
+      "start_frame": 2783,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 154.62,
+      "end_s": 193.28,
+      "start_tc": "02:34:15",
+      "end_tc": "03:13:07",
+      "start_frame": 3711,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 193.28,
+      "end_s": 212.61,
+      "start_tc": "03:13:07",
+      "end_tc": "03:32:15",
+      "start_frame": 4639,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 212.61,
+      "end_s": 234.35,
+      "start_tc": "03:32:15",
+      "end_tc": "03:54:08",
+      "start_frame": 5103,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 234.35,
+      "end_s": 241.6,
+      "start_tc": "03:54:08",
+      "end_tc": "04:01:14",
+      "start_frame": 5624,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Grand Hollywood Brass Fanfare & Sleigh Bell Ignition",
+      "Sir Julián Sol - Velvet Smoked-Guava Croon",
+      "Chorus 1: Most Radiant Season — Sir Julián Sol & Bell Choir",
+      "96 BPM 6/8 Orchestral Waltz x Sliding 808s | sweeping strings | crisp rimshots | choir bell echoes",
+      "Sir Julián Sol - Liquid-Gold Soul Croon Rising to Full Belt",
+      "Verse 1: The Breakout Boyz — 6/8 Triplet Holiday Bounce",
+      "Breakout Boyz MC 1 - Effortless 6/8 Triplet Cadence",
+      "Breakout Boyz MC 2 - Smooth Rhythmic Swing",
+      "Breakout Boyz MC 3 - Crisp Staccato Triplet Run",
+      "Chorus 2: Warmest Time Of The Year — Sir Julián Sol & Brass Swell",
+      "Full Big-Band Brass Stabs | sweeping strings | booming 6/8 808 glides | sparkling sleigh bells",
+      "Sir Julián Sol - Smooth Latin-Soul Belt -> Soaring Falsetto Lift",
+      "Bridge: Fireside Tales & Orchestral Brass Showdown",
+      "The Breakout Boyz - Synchronized Triplet Trade-Off",
+      "Instrumental Big-Band Orchestral Break & Key-Change Build",
+      "Final Chorus: Key-Change Climax — Peak Big-Band Gospel Overdrive",
+      "Sir Julián Sol & Full Gospel Choir",
+      "Sir Julián Sol - Glass-Shattering Sustained Falsetto Finale",
+      "Outro: Theatrical Big-Band Stinger",
+      "Crashing timpani | roaring major-7th brass chord | sparkling sleigh bells shimmer into silence",
+      "Sir Julián Sol & The Breakout Boyz"
+    ],
+    "vocal_cues": [
+      "Sir Julián Sol - Velvet Smoked-Guava Croon",
+      "96 BPM 6/8 Orchestral Waltz x Sliding 808s | sweeping strings | crisp rimshots | choir bell echoes",
+      "Sir Julián Sol - Liquid-Gold Soul Croon Rising to Full Belt",
+      "Full Big-Band Brass Stabs | sweeping strings | booming 6/8 808 glides | sparkling sleigh bells",
+      "Sir Julián Sol - Smooth Latin-Soul Belt -> Soaring Falsetto Lift",
+      "Sir Julián Sol & Full Gospel Choir",
+      "Sir Julián Sol - Glass-Shattering Sustained Falsetto Finale",
+      "Crashing timpani | roaring major-7th brass chord | sparkling sleigh bells shimmer into silence"
+    ],
+    "lyric_lines": 100
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Grand Hollywood Brass Fanfare & Sleigh Bell Ignition",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Velvet Smoked-Guava Croon",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus 1: Most Radiant Season — Sir Julián Sol & Bell Choir",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "96 BPM 6/8 Orchestral Waltz x Sliding 808s | sweeping strings | crisp rimshots | choir bell echoes",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Liquid-Gold Soul Croon Rising to Full Belt",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: The Breakout Boyz — 6/8 Triplet Holiday Bounce",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Breakout Boyz MC 1 - Effortless 6/8 Triplet Cadence",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakout Boyz MC 2 - Smooth Rhythmic Swing",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakout Boyz MC 3 - Crisp Staccato Triplet Run",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Chorus 2: Warmest Time Of The Year — Sir Julián Sol & Brass Swell",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Full Big-Band Brass Stabs | sweeping strings | booming 6/8 808 glides | sparkling sleigh bells",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Smooth Latin-Soul Belt -> Soaring Falsetto Lift",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge: Fireside Tales & Orchestral Brass Showdown",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "The Breakout Boyz - Synchronized Triplet Trade-Off",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Instrumental Big-Band Orchestral Break & Key-Change Build",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Final Chorus: Key-Change Climax — Peak Big-Band Gospel Overdrive",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol & Full Gospel Choir",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Glass-Shattering Sustained Falsetto Finale",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro: Theatrical Big-Band Stinger",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Crashing timpani | roaring major-7th brass chord | sparkling sleigh bells shimmer into silence",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol & The Breakout Boyz",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S16",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 17 'most wonderful time', Act 3, 4:02, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

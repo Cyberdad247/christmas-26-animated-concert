@@ -1,0 +1,387 @@
+{
+  "track": 7,
+  "title": "gilded winter",
+  "cover": false,
+  "act": 2,
+  "act_title": "Hearts",
+  "duration_s": 227.16,
+  "duration": "3:47",
+  "headline_cast": [
+    "julian_sol"
+  ],
+  "composition": "asymmetry",
+  "audio": "07 - gilded winter.mp3",
+  "lyrics": "07-gilded-winter.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 22.72,
+      "start_tc": "00:00:00",
+      "end_tc": "00:22:17",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 22.72,
+      "end_s": 72.69,
+      "start_tc": "00:22:17",
+      "end_tc": "01:12:17",
+      "start_frame": 545,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 72.69,
+      "end_s": 109.04,
+      "start_tc": "01:12:17",
+      "end_tc": "01:49:01",
+      "start_frame": 1745,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 109.04,
+      "end_s": 145.38,
+      "start_tc": "01:49:01",
+      "end_tc": "02:25:09",
+      "start_frame": 2617,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 145.38,
+      "end_s": 181.73,
+      "start_tc": "02:25:09",
+      "end_tc": "03:01:17",
+      "start_frame": 3489,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 181.73,
+      "end_s": 199.9,
+      "start_tc": "03:01:17",
+      "end_tc": "03:19:22",
+      "start_frame": 4361,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 199.9,
+      "end_s": 220.35,
+      "start_tc": "03:19:22",
+      "end_tc": "03:40:08",
+      "start_frame": 4798,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 220.35,
+      "end_s": 227.16,
+      "start_tc": "03:40:08",
+      "end_tc": "03:47:04",
+      "start_frame": 5288,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro",
+      "Warm vinyl hiss | Rhodes electric piano chords | subtle sleigh bells | elastic slap-bass riff",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Verse 1",
+      "Genre: Classic Motown Soul x Warm Funk | tight live drums | warm B3 organ swells",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Pre-Chorus",
+      "Lush 4-part male harmonies climbing | sleigh bells & crisp handclaps enter",
+      "Vocal: Sir Jide & Sir Tayo",
+      "Chorus",
+      "Genre: Anthemic P-Funk Holiday Soul with 808 Bounce | brass stabs | full stacked harmonies",
+      "Vocal: Full Resonance Trio",
+      "Verse 2",
+      "Beat shifts: crisp 808 sub-bass & sharp snare drop under slap-bass | high-energy pocket",
+      "Vocal: Husky Mezzo-Soprano Rap - Dame Ife",
+      "Bridge",
+      "Beat strips to elastic slap-bass solo, finger snaps, and warm B3 organ",
+      "Vocal: Deep Resonating Tenor - Sir Tayo",
+      "Chorus",
+      "Vocal: Full Resonance Trio",
+      "Outro",
+      "Extended funky groove fade | Rhodes chords | slap-bass improvisation | soft sleigh bells",
+      "Vocal: Sir Jide",
+      "Vocal: Sir Tayo"
+    ],
+    "vocal_cues": [
+      "Warm vinyl hiss | Rhodes electric piano chords | subtle sleigh bells | elastic slap-bass riff",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Genre: Classic Motown Soul x Warm Funk | tight live drums | warm B3 organ swells",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Lush 4-part male harmonies climbing | sleigh bells & crisp handclaps enter",
+      "Vocal: Sir Jide & Sir Tayo",
+      "Genre: Anthemic P-Funk Holiday Soul with 808 Bounce | brass stabs | full stacked harmonies",
+      "Vocal: Full Resonance Trio",
+      "Vocal: Husky Mezzo-Soprano Rap - Dame Ife",
+      "Beat strips to elastic slap-bass solo, finger snaps, and warm B3 organ",
+      "Vocal: Deep Resonating Tenor - Sir Tayo",
+      "Vocal: Full Resonance Trio",
+      "Extended funky groove fade | Rhodes chords | slap-bass improvisation | soft sleigh bells",
+      "Vocal: Sir Jide",
+      "Vocal: Sir Tayo"
+    ],
+    "lyric_lines": 91
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Warm vinyl hiss | Rhodes electric piano chords | subtle sleigh bells | elastic slap-bass riff",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Genre: Classic Motown Soul x Warm Funk | tight live drums | warm B3 organ swells",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Chorus",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Lush 4-part male harmonies climbing | sleigh bells & crisp handclaps enter",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Sir Jide & Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Genre: Anthemic P-Funk Holiday Soul with 808 Bounce | brass stabs | full stacked harmonies",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Full Resonance Trio",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat shifts: crisp 808 sub-bass & sharp snare drop under slap-bass | high-energy pocket",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Vocal: Husky Mezzo-Soprano Rap - Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Beat strips to elastic slap-bass solo, finger snaps, and warm B3 organ",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Deep Resonating Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Vocal: Full Resonance Trio",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Extended funky groove fade | Rhodes chords | slap-bass improvisation | soft sleigh bells",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S6",
+    "runtime_s": 120,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 7 'gilded winter', Act 2, 3:47, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

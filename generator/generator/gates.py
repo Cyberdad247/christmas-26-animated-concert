@@ -1,0 +1,48 @@
+"""Quality gates: a stage does not pass until its checks are green.
+Checks files, references, verified durations, packets, credit line."""
+import json
+from . import CREDIT
+from .catalog import ROOT, GEN_ROOT, SONGS, audio_path, lyrics_path, slug
+from .timing import all_timings
+from .tree import REFERENCES
+
+def run_gates() -> dict:
+    checks = []
+    def check(name, ok, detail=""):
+        checks.append({"check": name, "pass": bool(ok), "detail": detail})
+
+    t = all_timings()
+    check("23 audio files present + ffprobe durations",
+          len(t["songs"]) == 23 and all(s["duration_s"] > 60 for s in t["songs"].values()),
+          f"total {t['total']} ({t['total_seconds']}s)")
+    check("act totals computed", len(t["acts"]) == 4,
+          "; ".join(f"{a['title']} {a['duration']}" for a in t["acts"].values()))
+    check("23 lyrics files present",
+          all(lyrics_path(n).exists() for n, *_ in SONGS))
+    missing_refs = [r for r in REFERENCES if not (ROOT / "posters" / r).exists()]
+    check("locked cast references exist", not missing_refs,
+          f"missing: {missing_refs}" if missing_refs else f"{len(REFERENCES)} references")
+    manifest = GEN_ROOT / "manifest.json"
+    check("manifest.json built", manifest.exists())
+    if manifest.exists():
+        m = json.loads(manifest.read_text())
+        check("manifest branches = 23 songs", m["totals"]["songs"] == 23,
+              f"skits {m['totals']['skits']}, skit_seconds {m['totals']['skit_seconds']}")
+        check("manifest credit line", m["credit"] == CREDIT)
+    packets = sorted((GEN_ROOT / "packets").glob("*.json"))
+    check("23 packets generated", len(packets) == 23, f"found {len(packets)}")
+    bad = []
+    for n, title, *_ in SONGS:
+        p = GEN_ROOT / "packets" / f"{n:02d}-{slug(title)}.json"
+        if not p.exists():
+            bad.append(f"{n:02d} missing"); continue
+        d = json.loads(p.read_text())
+        if d["credit"] != CREDIT or len(d["anchors"]) != 3 or not d["beat_map"]:
+            bad.append(f"{n:02d} incomplete")
+    check("every packet: credit + 3 anchors + beat map", not bad, "; ".join(bad))
+    check("config files present",
+          (GEN_ROOT / "config" / "models.yaml").exists() and
+          (GEN_ROOT / "config" / "cast.yaml").exists())
+    passed = sum(c["pass"] for c in checks)
+    return {"passed": passed, "total": len(checks),
+            "all_pass": passed == len(checks), "checks": checks}

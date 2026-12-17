@@ -1,0 +1,340 @@
+{
+  "track": 20,
+  "title": "best for him",
+  "cover": false,
+  "act": 4,
+  "act_title": "Dawn",
+  "duration_s": 275.52,
+  "duration": "4:36",
+  "headline_cast": [
+    "vizion_wealth"
+  ],
+  "composition": "symmetry",
+  "audio": "20 - best for him.mp3",
+  "lyrics": "20-best-for-him.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 27.55,
+      "start_tc": "00:00:00",
+      "end_tc": "00:27:13",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 27.55,
+      "end_s": 88.17,
+      "start_tc": "00:27:13",
+      "end_tc": "01:28:04",
+      "start_frame": 661,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 88.17,
+      "end_s": 132.25,
+      "start_tc": "01:28:04",
+      "end_tc": "02:12:06",
+      "start_frame": 2116,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 132.25,
+      "end_s": 176.33,
+      "start_tc": "02:12:06",
+      "end_tc": "02:56:08",
+      "start_frame": 3174,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 176.33,
+      "end_s": 220.42,
+      "start_tc": "02:56:08",
+      "end_tc": "03:40:10",
+      "start_frame": 4232,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 220.42,
+      "end_s": 242.46,
+      "start_tc": "03:40:10",
+      "end_tc": "04:02:11",
+      "start_frame": 5290,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 242.46,
+      "end_s": 267.25,
+      "start_tc": "04:02:11",
+      "end_tc": "04:27:06",
+      "start_frame": 5819,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 267.25,
+      "end_s": 275.52,
+      "start_tc": "04:27:06",
+      "end_tc": "04:35:12",
+      "start_frame": 6414,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Sam - crisp live marching snare cadence: pa-rum-pum-pum-pum",
+      "Chris - close-mic center, slow audible inhale",
+      "Vizion Wealth - dry close-mic center, reverent poised tone",
+      "Hammond B3 swell + shaking tambourines + booming 808 & gospel choir slam!",
+      "Verse 1 | trap-gospel soul-drill | church grand piano | guitar left, weeping sax right",
+      "Roger - close-mic center, gritty heartfelt testimony with real breaths",
+      "Chris - deep resonant close-mic bass | warm sliding 808 center | swirling organ",
+      "Alex - soaring gospel-rock belt with natural phrasing",
+      "Vizion Wealth - CALM DOMINANCE GLIDE turning into humble reverence | dry close-mic center",
+      "Double-time marching snares circling stereo field & tambourines | PERCUSSIVE BARRAGE",
+      "Wide stereo guitars, roaring B3 organ & war toms | ESCALATION SPIRAL",
+      "Bridge | 360-Degree Sanctuary Praise Break — Drumline x Hammond B3 x Sax x Guitar",
+      "Breakdown | 15-second viral praise node | sub-bass & sanctuary stomp-claps only",
+      "Vizion Wealth, Breakout Boyz & 40-Voice Choir - call-and-response",
+      "1-beat absolute vacuum silence — audible collective inhale!",
+      "Alex, Vizion Wealth, Breakout Boyz & 40-Voice Gospel Choir"
+    ],
+    "vocal_cues": [
+      "Sam - crisp live marching snare cadence: pa-rum-pum-pum-pum",
+      "Chris - close-mic center, slow audible inhale",
+      "Vizion Wealth - dry close-mic center, reverent poised tone",
+      "Hammond B3 swell + shaking tambourines + booming 808 & gospel choir slam!",
+      "Roger - close-mic center, gritty heartfelt testimony with real breaths",
+      "Chris - deep resonant close-mic bass | warm sliding 808 center | swirling organ",
+      "Alex - soaring gospel-rock belt with natural phrasing",
+      "Vizion Wealth - CALM DOMINANCE GLIDE turning into humble reverence | dry close-mic center",
+      "Double-time marching snares circling stereo field & tambourines | PERCUSSIVE BARRAGE",
+      "Wide stereo guitars, roaring B3 organ & war toms | ESCALATION SPIRAL",
+      "1-beat absolute vacuum silence — audible collective inhale!"
+    ],
+    "lyric_lines": 96
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Sam - crisp live marching snare cadence: pa-rum-pum-pum-pum",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chris - close-mic center, slow audible inhale",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - dry close-mic center, reverent poised tone",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Hammond B3 swell + shaking tambourines + booming 808 & gospel choir slam!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1 | trap-gospel soul-drill | church grand piano | guitar left, weeping sax right",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Roger - close-mic center, gritty heartfelt testimony with real breaths",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chris - deep resonant close-mic bass | warm sliding 808 center | swirling organ",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Alex - soaring gospel-rock belt with natural phrasing",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - CALM DOMINANCE GLIDE turning into humble reverence | dry close-mic center",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Double-time marching snares circling stereo field & tambourines | PERCUSSIVE BARRAGE",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Wide stereo guitars, roaring B3 organ & war toms | ESCALATION SPIRAL",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge | 360-Degree Sanctuary Praise Break — Drumline x Hammond B3 x Sax x Guitar",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakdown | 15-second viral praise node | sub-bass & sanctuary stomp-claps only",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Vizion Wealth, Breakout Boyz & 40-Voice Choir - call-and-response",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "1-beat absolute vacuum silence — audible collective inhale!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Alex, Vizion Wealth, Breakout Boyz & 40-Voice Gospel Choir",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S19",
+    "runtime_s": 50,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 20 'best for him', Act 4, 4:36, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

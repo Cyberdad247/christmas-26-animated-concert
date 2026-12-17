@@ -1,0 +1,456 @@
+{
+  "track": 11,
+  "title": "Only You Under My Tree (Remix)",
+  "cover": true,
+  "act": 2,
+  "act_title": "Hearts",
+  "duration_s": 277.2,
+  "duration": "4:37",
+  "headline_cast": [
+    "tri"
+  ],
+  "composition": "symmetry",
+  "audio": "11 - Only You Under My Tree (Remix).mp3",
+  "lyrics": "11-Only-You-Under-My-Tree-Remix.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 27.72,
+      "start_tc": "00:00:00",
+      "end_tc": "00:27:17",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 27.72,
+      "end_s": 88.7,
+      "start_tc": "00:27:17",
+      "end_tc": "01:28:17",
+      "start_frame": 665,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 88.7,
+      "end_s": 133.06,
+      "start_tc": "01:28:17",
+      "end_tc": "02:13:01",
+      "start_frame": 2129,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 133.06,
+      "end_s": 177.41,
+      "start_tc": "02:13:01",
+      "end_tc": "02:57:10",
+      "start_frame": 3193,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 177.41,
+      "end_s": 221.76,
+      "start_tc": "02:57:10",
+      "end_tc": "03:41:18",
+      "start_frame": 4258,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 221.76,
+      "end_s": 243.94,
+      "start_tc": "03:41:18",
+      "end_tc": "04:03:22",
+      "start_frame": 5322,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 243.94,
+      "end_s": 268.88,
+      "start_tc": "04:03:22",
+      "end_tc": "04:28:21",
+      "start_frame": 5854,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 268.88,
+      "end_s": 277.2,
+      "start_tc": "04:28:21",
+      "end_tc": "04:37:05",
+      "start_frame": 6453,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Chimes & Soulful Soprano Rubato",
+      "Sparkling tubular chimes | warm grand piano chords | soft sleigh bell shimmer | no drums",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Sultry Alto Harmony - TRI Vocal 2",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "1-beat silence — explosive Motown tambourine, sleigh bells, and 150 BPM drum & 808 drop!",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Sultry Alto Harmony - TRI Vocal 2",
+      "Pre-Chorus: 3-Part Gospel-R&B Lift",
+      "Chimes swell | live brass stabs | tambourine & snare build",
+      "Full TRI 3-Part Harmony",
+      "Chorus: Only You Under My Tree — Full Stadium Drop",
+      "Euphoric 1990s R&B Pop x 2026 Trap-Soul Drop | heavy sliding 808s | tubular bells | brass fanfare",
+      "Full TRI 3-Part Harmony",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Dance Break: Queens' Holiday Step — 16-Bar Club Breakdown",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "Sultry Alto & Choir Chant",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Drums strip to grand piano, finger snaps, sleigh bells, and warm 3-part gospel harmonies",
+      "TRI Vocal 1 & TRI Vocal 2",
+      "Soprano executes a soaring, crystal-clear whistle-note run — 1-beat silence!",
+      "Chorus: Final Celebration Drop",
+      "Peak Final Drop | full brass section | tubular bells | sliding 808s | stacked 3-part harmonies",
+      "Full TRI 3-Part Harmony",
+      "Outro",
+      "Instruments drop to tubular chimes, sleigh bells, and soft piano",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Dame Ife"
+    ],
+    "vocal_cues": [
+      "Sparkling tubular chimes | warm grand piano chords | soft sleigh bell shimmer | no drums",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Sultry Alto Harmony - TRI Vocal 2",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Sultry Alto Harmony - TRI Vocal 2",
+      "Chimes swell | live brass stabs | tambourine & snare build",
+      "Full TRI 3-Part Harmony",
+      "Full TRI 3-Part Harmony",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "Sultry Alto & Choir Chant",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Drums strip to grand piano, finger snaps, sleigh bells, and warm 3-part gospel harmonies",
+      "TRI Vocal 1 & TRI Vocal 2",
+      "Soprano executes a soaring, crystal-clear whistle-note run — 1-beat silence!",
+      "Full TRI 3-Part Harmony",
+      "Soaring Soprano Lead - TRI Vocal 1",
+      "Dame Ife"
+    ],
+    "lyric_lines": 110
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Chimes & Soulful Soprano Rubato",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sparkling tubular chimes | warm grand piano chords | soft sleigh bell shimmer | no drums",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Soaring Soprano Lead - TRI Vocal 1",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sultry Alto Harmony - TRI Vocal 2",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife - Husky Mezzo-Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "1-beat silence — explosive Motown tambourine, sleigh bells, and 150 BPM drum & 808 drop!",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Soaring Soprano Lead - TRI Vocal 1",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sultry Alto Harmony - TRI Vocal 2",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Chorus: 3-Part Gospel-R&B Lift",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Chimes swell | live brass stabs | tambourine & snare build",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Full TRI 3-Part Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Only You Under My Tree — Full Stadium Drop",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Euphoric 1990s R&B Pop x 2026 Trap-Soul Drop | heavy sliding 808s | tubular bells | brass fanfare",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Full TRI 3-Part Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Husky Mezzo-Soprano Rap - Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dance Break: Queens' Holiday Step — 16-Bar Club Breakdown",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Dame Ife - Husky Mezzo-Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sultry Alto & Choir Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Soaring Soprano Lead - TRI Vocal 1",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Drums strip to grand piano, finger snaps, sleigh bells, and warm 3-part gospel harmonies",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Vocal 1 & TRI Vocal 2",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Soprano executes a soaring, crystal-clear whistle-note run — 1-beat silence!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Final Celebration Drop",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Peak Final Drop | full brass section | tubular bells | sliding 808s | stacked 3-part harmonies",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Full TRI 3-Part Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Instruments drop to tubular chimes, sleigh bells, and soft piano",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Soaring Soprano Lead - TRI Vocal 1",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S10",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 11 'Only You Under My Tree (Remix)', Act 2, 4:37, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

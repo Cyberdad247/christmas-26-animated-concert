@@ -1,0 +1,710 @@
+{
+  "title": "Christmas 26 — Animated Concert",
+  "spine": "dreams don't come true… visions do",
+  "credit": "Made by Invisioned Marketing Inc.",
+  "roots": {
+    "cast_config": "generator/config/cast.yaml",
+    "references": [
+      "posters/tri-reference.webp",
+      "posters/mr-g-reference.webp",
+      "posters/julian-sol-reference.webp",
+      "posters/vizion-wealth-reference.webp",
+      "posters/breakout-boyz-reference.jpg",
+      "posters/rudolph-style-reference.webp"
+    ],
+    "design_docs": [
+      "CONCERT-DESIGN.md",
+      "animation-concepts.md",
+      "LIVING-GENERATOR.md",
+      "generator/ARCHITECTURE.md"
+    ],
+    "notebook": "Christmas 26 — Animated Concert (NotebookLM, living mirror)"
+  },
+  "trunk": {
+    "bookends": {
+      "opening": "cinematic realistic cast entrances -> transform into Vizionville (~2:00)",
+      "finale": "bows in realistic hall + credits wrap (~2:30)"
+    },
+    "acts": [
+      {
+        "n": 1,
+        "title": "Arrival",
+        "tracks": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "function": "The town assembles; Gold Tree lit.",
+        "music_seconds": 1544.24,
+        "music": "25:44"
+      },
+      {
+        "n": 2,
+        "title": "Hearts",
+        "tracks": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "function": "Indoors: warmth, outsider leads, queens' love songs, heartbreak-and-healing.",
+        "music_seconds": 1443.52,
+        "music": "24:04"
+      },
+      {
+        "n": 3,
+        "title": "The Long Night",
+        "tracks": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "function": "Midnight ball, the still center (15), the rebuild.",
+        "music_seconds": 1188.16,
+        "music": "19:48"
+      },
+      {
+        "n": 4,
+        "title": "Dawn",
+        "tracks": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23
+        ],
+        "function": "Generosity at sunrise, wonder, faith, homecoming. Every chair filled.",
+        "music_seconds": 1531.4,
+        "music": "25:31"
+      }
+    ]
+  },
+  "branches": [
+    {
+      "n": 1,
+      "title": "jingle bell rock",
+      "slug": "jingle-bell-rock",
+      "cover": false,
+      "act": 1,
+      "headline_cast": [
+        "resonance",
+        "breakout_boyz"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/01 - jingle bell rock.mp3",
+      "lyrics": "lyrics/01-jingle-bell-rock.txt",
+      "duration_s": 250.8,
+      "duration": "4:11",
+      "leaves": {
+        "skit_before": "S0",
+        "skit_runtime_s": 90,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/01-jingle-bell-rock.mp4",
+        "packet": "generator/packets/01-jingle-bell-rock.json"
+      }
+    },
+    {
+      "n": 2,
+      "title": "silver",
+      "slug": "silver",
+      "cover": false,
+      "act": 1,
+      "headline_cast": [
+        "julian_sol"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/02 - silver.mp3",
+      "lyrics": "lyrics/02-silver.txt",
+      "duration_s": 322.4,
+      "duration": "5:22",
+      "leaves": {
+        "skit_before": "S1",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/02-silver.mp4",
+        "packet": "generator/packets/02-silver.json"
+      }
+    },
+    {
+      "n": 3,
+      "title": "coming to town",
+      "slug": "coming-to-town",
+      "cover": false,
+      "act": 1,
+      "headline_cast": [
+        "resonance"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/03 - coming to town.mp3",
+      "lyrics": "lyrics/03-coming-to-town.txt",
+      "duration_s": 261.56,
+      "duration": "4:22",
+      "leaves": {
+        "skit_before": "S2",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/03-coming-to-town.mp4",
+        "packet": "generator/packets/03-coming-to-town.json"
+      }
+    },
+    {
+      "n": 4,
+      "title": "mr.grinch",
+      "slug": "mr-grinch",
+      "cover": false,
+      "act": 1,
+      "headline_cast": [
+        "mr_g"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/04 - mr.grinch.mp3",
+      "lyrics": "lyrics/04-mr-grinch.txt",
+      "duration_s": 190.76,
+      "duration": "3:11",
+      "leaves": {
+        "skit_before": "S3",
+        "skit_runtime_s": 50,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/04-mr-grinch.mp4",
+        "packet": "generator/packets/04-mr-grinch.json"
+      }
+    },
+    {
+      "n": 5,
+      "title": "Santa Claus",
+      "slug": "santa-claus",
+      "cover": false,
+      "act": 1,
+      "headline_cast": [
+        "resonance",
+        "tri"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/05 - Santa Claus.mp3",
+      "lyrics": "lyrics/05-Santa-Claus.txt",
+      "duration_s": 263.16,
+      "duration": "4:23",
+      "leaves": {
+        "skit_before": "S4",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/05-santa-claus.mp4",
+        "packet": "generator/packets/05-santa-claus.json"
+      }
+    },
+    {
+      "n": 6,
+      "title": "jingle bells",
+      "slug": "jingle-bells",
+      "cover": false,
+      "act": 1,
+      "headline_cast": [
+        "breakout_boyz",
+        "resonance"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/06 - jingle bells.mp3",
+      "lyrics": "lyrics/06-jingle-bells.txt",
+      "duration_s": 255.56,
+      "duration": "4:16",
+      "leaves": {
+        "skit_before": "S5",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/06-jingle-bells.mp4",
+        "packet": "generator/packets/06-jingle-bells.json"
+      }
+    },
+    {
+      "n": 7,
+      "title": "gilded winter",
+      "slug": "gilded-winter",
+      "cover": false,
+      "act": 2,
+      "headline_cast": [
+        "julian_sol"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/07 - gilded winter.mp3",
+      "lyrics": "lyrics/07-gilded-winter.txt",
+      "duration_s": 227.16,
+      "duration": "3:47",
+      "leaves": {
+        "skit_before": "S6",
+        "skit_runtime_s": 120,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/07-gilded-winter.mp4",
+        "packet": "generator/packets/07-gilded-winter.json"
+      }
+    },
+    {
+      "n": 8,
+      "title": "Rudolph red nose",
+      "slug": "rudolph-red-nose",
+      "cover": false,
+      "act": 2,
+      "headline_cast": [
+        "resonance"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/08 - Rudolph red nose.mp3",
+      "lyrics": "lyrics/08-Rudolph-red-nose.txt",
+      "duration_s": 221.0,
+      "duration": "3:41",
+      "leaves": {
+        "skit_before": "S7",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/08-rudolph-red-nose.mp4",
+        "packet": "generator/packets/08-rudolph-red-nose.json"
+      }
+    },
+    {
+      "n": 9,
+      "title": "Only You Under My Tree",
+      "slug": "only-you-under-my-tree",
+      "cover": false,
+      "act": 2,
+      "headline_cast": [
+        "tri"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/09 - Only You Under My Tree.mp3",
+      "lyrics": "lyrics/09-Only-You-Under-My-Tree.txt",
+      "duration_s": 232.36,
+      "duration": "3:52",
+      "leaves": {
+        "skit_before": "S8",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/09-only-you-under-my-tree.mp4",
+        "packet": "generator/packets/09-only-you-under-my-tree.json"
+      }
+    },
+    {
+      "n": 10,
+      "title": "Gettin' Nuttin' For Christmas (Remix)",
+      "slug": "gettin-nuttin-for-christmas-remix",
+      "cover": true,
+      "act": 2,
+      "headline_cast": [
+        "mr_g"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/10 - Gettin' Nuttin' For Christmas (Remix).mp3",
+      "lyrics": "lyrics/10-Gettin-Nuttin-For-Christmas-Remix.txt",
+      "duration_s": 217.2,
+      "duration": "3:37",
+      "leaves": {
+        "skit_before": "S9",
+        "skit_runtime_s": 50,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/10-gettin-nuttin-for-christmas-remix.mp4",
+        "packet": "generator/packets/10-gettin-nuttin-for-christmas-remix.json"
+      }
+    },
+    {
+      "n": 11,
+      "title": "Only You Under My Tree (Remix)",
+      "slug": "only-you-under-my-tree-remix",
+      "cover": true,
+      "act": 2,
+      "headline_cast": [
+        "tri"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/11 - Only You Under My Tree (Remix).mp3",
+      "lyrics": "lyrics/11-Only-You-Under-My-Tree-Remix.txt",
+      "duration_s": 277.2,
+      "duration": "4:37",
+      "leaves": {
+        "skit_before": "S10",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/11-only-you-under-my-tree-remix.mp4",
+        "packet": "generator/packets/11-only-you-under-my-tree-remix.json"
+      }
+    },
+    {
+      "n": 12,
+      "title": "Last December",
+      "slug": "last-december",
+      "cover": false,
+      "act": 2,
+      "headline_cast": [
+        "breakout_boyz",
+        "tri"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/12 - Last December.mp3",
+      "lyrics": "lyrics/12-Last-December.txt",
+      "duration_s": 268.6,
+      "duration": "4:29",
+      "leaves": {
+        "skit_before": "S11",
+        "skit_runtime_s": 50,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/12-last-december.mp4",
+        "packet": "generator/packets/12-last-december.json"
+      }
+    },
+    {
+      "n": 13,
+      "title": "last Christmas",
+      "slug": "last-christmas",
+      "cover": false,
+      "act": 3,
+      "headline_cast": [
+        "tri",
+        "mr_g"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/13 - last Christmas.mp3",
+      "lyrics": "lyrics/13-last-Christmas.txt",
+      "duration_s": 210.0,
+      "duration": "3:30",
+      "leaves": {
+        "skit_before": "S12",
+        "skit_runtime_s": 120,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/13-last-christmas.mp4",
+        "packet": "generator/packets/13-last-christmas.json"
+      }
+    },
+    {
+      "n": 14,
+      "title": "North Pole Bounce (Remix)",
+      "slug": "north-pole-bounce-remix",
+      "cover": true,
+      "act": 3,
+      "headline_cast": [
+        "mr_g",
+        "breakout_boyz"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/14 - North Pole Bounce (Remix).mp3",
+      "lyrics": "lyrics/14-North-Pole-Bounce-Remix.txt",
+      "duration_s": 208.64,
+      "duration": "3:29",
+      "leaves": {
+        "skit_before": "S13",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/14-north-pole-bounce-remix.mp4",
+        "packet": "generator/packets/14-north-pole-bounce-remix.json"
+      }
+    },
+    {
+      "n": 15,
+      "title": "alone December",
+      "slug": "alone-december",
+      "cover": false,
+      "act": 3,
+      "headline_cast": [
+        "julian_sol"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/15 - alone December.mp3",
+      "lyrics": "lyrics/15-alone-December.txt",
+      "duration_s": 300.76,
+      "duration": "5:01",
+      "leaves": {
+        "skit_before": "S14",
+        "skit_runtime_s": 50,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/15-alone-december.mp4",
+        "packet": "generator/packets/15-alone-december.json"
+      }
+    },
+    {
+      "n": 16,
+      "title": "Dancing around the tree",
+      "slug": "dancing-around-the-tree",
+      "cover": false,
+      "act": 3,
+      "headline_cast": [
+        "julian_sol",
+        "breakout_boyz"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/16 - Dancing around the tree.mp3",
+      "lyrics": "lyrics/16-Dancing-around-the-tree.txt",
+      "duration_s": 227.16,
+      "duration": "3:47",
+      "leaves": {
+        "skit_before": "S15",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/16-dancing-around-the-tree.mp4",
+        "packet": "generator/packets/16-dancing-around-the-tree.json"
+      }
+    },
+    {
+      "n": 17,
+      "title": "most wonderful time",
+      "slug": "most-wonderful-time",
+      "cover": false,
+      "act": 3,
+      "headline_cast": [
+        "julian_sol",
+        "resonance"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/17 - most wonderful time.mp3",
+      "lyrics": "lyrics/17-most-wonderful-time.txt",
+      "duration_s": 241.6,
+      "duration": "4:02",
+      "leaves": {
+        "skit_before": "S16",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/17-most-wonderful-time.mp4",
+        "packet": "generator/packets/17-most-wonderful-time.json"
+      }
+    },
+    {
+      "n": 18,
+      "title": "Joy to the World",
+      "slug": "joy-to-the-world",
+      "cover": false,
+      "act": 4,
+      "headline_cast": [
+        "mr_g",
+        "tri",
+        "julian_sol"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/18 - Joy to the World.mp3",
+      "lyrics": "lyrics/18-Joy-to-the-World.txt",
+      "duration_s": 306.0,
+      "duration": "5:06",
+      "leaves": {
+        "skit_before": "S17",
+        "skit_runtime_s": 150,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/18-joy-to-the-world.mp4",
+        "packet": "generator/packets/18-joy-to-the-world.json"
+      }
+    },
+    {
+      "n": 19,
+      "title": "what's this",
+      "slug": "what-s-this",
+      "cover": false,
+      "act": 4,
+      "headline_cast": [
+        "julian_sol"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/19 - what's this.mp3",
+      "lyrics": "lyrics/19-what-s-this.txt",
+      "duration_s": 220.8,
+      "duration": "3:41",
+      "leaves": {
+        "skit_before": "S18",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/19-what-s-this.mp4",
+        "packet": "generator/packets/19-what-s-this.json"
+      }
+    },
+    {
+      "n": 20,
+      "title": "best for him",
+      "slug": "best-for-him",
+      "cover": false,
+      "act": 4,
+      "headline_cast": [
+        "vizion_wealth"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/20 - best for him.mp3",
+      "lyrics": "lyrics/20-best-for-him.txt",
+      "duration_s": 275.52,
+      "duration": "4:36",
+      "leaves": {
+        "skit_before": "S19",
+        "skit_runtime_s": 50,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/20-best-for-him.mp4",
+        "packet": "generator/packets/20-best-for-him.json"
+      }
+    },
+    {
+      "n": 21,
+      "title": "best 4 him prt.2 (Remix)",
+      "slug": "best-4-him-prt-2-remix",
+      "cover": true,
+      "act": 4,
+      "headline_cast": [
+        "vizion_wealth",
+        "resonance"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/21 - best 4 him prt.2 (Remix).mp3",
+      "lyrics": "lyrics/21-best-4-him-prt-2-Remix.txt",
+      "duration_s": 246.76,
+      "duration": "4:07",
+      "leaves": {
+        "skit_before": "S20",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/21-best-4-him-prt-2-remix.mp4",
+        "packet": "generator/packets/21-best-4-him-prt-2-remix.json"
+      }
+    },
+    {
+      "n": 22,
+      "title": "let it falll",
+      "slug": "let-it-falll",
+      "cover": false,
+      "act": 4,
+      "headline_cast": [
+        "julian_sol"
+      ],
+      "composition": "asymmetry",
+      "audio": "audio/22 - let it falll.mp3",
+      "lyrics": "lyrics/22-let-it-falll.txt",
+      "duration_s": 249.12,
+      "duration": "4:09",
+      "leaves": {
+        "skit_before": "S21",
+        "skit_runtime_s": 40,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/22-let-it-falll.mp4",
+        "packet": "generator/packets/22-let-it-falll.json"
+      }
+    },
+    {
+      "n": 23,
+      "title": "please get here",
+      "slug": "please-get-here",
+      "cover": false,
+      "act": 4,
+      "headline_cast": [
+        "resonance",
+        "vizion_wealth"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/23 - please get here.mp3",
+      "lyrics": "lyrics/23-please-get-here.txt",
+      "duration_s": 233.2,
+      "duration": "3:53",
+      "leaves": {
+        "skit_before": "S22",
+        "skit_runtime_s": 50,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/23-please-get-here.mp4",
+        "packet": "generator/packets/23-please-get-here.json"
+      }
+    }
+  ],
+  "totals": {
+    "songs": 23,
+    "music_seconds": 5707.32,
+    "music": "95:07",
+    "skits": 24,
+    "skit_seconds": 1420,
+    "film_estimate": "music + skits + bookends (~2:03)"
+  }
+}

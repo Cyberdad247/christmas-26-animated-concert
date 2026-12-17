@@ -1,0 +1,443 @@
+{
+  "track": 19,
+  "title": "what's this",
+  "cover": false,
+  "act": 4,
+  "act_title": "Dawn",
+  "duration_s": 220.8,
+  "duration": "3:41",
+  "headline_cast": [
+    "julian_sol"
+  ],
+  "composition": "asymmetry",
+  "audio": "19 - what's this.mp3",
+  "lyrics": "19-what-s-this.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 22.08,
+      "start_tc": "00:00:00",
+      "end_tc": "00:22:02",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 22.08,
+      "end_s": 70.66,
+      "start_tc": "00:22:02",
+      "end_tc": "01:10:16",
+      "start_frame": 530,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 70.66,
+      "end_s": 105.98,
+      "start_tc": "01:10:16",
+      "end_tc": "01:46:00",
+      "start_frame": 1696,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 105.98,
+      "end_s": 141.31,
+      "start_tc": "01:46:00",
+      "end_tc": "02:21:07",
+      "start_frame": 2544,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 141.31,
+      "end_s": 176.64,
+      "start_tc": "02:21:07",
+      "end_tc": "02:56:15",
+      "start_frame": 3391,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 176.64,
+      "end_s": 194.3,
+      "start_tc": "02:56:15",
+      "end_tc": "03:14:07",
+      "start_frame": 4239,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 194.3,
+      "end_s": 214.18,
+      "start_tc": "03:14:07",
+      "end_tc": "03:34:04",
+      "start_frame": 4663,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 214.18,
+      "end_s": 220.8,
+      "start_tc": "03:34:04",
+      "end_tc": "03:40:19",
+      "start_frame": 5140,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Magic Snow-Globe Portal & Toy-Train Whistle",
+      "Sir Julián Sol - Wide-Eyed Theatrical Whisper",
+      "Kids' Choir - Excited Giggles & Cheers",
+      "Bouncy funk-hop drums + sleigh bells + bright brass hit jump right in!",
+      "Chorus: What Is This Magic?! — Sir Julián Sol & Kids' Choir",
+      "Sir Julián Sol - Playful Fast Theatrical Patter",
+      "Kids' Choir - Joyful Call-and-Response",
+      "Sir Julián Sol - Soaring Joyful Lift",
+      "Verse 1: The Breakout Boyz — Snowball & Toy-Shop Bounce",
+      "Breakout Boyz MC 1 - Playful Crisp Cadence",
+      "Breakout Boyz MC 2 - Energetic Rhythmic Bounce",
+      "Breakout Boyz MC 3 - Fast Fun Patter",
+      "Chorus: What Is This Magic?! — Full Dance-Party Stack",
+      "Explosive Bright Groove | brass fanfare | sleigh bells | bouncy bass | cheering kids' choir",
+      "Sir Julián Sol - Playful Fast Theatrical Patter",
+      "Kids' Choir - Joyful Call-and-Response",
+      "Sir Julián Sol - Soaring Joyful Lift",
+      "Verse 2: Sir Julián Sol — Glowing Lights & Cozy Stories",
+      "Playful marching woodwinds | celesta sparkles | snapping handclaps | bouncing upright bass",
+      "Sir Julián Sol - Expressive Animated Storytelling",
+      "Bridge: Cozy Dreamland & Baking Magic",
+      "Beat softens to twinkling celesta lullaby chords, gentle sleigh bells, and soft tiptoe pizzicato strings",
+      "Sir Julián Sol - Warm Gentle Croon",
+      "Tempo Accelerates — Snare Roll & Toy-Train Whistle Build!",
+      "Breakout Boyz & Sir Julián Sol - Rising Excitement",
+      "Dance Break: Kids' Interactive North Pole Stomp!",
+      "8-Bar Super-Fun Kids' Dance Groove | heavy clean funk-hop claps | brass stabs | toy-shop whistles",
+      "The Breakout Boyz & Kids' Choir",
+      "Key Modulates UP to D Major — Grand Parade Explosion!",
+      "Final Chorus: Grand Parade Finale — Full Cast & Choir",
+      "Sir Julián Sol, The Breakout Boyz & Full Kids' Choir",
+      "Outro: Toy-Train Whistle & Sparkling Chime Finish",
+      "Bouncy brass stinger | playful flute run | toy-train whistle TOOT-TOOT! | sparkling celesta chime",
+      "Sir Julián Sol & Kids' Choir"
+    ],
+    "vocal_cues": [
+      "Sir Julián Sol - Wide-Eyed Theatrical Whisper",
+      "Kids' Choir - Excited Giggles & Cheers",
+      "Bouncy funk-hop drums + sleigh bells + bright brass hit jump right in!",
+      "Sir Julián Sol - Playful Fast Theatrical Patter",
+      "Kids' Choir - Joyful Call-and-Response",
+      "Sir Julián Sol - Soaring Joyful Lift",
+      "Explosive Bright Groove | brass fanfare | sleigh bells | bouncy bass | cheering kids' choir",
+      "Sir Julián Sol - Playful Fast Theatrical Patter",
+      "Kids' Choir - Joyful Call-and-Response",
+      "Sir Julián Sol - Soaring Joyful Lift",
+      "Playful marching woodwinds | celesta sparkles | snapping handclaps | bouncing upright bass",
+      "Beat softens to twinkling celesta lullaby chords, gentle sleigh bells, and soft tiptoe pizzicato strings",
+      "Sir Julián Sol - Warm Gentle Croon",
+      "Tempo Accelerates — Snare Roll & Toy-Train Whistle Build!",
+      "8-Bar Super-Fun Kids' Dance Groove | heavy clean funk-hop claps | brass stabs | toy-shop whistles",
+      "Key Modulates UP to D Major — Grand Parade Explosion!",
+      "Bouncy brass stinger | playful flute run | toy-train whistle TOOT-TOOT! | sparkling celesta chime",
+      "Sir Julián Sol & Kids' Choir"
+    ],
+    "lyric_lines": 119
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Magic Snow-Globe Portal & Toy-Train Whistle",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Wide-Eyed Theatrical Whisper",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Kids' Choir - Excited Giggles & Cheers",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bouncy funk-hop drums + sleigh bells + bright brass hit jump right in!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: What Is This Magic?! — Sir Julián Sol & Kids' Choir",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol - Playful Fast Theatrical Patter",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Kids' Choir - Joyful Call-and-Response",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Soaring Joyful Lift",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: The Breakout Boyz — Snowball & Toy-Shop Bounce",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Breakout Boyz MC 1 - Playful Crisp Cadence",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakout Boyz MC 2 - Energetic Rhythmic Bounce",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakout Boyz MC 3 - Fast Fun Patter",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Chorus: What Is This Magic?! — Full Dance-Party Stack",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Explosive Bright Groove | brass fanfare | sleigh bells | bouncy bass | cheering kids' choir",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Playful Fast Theatrical Patter",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Kids' Choir - Joyful Call-and-Response",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Soaring Joyful Lift",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: Sir Julián Sol — Glowing Lights & Cozy Stories",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Playful marching woodwinds | celesta sparkles | snapping handclaps | bouncing upright bass",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Expressive Animated Storytelling",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Bridge: Cozy Dreamland & Baking Magic",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Beat softens to twinkling celesta lullaby chords, gentle sleigh bells, and soft tiptoe pizzicato strings",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Warm Gentle Croon",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Tempo Accelerates — Snare Roll & Toy-Train Whistle Build!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Breakout Boyz & Sir Julián Sol - Rising Excitement",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Dance Break: Kids' Interactive North Pole Stomp!",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "8-Bar Super-Fun Kids' Dance Groove | heavy clean funk-hop claps | brass stabs | toy-shop whistles",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "The Breakout Boyz & Kids' Choir",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Key Modulates UP to D Major — Grand Parade Explosion!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Final Chorus: Grand Parade Finale — Full Cast & Choir",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol, The Breakout Boyz & Full Kids' Choir",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Outro: Toy-Train Whistle & Sparkling Chime Finish",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Bouncy brass stinger | playful flute run | toy-train whistle TOOT-TOOT! | sparkling celesta chime",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol & Kids' Choir",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S18",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 19 'what's this', Act 4, 3:41, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

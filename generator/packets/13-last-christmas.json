@@ -1,0 +1,472 @@
+{
+  "track": 13,
+  "title": "last Christmas",
+  "cover": false,
+  "act": 3,
+  "act_title": "The Long Night",
+  "duration_s": 210.0,
+  "duration": "3:30",
+  "headline_cast": [
+    "tri",
+    "mr_g"
+  ],
+  "composition": "symmetry",
+  "audio": "13 - last Christmas.mp3",
+  "lyrics": "13-last-Christmas.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 21.0,
+      "start_tc": "00:00:00",
+      "end_tc": "00:21:00",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 21.0,
+      "end_s": 67.2,
+      "start_tc": "00:21:00",
+      "end_tc": "01:07:05",
+      "start_frame": 504,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 67.2,
+      "end_s": 100.8,
+      "start_tc": "01:07:05",
+      "end_tc": "01:40:19",
+      "start_frame": 1613,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 100.8,
+      "end_s": 134.4,
+      "start_tc": "01:40:19",
+      "end_tc": "02:14:10",
+      "start_frame": 2419,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 134.4,
+      "end_s": 168.0,
+      "start_tc": "02:14:10",
+      "end_tc": "02:48:00",
+      "start_frame": 3226,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 168.0,
+      "end_s": 184.8,
+      "start_tc": "02:48:00",
+      "end_tc": "03:04:19",
+      "start_frame": 4032,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 184.8,
+      "end_s": 203.7,
+      "start_tc": "03:04:19",
+      "end_tc": "03:23:17",
+      "start_frame": 4435,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 203.7,
+      "end_s": 210.0,
+      "start_tc": "03:23:17",
+      "end_tc": "03:30:00",
+      "start_frame": 4889,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: DJ Turntable Scratch & Crunk Sleigh Drop",
+      "DJ Drop - Pitched-Down Houston Voice",
+      "Yung Gunna C.A.A.W. - 90Hz Gravelly Baritone",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "Explosive 808 sub-bass glide + stuttering 2001 drum break & crunk handclaps slam in!",
+      "102 BPM Stuttering Syncopated Drums | heavy 808 glides | sleigh bells | synth brass stabs",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Yung Gunna C.A.A.W.",
+      "Verse 1: Yung Gunna C.A.A.W. — 610 Loop Slur-and-Snap",
+      "Beat strips to heavy 808 sub-bass slides, beatbox clicks, sleigh bells, and off-kilter snare",
+      "Yung Gunna C.A.A.W. - 90Hz Baritone",
+      "DJ Mix Transition: Vinyl Spinback & Chopped-and-Screwed Break",
+      "DJ Screwed Vocal Chop",
+      "Verse 2: Vizion Wealth — Sovereign Strategist & Percussive Barrage",
+      "Hypnotic minor electric piano | syncopated Timbaland-style percussion | deep 808 pulse",
+      "Vizion Wealth - Calm Elite Posture Escalating to Percussive Consonant Snaps",
+      "Bridge / Feature: TRI — Midnight Sleigh & Staccato Queen Switch",
+      "Beat shifts to futuristic 2001 R&B pocket: crisp rimshots, sleigh bells, and warm Rhodes chords",
+      "TRI Sultry Alto & Soprano",
+      "Dame Ife - Husky Mezzo-Soprano Rap",
+      "Chorus: Final DJ Club Overdrive — Full Roster",
+      "Peak Final Drop | full crunk brass | vinyl scratches | heavy 808 glides | sleigh bells | full vocal stacks",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Vizion Wealth & Yung Gunna C.A.A.W.",
+      "Outro: Turntable Brake & Screwed Sign-Off",
+      "Vinyl power-down spinback | sleigh bells shimmer | deep F-minor 808 fade",
+      "Yung Gunna C.A.A.W. & Vizion Wealth"
+    ],
+    "vocal_cues": [
+      "Yung Gunna C.A.A.W. - 90Hz Gravelly Baritone",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "102 BPM Stuttering Syncopated Drums | heavy 808 glides | sleigh bells | synth brass stabs",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Yung Gunna C.A.A.W.",
+      "Beat strips to heavy 808 sub-bass slides, beatbox clicks, sleigh bells, and off-kilter snare",
+      "Yung Gunna C.A.A.W. - 90Hz Baritone",
+      "DJ Screwed Vocal Chop",
+      "Hypnotic minor electric piano | syncopated Timbaland-style percussion | deep 808 pulse",
+      "Vizion Wealth - Calm Elite Posture Escalating to Percussive Consonant Snaps",
+      "Beat shifts to futuristic 2001 R&B pocket: crisp rimshots, sleigh bells, and warm Rhodes chords",
+      "TRI Sultry Alto & Soprano",
+      "Dame Ife - Husky Mezzo-Soprano Rap",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Vizion Wealth & Yung Gunna C.A.A.W.",
+      "Vinyl power-down spinback | sleigh bells shimmer | deep F-minor 808 fade",
+      "Yung Gunna C.A.A.W. & Vizion Wealth"
+    ],
+    "lyric_lines": 96
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: DJ Turntable Scratch & Crunk Sleigh Drop",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "DJ Drop - Pitched-Down Houston Voice",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. - 90Hz Gravelly Baritone",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife - Husky Mezzo-Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Explosive 808 sub-bass glide + stuttering 2001 drum break & crunk handclaps slam in!",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "102 BPM Stuttering Syncopated Drums | heavy 808 glides | sleigh bells | synth brass stabs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. & Crowd Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Sultry Alto & Soprano Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: Yung Gunna C.A.A.W. — 610 Loop Slur-and-Snap",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat strips to heavy 808 sub-bass slides, beatbox clicks, sleigh bells, and off-kilter snare",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. - 90Hz Baritone",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "DJ Mix Transition: Vinyl Spinback & Chopped-and-Screwed Break",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "DJ Screwed Vocal Chop",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: Vizion Wealth — Sovereign Strategist & Percussive Barrage",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Hypnotic minor electric piano | syncopated Timbaland-style percussion | deep 808 pulse",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - Calm Elite Posture Escalating to Percussive Consonant Snaps",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge / Feature: TRI — Midnight Sleigh & Staccato Queen Switch",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Beat shifts to futuristic 2001 R&B pocket: crisp rimshots, sleigh bells, and warm Rhodes chords",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Sultry Alto & Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife - Husky Mezzo-Soprano Rap",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Final DJ Club Overdrive — Full Roster",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Peak Final Drop | full crunk brass | vinyl scratches | heavy 808 glides | sleigh bells | full vocal stacks",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. & Crowd Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Sultry Alto & Soprano Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth & Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro: Turntable Brake & Screwed Sign-Off",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Vinyl power-down spinback | sleigh bells shimmer | deep F-minor 808 fade",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. & Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S12",
+    "runtime_s": 120,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 13 'last Christmas', Act 3, 3:30, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

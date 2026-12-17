@@ -1,0 +1,499 @@
+{
+  "track": 16,
+  "title": "Dancing around the tree",
+  "cover": false,
+  "act": 3,
+  "act_title": "The Long Night",
+  "duration_s": 227.16,
+  "duration": "3:47",
+  "headline_cast": [
+    "julian_sol",
+    "breakout_boyz"
+  ],
+  "composition": "symmetry",
+  "audio": "16 - Dancing around the tree.mp3",
+  "lyrics": "16-Dancing-around-the-tree.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 22.72,
+      "start_tc": "00:00:00",
+      "end_tc": "00:22:17",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 22.72,
+      "end_s": 72.69,
+      "start_tc": "00:22:17",
+      "end_tc": "01:12:17",
+      "start_frame": 545,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 72.69,
+      "end_s": 109.04,
+      "start_tc": "01:12:17",
+      "end_tc": "01:49:01",
+      "start_frame": 1745,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 109.04,
+      "end_s": 145.38,
+      "start_tc": "01:49:01",
+      "end_tc": "02:25:09",
+      "start_frame": 2617,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 145.38,
+      "end_s": 181.73,
+      "start_tc": "02:25:09",
+      "end_tc": "03:01:17",
+      "start_frame": 3489,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 181.73,
+      "end_s": 199.9,
+      "start_tc": "03:01:17",
+      "end_tc": "03:19:22",
+      "start_frame": 4361,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 199.9,
+      "end_s": 220.35,
+      "start_tc": "03:19:22",
+      "end_tc": "03:40:08",
+      "start_frame": 4798,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 220.35,
+      "end_s": 227.16,
+      "start_tc": "03:40:08",
+      "end_tc": "03:47:04",
+      "start_frame": 5288,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Twangy Rockabilly Guitar & West-Coast Clap Ignition",
+      "Sir Julián Sol - Breathy Smoked-Guava Croon",
+      "The Breakout Boyz - Hype Ensemble",
+      "Punchy 808 sub-bass + swinging funk drums drop straight into the hook!",
+      "Chorus: Rockin' Round The Gold Tree — Sir Julián Sol & The Breakout Boyz",
+      "Sir Julián Sol - Liquid-Gold Soul-Funk Belt -> Soaring Falsetto",
+      "The Breakout Boyz - Synchronized Party Chant",
+      "Sir Julián Sol - Glass-Shattering Falsetto Lift",
+      "Verse 1: The Breakout Boyz — High-Velocity Holiday Trade-Off",
+      "Breakout Boyz MC 1 - Crisp Percussive Chopper Flow",
+      "Breakout Boyz MC 2 - Smooth Bouncy Pocket",
+      "Breakout Boyz MC 3 - Rapid-Fire Punchline Switch",
+      "Pre-Chorus: Solar Pivot Lift — Sir Julián Sol",
+      "Honky-tonk piano climbs | shimmering disco-strings swell | crisp snare roll",
+      "Sir Julián Sol - Breathy Croon Rising to Full Chest Belt",
+      "Full 134 BPM Groove | heavy 808 bounce | twangy guitar | brass stabs | stacked harmonies",
+      "Sir Julián Sol - Liquid-Gold Soul-Funk Belt",
+      "The Breakout Boyz - Synchronized Party Chant",
+      "Sir Julián Sol - Glass-Shattering Falsetto Lift",
+      "Bridge: The Showstopper Duel — Tenor Saxophone x Spanish Nylon Guitar",
+      "Sir Julián Sol & The Breakout Boyz - Hype Ad-Libs",
+      "Verse 2: Sir Julián Sol & The Breakout Boyz — Back-and-Forth Party Cypher",
+      "Beat strips to snapping claps, sliding 808s, sleigh bells, and funky rhythm guitar chops",
+      "Sir Julián Sol - Smooth Latin-Funk Croon",
+      "Breakout Boyz MC 1",
+      "Breakout Boyz MC 2 & MC 3 - Rapid Call-and-Response",
+      "Sir Julián Sol - Soaring Falsetto Tag",
+      "Final Chorus: Stadium Holiday Overdrive — Full Ensemble",
+      "Sir Julián Sol & Full Choir",
+      "The Breakout Boyz - Maximum Crowd Chant",
+      "Sir Julián Sol - Sky-High Falsetto Finale",
+      "Outro: Brass Stinger & Sleigh Bell Ride-Out"
+    ],
+    "vocal_cues": [
+      "Sir Julián Sol - Breathy Smoked-Guava Croon",
+      "Sir Julián Sol - Liquid-Gold Soul-Funk Belt -> Soaring Falsetto",
+      "Sir Julián Sol - Glass-Shattering Falsetto Lift",
+      "Honky-tonk piano climbs | shimmering disco-strings swell | crisp snare roll",
+      "Sir Julián Sol - Breathy Croon Rising to Full Chest Belt",
+      "Full 134 BPM Groove | heavy 808 bounce | twangy guitar | brass stabs | stacked harmonies",
+      "Sir Julián Sol - Liquid-Gold Soul-Funk Belt",
+      "Sir Julián Sol - Glass-Shattering Falsetto Lift",
+      "Beat strips to snapping claps, sliding 808s, sleigh bells, and funky rhythm guitar chops",
+      "Sir Julián Sol - Smooth Latin-Funk Croon",
+      "Sir Julián Sol - Soaring Falsetto Tag",
+      "Sir Julián Sol & Full Choir",
+      "Sir Julián Sol - Sky-High Falsetto Finale"
+    ],
+    "lyric_lines": 109
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Twangy Rockabilly Guitar & West-Coast Clap Ignition",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Breathy Smoked-Guava Croon",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "The Breakout Boyz - Hype Ensemble",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Punchy 808 sub-bass + swinging funk drums drop straight into the hook!",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Chorus: Rockin' Round The Gold Tree — Sir Julián Sol & The Breakout Boyz",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol - Liquid-Gold Soul-Funk Belt -> Soaring Falsetto",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "The Breakout Boyz - Synchronized Party Chant",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Glass-Shattering Falsetto Lift",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: The Breakout Boyz — High-Velocity Holiday Trade-Off",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Breakout Boyz MC 1 - Crisp Percussive Chopper Flow",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakout Boyz MC 2 - Smooth Bouncy Pocket",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakout Boyz MC 3 - Rapid-Fire Punchline Switch",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Pre-Chorus: Solar Pivot Lift — Sir Julián Sol",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Honky-tonk piano climbs | shimmering disco-strings swell | crisp snare roll",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Breathy Croon Rising to Full Chest Belt",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Full 134 BPM Groove | heavy 808 bounce | twangy guitar | brass stabs | stacked harmonies",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Liquid-Gold Soul-Funk Belt",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "The Breakout Boyz - Synchronized Party Chant",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Glass-Shattering Falsetto Lift",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge: The Showstopper Duel — Tenor Saxophone x Spanish Nylon Guitar",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol & The Breakout Boyz - Hype Ad-Libs",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Verse 2: Sir Julián Sol & The Breakout Boyz — Back-and-Forth Party Cypher",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat strips to snapping claps, sliding 808s, sleigh bells, and funky rhythm guitar chops",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Smooth Latin-Funk Croon",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Breakout Boyz MC 1",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Breakout Boyz MC 2 & MC 3 - Rapid Call-and-Response",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Soaring Falsetto Tag",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Final Chorus: Stadium Holiday Overdrive — Full Ensemble",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol & Full Choir",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "The Breakout Boyz - Maximum Crowd Chant",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Sky-High Falsetto Finale",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro: Brass Stinger & Sleigh Bell Ride-Out",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 5,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 5,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 5,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S15",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 16 'Dancing around the tree', Act 3, 3:47, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

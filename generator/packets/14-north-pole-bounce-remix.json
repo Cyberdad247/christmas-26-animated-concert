@@ -1,0 +1,475 @@
+{
+  "track": 14,
+  "title": "North Pole Bounce (Remix)",
+  "cover": true,
+  "act": 3,
+  "act_title": "The Long Night",
+  "duration_s": 208.64,
+  "duration": "3:29",
+  "headline_cast": [
+    "mr_g",
+    "breakout_boyz"
+  ],
+  "composition": "asymmetry",
+  "audio": "14 - North Pole Bounce (Remix).mp3",
+  "lyrics": "14-North-Pole-Bounce-Remix.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 20.86,
+      "start_tc": "00:00:00",
+      "end_tc": "00:20:21",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 20.86,
+      "end_s": 66.76,
+      "start_tc": "00:20:21",
+      "end_tc": "01:06:18",
+      "start_frame": 501,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 66.76,
+      "end_s": 100.15,
+      "start_tc": "01:06:18",
+      "end_tc": "01:40:04",
+      "start_frame": 1602,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 100.15,
+      "end_s": 133.53,
+      "start_tc": "01:40:04",
+      "end_tc": "02:13:13",
+      "start_frame": 2404,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 133.53,
+      "end_s": 166.91,
+      "start_tc": "02:13:13",
+      "end_tc": "02:46:22",
+      "start_frame": 3205,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 166.91,
+      "end_s": 183.6,
+      "start_tc": "02:46:22",
+      "end_tc": "03:03:14",
+      "start_frame": 4006,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 183.6,
+      "end_s": 202.38,
+      "start_tc": "03:03:14",
+      "end_tc": "03:22:09",
+      "start_frame": 4406,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 202.38,
+      "end_s": 208.64,
+      "start_tc": "03:22:09",
+      "end_tc": "03:28:15",
+      "start_frame": 4857,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: DJ Turntable Scratch & Crunk Sleigh Drop",
+      "DJ Drop - Pitched-Down Houston Voice",
+      "Yung Gunna C.A.A.W. - 90Hz Gravelly Baritone",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "Explosive 808 sub-bass glide + stuttering 2001 drum break & crunk handclaps slam in!",
+      "102 BPM Stuttering Syncopated Drums | heavy 808 glides | sleigh bells | synth brass stabs",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Yung Gunna C.A.A.W.",
+      "Verse 1: Yung Gunna C.A.A.W. — 610 Loop Slur-and-Snap",
+      "Beat strips to heavy 808 sub-bass slides, beatbox clicks, sleigh bells, and off-kilter snare",
+      "Yung Gunna C.A.A.W. - 90Hz Baritone",
+      "DJ Mix Transition: Vinyl Spinback & Chopped-and-Screwed Break",
+      "DJ Screwed Vocal Chop",
+      "Verse 2: Vizion Wealth — Sovereign Strategist & Percussive Barrage",
+      "Hypnotic minor electric piano | syncopated Timbaland-style percussion | deep 808 pulse",
+      "Vizion Wealth - Calm Elite Posture Escalating to Percussive Consonant Snaps",
+      "Bridge / Feature: TRI — Midnight Sleigh & Staccato Queen Switch",
+      "Beat shifts to futuristic 2001 R&B pocket: crisp rimshots, sleigh bells, and warm Rhodes chords",
+      "TRI Sultry Alto & Soprano",
+      "Dame Ife - Husky Mezzo-Soprano Rap",
+      "Chorus: Final DJ Club Overdrive — Full Roster",
+      "Peak Final Drop | full crunk brass | vinyl scratches | heavy 808 glides | sleigh bells | full vocal stacks",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Vizion Wealth & Yung Gunna C.A.A.W.",
+      "Outro: Turntable Brake & Screwed Sign-Off",
+      "Vinyl power-down spinback | sleigh bells shimmer | deep F-minor 808 fade",
+      "Yung Gunna C.A.A.W. & Vizion Wealth"
+    ],
+    "vocal_cues": [
+      "Yung Gunna C.A.A.W. - 90Hz Gravelly Baritone",
+      "Dame Ife - Husky Mezzo-Soprano",
+      "102 BPM Stuttering Syncopated Drums | heavy 808 glides | sleigh bells | synth brass stabs",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Yung Gunna C.A.A.W.",
+      "Beat strips to heavy 808 sub-bass slides, beatbox clicks, sleigh bells, and off-kilter snare",
+      "Yung Gunna C.A.A.W. - 90Hz Baritone",
+      "DJ Screwed Vocal Chop",
+      "Hypnotic minor electric piano | syncopated Timbaland-style percussion | deep 808 pulse",
+      "Vizion Wealth - Calm Elite Posture Escalating to Percussive Consonant Snaps",
+      "Beat shifts to futuristic 2001 R&B pocket: crisp rimshots, sleigh bells, and warm Rhodes chords",
+      "TRI Sultry Alto & Soprano",
+      "Dame Ife - Husky Mezzo-Soprano Rap",
+      "Yung Gunna C.A.A.W. & Crowd Chant",
+      "TRI Sultry Alto & Soprano Harmony",
+      "Vizion Wealth & Yung Gunna C.A.A.W.",
+      "Vinyl power-down spinback | sleigh bells shimmer | deep F-minor 808 fade",
+      "Yung Gunna C.A.A.W. & Vizion Wealth"
+    ],
+    "lyric_lines": 103
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: DJ Turntable Scratch & Crunk Sleigh Drop",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "DJ Drop - Pitched-Down Houston Voice",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. - 90Hz Gravelly Baritone",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife - Husky Mezzo-Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Explosive 808 sub-bass glide + stuttering 2001 drum break & crunk handclaps slam in!",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "102 BPM Stuttering Syncopated Drums | heavy 808 glides | sleigh bells | synth brass stabs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. & Crowd Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Sultry Alto & Soprano Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: Yung Gunna C.A.A.W. — 610 Loop Slur-and-Snap",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat strips to heavy 808 sub-bass slides, beatbox clicks, sleigh bells, and off-kilter snare",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. - 90Hz Baritone",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "DJ Mix Transition: Vinyl Spinback & Chopped-and-Screwed Break",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "DJ Screwed Vocal Chop",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: Vizion Wealth — Sovereign Strategist & Percussive Barrage",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Hypnotic minor electric piano | syncopated Timbaland-style percussion | deep 808 pulse",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - Calm Elite Posture Escalating to Percussive Consonant Snaps",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge / Feature: TRI — Midnight Sleigh & Staccato Queen Switch",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Beat shifts to futuristic 2001 R&B pocket: crisp rimshots, sleigh bells, and warm Rhodes chords",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Sultry Alto & Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife - Husky Mezzo-Soprano Rap",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Final DJ Club Overdrive — Full Roster",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Peak Final Drop | full crunk brass | vinyl scratches | heavy 808 glides | sleigh bells | full vocal stacks",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. & Crowd Chant",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Sultry Alto & Soprano Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth & Yung Gunna C.A.A.W.",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro: Turntable Brake & Screwed Sign-Off",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Vinyl power-down spinback | sleigh bells shimmer | deep F-minor 808 fade",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. & Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.294,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.51,
+          "y": 0.65,
+          "row": 0
+        },
+        {
+          "x": 0.726,
+          "y": 0.617,
+          "row": 0
+        },
+        {
+          "x": 0.942,
+          "y": 0.59,
+          "row": 0
+        },
+        {
+          "x": 0.618,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.294,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.51,
+          "y": 0.65,
+          "row": 0
+        },
+        {
+          "x": 0.726,
+          "y": 0.617,
+          "row": 0
+        },
+        {
+          "x": 0.942,
+          "y": 0.59,
+          "row": 0
+        },
+        {
+          "x": 0.618,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 5,
+      "x_span": 0.648,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 5,
+      "x_span": 0.648,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 5,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S13",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 14 'North Pole Bounce (Remix)', Act 3, 3:29, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

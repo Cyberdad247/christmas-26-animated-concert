@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas 26 — Least-Resource Concert Site</title>
+<style>
+  :root {
+    --bg:#0a0a0f; --bg-subtle:#12121a; --card:#1a1a24;
+    --muted:#888; --accent:#e3a833; --accent2:#c0392b; --text:#f5f1eb;
+    --soft:#2a2a3a; --player-bg:#1a1a24;
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family:Arial,sans-serif; background:var(--bg); color:var(--text); line-height:1.5; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  img { max-width:100%; height:auto; display:block; }
+  button { background:var(--accent); color:black; border:none; padding:8px 16px; border-radius:4px; cursor:pointer; font-size:1rem; }
+  button:disabled { background:#666; cursor:not-allowed; }
+  button:not(:disabled):hover { background:#d49e2c; }
+  .container { max-width:960px; margin:0 auto; padding:1.5rem; }
+  .hero { text-align:center; padding:2rem 1rem 1rem; border-bottom:1px solid var(--card); }
+  .hero h1 { font-size:2rem; margin:0.5rem 0 0.2rem; letter-spacing:0.3em; text-transform:uppercase; }
+  .hero .sub { color:var(--muted); font-size:1.1rem; margin:0.3rem 0 1rem; }
+  .hero .runtime { color:var(--accent); font-family:monospace; font-size:1.2rem; margin-top:1rem; padding-top:1rem; border-top:1px solid var(--card); }
+  .acts { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; margin:2rem 0; }
+  .act { background:var(--card); padding:1rem; border-radius:6px; border:1px solid var(--muted); }
+  .act h3 { margin-top:0; color:var(--accent2); font-size:1.1rem; }
+  .track-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:1rem; margin:1.5rem 0; }
+  .track-card { background:var(--card); border:1px solid var(--muted); border-radius:6px; padding:1rem; text-align:center; transition:border 0.2s; }
+  .track-card:hover { border-color:var(--accent); }
+  .track-card.number { font-size:1.2rem; font-weight:bold; color:var(--accent); margin-bottom:0.3rem; }
+  .track-card .title { font-size:0.9rem; margin:0.3rem 0; min-height:3.6em; }
+  .track-card .duration { color:var(--muted); font-size:0.8rem; margin-top:0.3rem; }
+  .track-card .art { width:100%; aspect-ratio:1/1; object-fit:cover; border-radius:4px; margin:0.5rem 0; background:var(--muted); display:block; }
+  .track-card .youtube { margin-top:0.5rem; font-size:0.7rem; color:var(--accent); }
+  .track-card .skit { color:var(--muted); font-size:0.7rem; margin-top:0.3rem; }
+  .shared-audio { display:none; }
+  .no-audio { background:var(--card); padding:1rem; border-radius:6px; border:1px solid var(--muted); color:var(--muted); margin:1rem 0; font-size:0.9rem; }
+  .cast-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:1rem; margin:1.5rem 0; }
+  .cast-item { background:var(--card); padding:0.75rem; border-radius:6px; border:1px solid var(--muted); text-align:center; }
+  .cast-item .name { font-weight:bold; margin-bottom:0.2rem; }
+  .cast-item .role { color:var(--muted); font-size:0.8rem; margin-bottom:0.3rem; }
+  .cast-item .sig { font-size:0.7rem; color:var(--accent); margin-top:0.2rem; display:block; }
+  .gen-section { margin:2rem 0; }
+  .gen-section h3 { color:var(--accent2); margin-top:0; }
+  footer { text-align:center; margin:2rem 0; padding-top:1rem; border-top:1px solid var(--card); color:var(--muted); font-size:0.85rem; }
+  .skip-js .track-card .title { min-height:6.6em; }
+</style>
+</head>
+<body>
+  <div class='container'>
+    <!-- Hero -->
+    <header class='hero'>
+      <h1>Christmas 26</h1>
+      <div class='sub'>Animated Concert</div>
+      <div class="runtime">runtime ~2:03 with skits and cinematic realistic bookends</div>
+      <div class="credit">Made by Invisioned Marketing Inc.</div>
+    </header>
+    <!-- Acts -->
+    <div class='acts'>
+      <div class='act'><h3>I Arrival (25:44)</h3></div>
+      <div class='act'><h3>II Hearts (24:04)</h3></div>
+      <div class='act'><h3>III The Long Night (19:48)</h3></div>
+      <div class='act'><h3>IV Dawn (25:31)</h3></div>
+    </div>
+    <!-- Track cards -->
+    <section class='track-list'>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 1</div>
+        <img class='art' src='artwork/01.jpg' alt='Cover art for jingle bell rock'>
+        <div class='title'>jingle bell rock</div>
+        <div class='duration'>Duration: 4:11 (4:11)</div>
+        <div class='skit'>Skit: S0</div>
+        <button class='play-btn' data-track='1'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 2</div>
+        <img class='art' src='artwork/02.jpg' alt='Cover art for silver'>
+        <div class='title'>silver</div>
+        <div class='duration'>Duration: 5:22 (5:22)</div>
+        <div class='skit'>Skit: S1</div>
+        <button class='play-btn' data-track='2'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 3</div>
+        <img class='art' src='artwork/03.jpg' alt='Cover art for coming to town'>
+        <div class='title'>coming to town</div>
+        <div class='duration'>Duration: 4:22 (4:22)</div>
+        <div class='skit'>Skit: S2</div>
+        <button class='play-btn' data-track='3'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 4</div>
+        <img class='art' src='artwork/04.jpg' alt='Cover art for mr.grinch'>
+        <div class='title'>mr.grinch</div>
+        <div class='duration'>Duration: 3:11 (3:11)</div>
+        <div class='skit'>Skit: S3</div>
+        <button class='play-btn' data-track='4'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 5</div>
+        <img class='art' src='artwork/05.jpg' alt='Cover art for Santa Claus'>
+        <div class='title'>Santa Claus</div>
+        <div class='duration'>Duration: 4:23 (4:23)</div>
+        <div class='skit'>Skit: S4</div>
+        <button class='play-btn' data-track='5'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 6</div>
+        <img class='art' src='artwork/06.jpg' alt='Cover art for jingle bells'>
+        <div class='title'>jingle bells</div>
+        <div class='duration'>Duration: 4:16 (4:16)</div>
+        <div class='skit'>Skit: S5</div>
+        <button class='play-btn' data-track='6'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 7</div>
+        <img class='art' src='artwork/07.jpg' alt='Cover art for gilded winter'>
+        <div class='title'>gilded winter</div>
+        <div class='duration'>Duration: 3:47 (3:47)</div>
+        <div class='skit'>Skit: S6</div>
+        <button class='play-btn' data-track='7'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 8</div>
+        <img class='art' src='artwork/08.jpg' alt='Cover art for Rudolph red nose'>
+        <div class='title'>Rudolph red nose</div>
+        <div class='duration'>Duration: 3:41 (3:41)</div>
+        <div class='skit'>Skit: S7</div>
+        <button class='play-btn' data-track='8'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 9</div>
+        <img class='art' src='artwork/09.jpg' alt='Cover art for Only You Under My Tree'>
+        <div class='title'>Only You Under My Tree</div>
+        <div class='duration'>Duration: 3:52 (3:52)</div>
+        <div class='skit'>Skit: S8</div>
+        <button class='play-btn' data-track='9'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 10</div>
+        <img class='art' src='artwork/10.jpg' alt='Cover art for Gettin' Nuttin' For Christmas (Remix)'>
+        <div class='title'>Gettin' Nuttin' For Christmas (Remix)</div>
+        <div class='duration'>Duration: 3:37 (3:37)</div>
+        <div class='skit'>Skit: S9</div>
+        <button class='play-btn' data-track='10'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 11</div>
+        <img class='art' src='artwork/11.jpg' alt='Cover art for Only You Under My Tree (Remix)'>
+        <div class='title'>Only You Under My Tree (Remix)</div>
+        <div class='duration'>Duration: 4:37 (4:37)</div>
+        <div class='skit'>Skit: S10</div>
+        <button class='play-btn' data-track='11'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 12</div>
+        <img class='art' src='artwork/12.jpg' alt='Cover art for Last December'>
+        <div class='title'>Last December</div>
+        <div class='duration'>Duration: 4:29 (4:29)</div>
+        <div class='skit'>Skit: S11</div>
+        <button class='play-btn' data-track='12'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 13</div>
+        <img class='art' src='artwork/13.jpg' alt='Cover art for last Christmas'>
+        <div class='title'>last Christmas</div>
+        <div class='duration'>Duration: 3:30 (3:30)</div>
+        <div class='skit'>Skit: S12</div>
+        <button class='play-btn' data-track='13'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 14</div>
+        <img class='art' src='artwork/14.jpg' alt='Cover art for North Pole Bounce (Remix)'>
+        <div class='title'>North Pole Bounce (Remix)</div>
+        <div class='duration'>Duration: 3:29 (3:29)</div>
+        <div class='skit'>Skit: S13</div>
+        <button class='play-btn' data-track='14'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 15</div>
+        <img class='art' src='artwork/15.jpg' alt='Cover art for alone December'>
+        <div class='title'>alone December</div>
+        <div class='duration'>Duration: 5:01 (5:01)</div>
+        <div class='skit'>Skit: S14</div>
+        <button class='play-btn' data-track='15'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 16</div>
+        <img class='art' src='artwork/16.jpg' alt='Cover art for Dancing around the tree'>
+        <div class='title'>Dancing around the tree</div>
+        <div class='duration'>Duration: 3:47 (3:47)</div>
+        <div class='skit'>Skit: S15</div>
+        <button class='play-btn' data-track='16'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 17</div>
+        <img class='art' src='artwork/17.jpg' alt='Cover art for most wonderful time'>
+        <div class='title'>most wonderful time</div>
+        <div class='duration'>Duration: 4:02 (4:02)</div>
+        <div class='skit'>Skit: S16</div>
+        <button class='play-btn' data-track='17'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 18</div>
+        <img class='art' src='artwork/18.jpg' alt='Cover art for Joy to the World'>
+        <div class='title'>Joy to the World</div>
+        <div class='duration'>Duration: 5:06 (5:06)</div>
+        <div class='skit'>Skit: S17</div>
+        <button class='play-btn' data-track='18'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 19</div>
+        <img class='art' src='artwork/19.jpg' alt='Cover art for what's this'>
+        <div class='title'>what's this</div>
+        <div class='duration'>Duration: 3:41 (3:41)</div>
+        <div class='skit'>Skit: S18</div>
+        <button class='play-btn' data-track='19'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 20</div>
+        <img class='art' src='artwork/20.jpg' alt='Cover art for best for him'>
+        <div class='title'>best for him</div>
+        <div class='duration'>Duration: 4:36 (4:36)</div>
+        <div class='skit'>Skit: S19</div>
+        <button class='play-btn' data-track='20'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 21</div>
+        <img class='art' src='artwork/21.jpg' alt='Cover art for best 4 him prt.2 (Remix)'>
+        <div class='title'>best 4 him prt.2 (Remix)</div>
+        <div class='duration'>Duration: 4:07 (4:07)</div>
+        <div class='skit'>Skit: S20</div>
+        <button class='play-btn' data-track='21'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 22</div>
+        <img class='art' src='artwork/22.jpg' alt='Cover art for let it falll'>
+        <div class='title'>let it falll</div>
+        <div class='duration'>Duration: 4:09 (4:09)</div>
+        <div class='skit'>Skit: S21</div>
+        <button class='play-btn' data-track='22'>Play</button>
+        
+      </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 23</div>
+        <img class='art' src='artwork/23.jpg' alt='Cover art for please get here'>
+        <div class='title'>please get here</div>
+        <div class='duration'>Duration: 3:53 (3:53)</div>
+        <div class='skit'>Skit: S22</div>
+        <button class='play-btn' data-track='23'>Play</button>
+        
+      </article>
+    </section>
+    <!-- Shared audio element (preload=none) -->
+    <audio class='shared-audio' preload='none'>
+      <source src='audio/NN - title.mp3' type='audio/mpeg'>
+      Your browser does not support the audio element.
+    </audio>
+    <div class='no-audio'>Audio not available. This site is static; audio plays on the full concert platform.</div>
+    <!-- Cast section -->
+    <section class='gen-section'>
+      <h3>Cast</h3>
+      <div class='cast-grid'>
+        <div class='cast-item'>
+          <div class='name'>Resonance</div>
+          <div class='role'>Sir Jide, Sir Tayo, Dame Ife</div>
+          <div class='sig'>luxury designer + Wakandan touch</div>
+        </div>
+        <div class='cast-item'>
+          <div class='name'>TRI queens</div>
+          <div class='role'>Ruby/Emerald/Gold</div>
+        </div>
+        <div class='cast-item'>
+          <div class='name'>Mr. G</div>
+          <div class='role'>Mr. G</div>
+        </div>
+        <div class='cast-item'>
+          <div class='name'>Breakout Boyz</div>
+          <div class='role'>Breakout Boyz</div>
+        </div>
+        <div class='cast-item'>
+          <div class='name'>Sir Julian Sol</div>
+          <div class='role'>Sir Julian Sol</div>
+        </div>
+        <div class='cast-item'>
+          <div class='name'>Vizion Wealth (anime)</div>
+          <div class='role'>Vizion Wealth</div>
+          <div class='sig'>anime</div>
+        </div>
+      </div>
+    </section>
+    <!-- Living generator section -->
+    <section class='gen-section'>
+      <h3>Living Generator</h3>
+      <p>Five organs, gates G0-G5, one line each — World Tree structure.</p>
+      <p>G0: Gate of Timing | G1: Gate of Anchors | G2: Gate of Lip-Sync | G3: Gate of Family-Friendly | G4: Gate of Credit | G5: Gate of Deployment</p>
+    </section>
+    <!-- Footer -->
+    <footer>
+      <credit>Made by Invisioned Marketing Inc.</credit>
+      <div class='private-note'>Private-first rollout. No external requests. No tracking.</div>
+    </footer>
+    <!-- JS skip class for no-JS accessibility -->
+    <script>
+      // <noscript> adds .no-js class; we remove it if JS runs
+      document.documentElement.classList.remove('no-js');
+    </script>
+    <noscript><p style='color:red;'>JavaScript is disabled. Content is fully readable without JS.</p></noscript>
+    <!-- Shared audio player toggle -->
+    <script>
+      const aud = document.querySelector('.shared-audio');
+      const btns = document.querySelectorAll('.play-btn');
+      btns.forEach(b => {
+        b.addEventListener('click', e => {
+          e.preventDefault();
+          aud.src = 'audio/' + e.target.dataset.track + ' - ' + document.querySelector('.track-card.number').innerText.replace('Track ', '') + '.mp3';
+          aud.play().catch(() => { showNoAudio(); });
+        });
+      });
+      function showNoAudio() {
+        document.querySelector('.no-audio').style.display='block';
+        aud.style.display='none';
+      }
+    </script>
+  </div> <!-- /container -->
+</body>
+</html>

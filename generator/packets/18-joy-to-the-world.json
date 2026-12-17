@@ -1,0 +1,494 @@
+{
+  "track": 18,
+  "title": "Joy to the World",
+  "cover": false,
+  "act": 4,
+  "act_title": "Dawn",
+  "duration_s": 306.0,
+  "duration": "5:06",
+  "headline_cast": [
+    "mr_g",
+    "tri",
+    "julian_sol"
+  ],
+  "composition": "symmetry",
+  "audio": "18 - Joy to the World.mp3",
+  "lyrics": "18-Joy-to-the-World.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 30.6,
+      "start_tc": "00:00:00",
+      "end_tc": "00:30:14",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 30.6,
+      "end_s": 97.92,
+      "start_tc": "00:30:14",
+      "end_tc": "01:37:22",
+      "start_frame": 734,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 97.92,
+      "end_s": 146.88,
+      "start_tc": "01:37:22",
+      "end_tc": "02:26:21",
+      "start_frame": 2350,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 146.88,
+      "end_s": 195.84,
+      "start_tc": "02:26:21",
+      "end_tc": "03:15:20",
+      "start_frame": 3525,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 195.84,
+      "end_s": 244.8,
+      "start_tc": "03:15:20",
+      "end_tc": "04:04:19",
+      "start_frame": 4700,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 244.8,
+      "end_s": 269.28,
+      "start_tc": "04:04:19",
+      "end_tc": "04:29:07",
+      "start_frame": 5875,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 269.28,
+      "end_s": 296.82,
+      "start_tc": "04:29:07",
+      "end_tc": "04:56:20",
+      "start_frame": 6463,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 296.82,
+      "end_s": 306.0,
+      "start_tc": "04:56:20",
+      "end_tc": "05:06:00",
+      "start_frame": 7124,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro | descending baroque trumpet fanfare | Hammond B3 organ | sleigh bells",
+      "Sir Julián Sol - smoky croon lifting to falsetto",
+      "Vizion Wealth - calm executive roll call",
+      "Massive 808 glide + gospel choir slam!",
+      "Chorus | 100 BPM | D Major gospel choir | booming 808s | brass fanfare",
+      "Sir Julián Sol & TRI 3-Part Harmony - soaring belt",
+      "Verse 1 | sliding 808s | Hammond B3 organ | Houston slab pocket",
+      "Yung Gunna C.A.A.W. - 90Hz gravelly baritone, laid-back Texas drawl",
+      "Verse 2 | bouncy claps | Spanish nylon guitar | crisp snare",
+      "The Breakout Boyz - 3-MC rapid-fire celebratory trade-off",
+      "MC 1",
+      "MC 2",
+      "MC 3",
+      "Chorus | full gospel choir | brass stabs | booming 808 glides",
+      "Sir Julián Sol & TRI 3-Part Harmony",
+      "Verse 3 | warm neo-soul keys | crisp boom-bap snare | brass swells",
+      "TRI Sultry Alto - rich soulful warmth",
+      "TRI Lead Soprano - soaring melodic glide",
+      "Dame Ife - husky mezzo-soprano staccato rap",
+      "Verse 4 | minimal 808 pulse -> double-time hi-hats -> roaring war toms",
+      "Vizion Wealth - calm executive poise",
+      "Double-time hi-hats slam | rapid percussive chopper switch",
+      "Full brass & war toms roar | stadium escalation",
+      "Bridge | solo Hammond B3 organ & fiery Spanish nylon guitar -> key-change build",
+      "Sir Julián Sol - breathy Latin croon soaring into glass-shattering falsetto",
+      "TRI Lead Soprano - soaring gospel duet",
+      "Final Chorus | E MAJOR KEY CHANGE | full 1VIZION All-Star Choir & orchestra",
+      "All Artists & 40-Voice Gospel Choir - maximum stadium projection",
+      "Outro | triumphant brass stinger | sleigh bells | Hammond B3 organ fade",
+      "Vizion Wealth & Full Roster"
+    ],
+    "vocal_cues": [
+      "Sir Julián Sol - smoky croon lifting to falsetto",
+      "Vizion Wealth - calm executive roll call",
+      "Massive 808 glide + gospel choir slam!",
+      "Sir Julián Sol & TRI 3-Part Harmony - soaring belt",
+      "Yung Gunna C.A.A.W. - 90Hz gravelly baritone, laid-back Texas drawl",
+      "MC 1",
+      "MC 2",
+      "MC 3",
+      "Sir Julián Sol & TRI 3-Part Harmony",
+      "TRI Sultry Alto - rich soulful warmth",
+      "TRI Lead Soprano - soaring melodic glide",
+      "Dame Ife - husky mezzo-soprano staccato rap",
+      "Vizion Wealth - calm executive poise",
+      "Double-time hi-hats slam | rapid percussive chopper switch",
+      "Full brass & war toms roar | stadium escalation",
+      "Sir Julián Sol - breathy Latin croon soaring into glass-shattering falsetto",
+      "TRI Lead Soprano - soaring gospel duet",
+      "All Artists & 40-Voice Gospel Choir - maximum stadium projection",
+      "Vizion Wealth & Full Roster"
+    ],
+    "lyric_lines": 116
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro | descending baroque trumpet fanfare | Hammond B3 organ | sleigh bells",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - smoky croon lifting to falsetto",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - calm executive roll call",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Massive 808 glide + gospel choir slam!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus | 100 BPM | D Major gospel choir | booming 808s | brass fanfare",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol & TRI 3-Part Harmony - soaring belt",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1 | sliding 808s | Hammond B3 organ | Houston slab pocket",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Yung Gunna C.A.A.W. - 90Hz gravelly baritone, laid-back Texas drawl",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2 | bouncy claps | Spanish nylon guitar | crisp snare",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "The Breakout Boyz - 3-MC rapid-fire celebratory trade-off",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "MC 1",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "MC 2",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "MC 3",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus | full gospel choir | brass stabs | booming 808 glides",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol & TRI 3-Part Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 3 | warm neo-soul keys | crisp boom-bap snare | brass swells",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "TRI Sultry Alto - rich soulful warmth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Lead Soprano - soaring melodic glide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife - husky mezzo-soprano staccato rap",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 4 | minimal 808 pulse -> double-time hi-hats -> roaring war toms",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Vizion Wealth - calm executive poise",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Double-time hi-hats slam | rapid percussive chopper switch",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Full brass & war toms roar | stadium escalation",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge | solo Hammond B3 organ & fiery Spanish nylon guitar -> key-change build",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - breathy Latin croon soaring into glass-shattering falsetto",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Lead Soprano - soaring gospel duet",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Final Chorus | E MAJOR KEY CHANGE | full 1VIZION All-Star Choir & orchestra",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "All Artists & 40-Voice Gospel Choir - maximum stadium projection",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro | triumphant brass stinger | sleigh bells | Hammond B3 organ fade",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Vizion Wealth & Full Roster",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 5,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 5,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 5,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S17",
+    "runtime_s": 150,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 18 'Joy to the World', Act 4, 5:06, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

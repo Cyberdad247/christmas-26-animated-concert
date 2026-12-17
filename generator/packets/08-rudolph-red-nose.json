@@ -1,0 +1,404 @@
+{
+  "track": 8,
+  "title": "Rudolph red nose",
+  "cover": false,
+  "act": 2,
+  "act_title": "Hearts",
+  "duration_s": 221.0,
+  "duration": "3:41",
+  "headline_cast": [
+    "resonance"
+  ],
+  "composition": "asymmetry",
+  "audio": "08 - Rudolph red nose.mp3",
+  "lyrics": "08-Rudolph-red-nose.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 22.1,
+      "start_tc": "00:00:00",
+      "end_tc": "00:22:02",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 22.1,
+      "end_s": 70.72,
+      "start_tc": "00:22:02",
+      "end_tc": "01:10:17",
+      "start_frame": 530,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 70.72,
+      "end_s": 106.08,
+      "start_tc": "01:10:17",
+      "end_tc": "01:46:02",
+      "start_frame": 1697,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 106.08,
+      "end_s": 141.44,
+      "start_tc": "01:46:02",
+      "end_tc": "02:21:11",
+      "start_frame": 2546,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 141.44,
+      "end_s": 176.8,
+      "start_tc": "02:21:11",
+      "end_tc": "02:56:19",
+      "start_frame": 3395,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 176.8,
+      "end_s": 194.48,
+      "start_tc": "02:56:19",
+      "end_tc": "03:14:12",
+      "start_frame": 4243,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 194.48,
+      "end_s": 214.37,
+      "start_tc": "03:14:12",
+      "end_tc": "03:34:09",
+      "start_frame": 4668,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 214.37,
+      "end_s": 221.0,
+      "start_tc": "03:34:09",
+      "end_tc": "03:41:00",
+      "start_frame": 5145,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro",
+      "Elastic slap-bass riff on the one | subtle sleigh bells | talk-box synth glide | warm vinyl hiss",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Verse 1",
+      "Genre: Classic Motown Soul x P-Funk Groove | tight live drums | warm B3 organ | crisp horn stabs",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Pre-Chorus",
+      "Lush 4-part male harmonies climbing | talk-box swell | sleigh bells lock into snare build",
+      "Vocal: Sir Jide & Sir Tayo",
+      "Chorus",
+      "Vocal: Full Resonance Trio",
+      "Verse 2",
+      "Vocal: Husky Mezzo-Soprano Rap - Dame Ife",
+      "Bridge",
+      "Beat strips to gritty slap-bass solo, finger snaps, and shimmering talk-box chords",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Chorus",
+      "Vocal: Full Resonance Trio",
+      "Outro",
+      "Extended P-Funk groove fade | slap-bass solo | talk-box riffs | crisp sleigh bells",
+      "Vocal: Sir Jide",
+      "Vocal: Sir Tayo"
+    ],
+    "vocal_cues": [
+      "Elastic slap-bass riff on the one | subtle sleigh bells | talk-box synth glide | warm vinyl hiss",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Genre: Classic Motown Soul x P-Funk Groove | tight live drums | warm B3 organ | crisp horn stabs",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Lush 4-part male harmonies climbing | talk-box swell | sleigh bells lock into snare build",
+      "Vocal: Sir Jide & Sir Tayo",
+      "Vocal: Full Resonance Trio",
+      "Vocal: Husky Mezzo-Soprano Rap - Dame Ife",
+      "Beat strips to gritty slap-bass solo, finger snaps, and shimmering talk-box chords",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Vocal: Full Resonance Trio",
+      "Extended P-Funk groove fade | slap-bass solo | talk-box riffs | crisp sleigh bells",
+      "Vocal: Sir Jide",
+      "Vocal: Sir Tayo"
+    ],
+    "lyric_lines": 98
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Elastic slap-bass riff on the one | subtle sleigh bells | talk-box synth glide | warm vinyl hiss",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Genre: Classic Motown Soul x P-Funk Groove | tight live drums | warm B3 organ | crisp horn stabs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Chorus",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Lush 4-part male harmonies climbing | talk-box swell | sleigh bells lock into snare build",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Sir Jide & Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Vocal: Full Resonance Trio",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Vocal: Husky Mezzo-Soprano Rap - Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Beat strips to gritty slap-bass solo, finger snaps, and shimmering talk-box chords",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Vocal: Full Resonance Trio",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Extended P-Funk groove fade | slap-bass solo | talk-box riffs | crisp sleigh bells",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.294,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.618,
+          "y": 0.61,
+          "row": 0
+        },
+        {
+          "x": 0.942,
+          "y": 0.577,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.294,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.618,
+          "y": 0.61,
+          "row": 0
+        },
+        {
+          "x": 0.942,
+          "y": 0.577,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 3,
+      "x_span": 0.648,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 3,
+      "x_span": 0.648,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S7",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 8 'Rudolph red nose', Act 2, 3:41, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

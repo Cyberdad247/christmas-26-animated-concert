@@ -1,0 +1,433 @@
+{
+  "track": 23,
+  "title": "please get here",
+  "cover": false,
+  "act": 4,
+  "act_title": "Dawn",
+  "duration_s": 233.2,
+  "duration": "3:53",
+  "headline_cast": [
+    "resonance",
+    "vizion_wealth"
+  ],
+  "composition": "symmetry",
+  "audio": "23 - please get here.mp3",
+  "lyrics": "23-please-get-here.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 23.32,
+      "start_tc": "00:00:00",
+      "end_tc": "00:23:08",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 23.32,
+      "end_s": 74.62,
+      "start_tc": "00:23:08",
+      "end_tc": "01:14:15",
+      "start_frame": 560,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 74.62,
+      "end_s": 111.94,
+      "start_tc": "01:14:15",
+      "end_tc": "01:51:22",
+      "start_frame": 1791,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 111.94,
+      "end_s": 149.25,
+      "start_tc": "01:51:22",
+      "end_tc": "02:29:06",
+      "start_frame": 2686,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 149.25,
+      "end_s": 186.56,
+      "start_tc": "02:29:06",
+      "end_tc": "03:06:13",
+      "start_frame": 3582,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 186.56,
+      "end_s": 205.22,
+      "start_tc": "03:06:13",
+      "end_tc": "03:25:05",
+      "start_frame": 4477,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 205.22,
+      "end_s": 226.2,
+      "start_tc": "03:25:05",
+      "end_tc": "03:46:05",
+      "start_frame": 4925,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 226.2,
+      "end_s": 233.2,
+      "start_tc": "03:46:05",
+      "end_tc": "03:53:05",
+      "start_frame": 5429,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "DJ Sonus - pitched-down funky vocal drop with crisp vinyl cuts",
+      "TRI Sultry Alto - close-mic breathy chuckle",
+      "Vizion Wealth - dry close-mic center",
+      "Rubber-band slap bass + wah-wah guitar + crisp handclaps & sleigh bells lock into 104 BPM!",
+      "Chorus | 104 BPM | A Major Funk | wide 3-part harmonies | punchy brass stabs | slap bass & 808",
+      "TRI Lead Soprano & Sultry Alto - lush, groovy soul-funk belt with real breaths",
+      "Verse 1 | tight P-funk pocket | wah-wah guitar left | clavinet right | crisp rimshots",
+      "TRI Sultry Alto - warm, playful neo-soul groove",
+      "TRI Lead Soprano - silky upper harmony",
+      "Verse 2 | West-Coast G-funk synth glide | deep mono 808 & slap bass | punchy horn stabs",
+      "Vizion Wealth - CALM DOMINANCE GLIDE turning warm & rhythmic | close-mic center",
+      "Syncopated clavinet & brass stabs | sharp rhythmic pocket",
+      "TRI 3-Part Harmony & Talkbox Backing",
+      "Bridge | DJ Sonus Live Turntable Break x Blues-Funk Guitar & Talkbox Solo",
+      "DJ vinyl spinback! Beat strips to raw funky drum break, handclaps & rubbery slap bass for 4 bars",
+      "DJ Sonus - live deck cuts",
+      "Dame Ife - husky mezzo-soprano staccato rap | tight funk-hop pocket",
+      "Vizion Wealth - smooth tag-team lock-in",
+      "1-beat absolute vacuum silence — crisp horn hit!",
+      "TRI Full 3-Part Harmony, Vizion Wealth & DJ Sonus Cuts",
+      "Outro | turntable brake | slap bass & wah-wah groove ride-out",
+      "DJ Sonus - vinyl scratch & funky talkbox fade",
+      "Vizion Wealth & TRI - warm close-mic sign-off"
+    ],
+    "vocal_cues": [
+      "TRI Sultry Alto - close-mic breathy chuckle",
+      "Vizion Wealth - dry close-mic center",
+      "Rubber-band slap bass + wah-wah guitar + crisp handclaps & sleigh bells lock into 104 BPM!",
+      "TRI Lead Soprano & Sultry Alto - lush, groovy soul-funk belt with real breaths",
+      "TRI Sultry Alto - warm, playful neo-soul groove",
+      "TRI Lead Soprano - silky upper harmony",
+      "Vizion Wealth - CALM DOMINANCE GLIDE turning warm & rhythmic | close-mic center",
+      "Syncopated clavinet & brass stabs | sharp rhythmic pocket",
+      "TRI 3-Part Harmony & Talkbox Backing",
+      "DJ Sonus - live deck cuts",
+      "Dame Ife - husky mezzo-soprano staccato rap | tight funk-hop pocket",
+      "Vizion Wealth - smooth tag-team lock-in",
+      "1-beat absolute vacuum silence — crisp horn hit!",
+      "TRI Full 3-Part Harmony, Vizion Wealth & DJ Sonus Cuts",
+      "DJ Sonus - vinyl scratch & funky talkbox fade",
+      "Vizion Wealth & TRI - warm close-mic sign-off"
+    ],
+    "lyric_lines": 90
+  },
+  "lip_sync_marks": [
+    {
+      "section": "DJ Sonus - pitched-down funky vocal drop with crisp vinyl cuts",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "TRI Sultry Alto - close-mic breathy chuckle",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - dry close-mic center",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Rubber-band slap bass + wah-wah guitar + crisp handclaps & sleigh bells lock into 104 BPM!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus | 104 BPM | A Major Funk | wide 3-part harmonies | punchy brass stabs | slap bass & 808",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "TRI Lead Soprano & Sultry Alto - lush, groovy soul-funk belt with real breaths",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1 | tight P-funk pocket | wah-wah guitar left | clavinet right | crisp rimshots",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "TRI Sultry Alto - warm, playful neo-soul groove",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Lead Soprano - silky upper harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2 | West-Coast G-funk synth glide | deep mono 808 & slap bass | punchy horn stabs",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Vizion Wealth - CALM DOMINANCE GLIDE turning warm & rhythmic | close-mic center",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Syncopated clavinet & brass stabs | sharp rhythmic pocket",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI 3-Part Harmony & Talkbox Backing",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge | DJ Sonus Live Turntable Break x Blues-Funk Guitar & Talkbox Solo",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "DJ vinyl spinback! Beat strips to raw funky drum break, handclaps & rubbery slap bass for 4 bars",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "DJ Sonus - live deck cuts",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife - husky mezzo-soprano staccato rap | tight funk-hop pocket",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - smooth tag-team lock-in",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "1-beat absolute vacuum silence — crisp horn hit!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Full 3-Part Harmony, Vizion Wealth & DJ Sonus Cuts",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro | turntable brake | slap bass & wah-wah groove ride-out",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "DJ Sonus - vinyl scratch & funky talkbox fade",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth & TRI - warm close-mic sign-off",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S22",
+    "runtime_s": 50,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": "S23"
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 23 'please get here', Act 4, 3:53, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

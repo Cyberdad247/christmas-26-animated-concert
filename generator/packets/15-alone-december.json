@@ -1,0 +1,351 @@
+{
+  "track": 15,
+  "title": "alone December",
+  "cover": false,
+  "act": 3,
+  "act_title": "The Long Night",
+  "duration_s": 300.76,
+  "duration": "5:01",
+  "headline_cast": [
+    "julian_sol"
+  ],
+  "composition": "asymmetry",
+  "audio": "15 - alone December.mp3",
+  "lyrics": "15-alone-December.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 30.08,
+      "start_tc": "00:00:00",
+      "end_tc": "00:30:02",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 30.08,
+      "end_s": 96.24,
+      "start_tc": "00:30:02",
+      "end_tc": "01:36:06",
+      "start_frame": 722,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 96.24,
+      "end_s": 144.36,
+      "start_tc": "01:36:06",
+      "end_tc": "02:24:09",
+      "start_frame": 2310,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 144.36,
+      "end_s": 192.49,
+      "start_tc": "02:24:09",
+      "end_tc": "03:12:12",
+      "start_frame": 3465,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 192.49,
+      "end_s": 240.61,
+      "start_tc": "03:12:12",
+      "end_tc": "04:00:15",
+      "start_frame": 4620,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 240.61,
+      "end_s": 264.67,
+      "start_tc": "04:00:15",
+      "end_tc": "04:24:16",
+      "start_frame": 5775,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 264.67,
+      "end_s": 291.74,
+      "start_tc": "04:24:16",
+      "end_tc": "04:51:18",
+      "start_frame": 6352,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 291.74,
+      "end_s": 300.76,
+      "start_tc": "04:51:18",
+      "end_tc": "05:00:18",
+      "start_frame": 7002,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Cathedral Drum Crack & Spanish Nylon Ignition",
+      "Sir Julián Sol - Breathy Smoked-Guava Croon",
+      "Chorus: Anthemic 1984 Minneapolis Power Lift — Full Band Explosion",
+      "Sir Julián Sol - Soaring Liquid-Gold Belt -> Glass-Shattering Falsetto",
+      "Verse 1: Intimate Croon — Stolen Summer & Midnight Games",
+      "Sir Julián Sol - Breathy Latin Croon",
+      "Pre-Chorus: Shimmering Strings & Brass Swell",
+      "Disco-strings rise | warm synth-brass swells | nylon guitar strums double-time | crisp snare build",
+      "Sir Julián Sol - Rising Chest-Voice Grit",
+      "Chorus: Anthemic Power Lift — Full Band & Gospel Stack",
+      "Sir Julián Sol - Full Solar Pivot Belting",
+      "Verse 2: The December Promise — Raw Heartbreak",
+      "Drums strip to slow heartbeat kick, weeping nylon guitar, and haunted electric piano chords",
+      "Sir Julián Sol - Vulnerable Whisper-to-Grit Delivery",
+      "Bridge: The Gilded Sun Climax — Spanish Nylon x Electric Guitar Duel",
+      "Sir Julián Sol - Soaring Improvised Falsetto Ad-Libs",
+      "Final Chorus: Stadium Overdrive — Peak Vocal & Choir Stack",
+      "Peak Final Drop | full strings | synth-brass fanfare | booming 808 glides | soaring falsetto descants",
+      "Sir Julián Sol & Full Gospel Choir",
+      "Outro: Solo Cathedral Organ & Spanish Nylon Resolution"
+    ],
+    "vocal_cues": [
+      "Sir Julián Sol - Breathy Smoked-Guava Croon",
+      "Sir Julián Sol - Soaring Liquid-Gold Belt -> Glass-Shattering Falsetto",
+      "Sir Julián Sol - Breathy Latin Croon",
+      "Disco-strings rise | warm synth-brass swells | nylon guitar strums double-time | crisp snare build",
+      "Sir Julián Sol - Rising Chest-Voice Grit",
+      "Sir Julián Sol - Full Solar Pivot Belting",
+      "Drums strip to slow heartbeat kick, weeping nylon guitar, and haunted electric piano chords",
+      "Sir Julián Sol - Vulnerable Whisper-to-Grit Delivery",
+      "Sir Julián Sol - Soaring Improvised Falsetto Ad-Libs",
+      "Sir Julián Sol & Full Gospel Choir"
+    ],
+    "lyric_lines": 106
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Cathedral Drum Crack & Spanish Nylon Ignition",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol - Breathy Smoked-Guava Croon",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Anthemic 1984 Minneapolis Power Lift — Full Band Explosion",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol - Soaring Liquid-Gold Belt -> Glass-Shattering Falsetto",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: Intimate Croon — Stolen Summer & Midnight Games",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Sir Julián Sol - Breathy Latin Croon",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Chorus: Shimmering Strings & Brass Swell",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Disco-strings rise | warm synth-brass swells | nylon guitar strums double-time | crisp snare build",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Rising Chest-Voice Grit",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Anthemic Power Lift — Full Band & Gospel Stack",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Sir Julián Sol - Full Solar Pivot Belting",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: The December Promise — Raw Heartbreak",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Drums strip to slow heartbeat kick, weeping nylon guitar, and haunted electric piano chords",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Vulnerable Whisper-to-Grit Delivery",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge: The Gilded Sun Climax — Spanish Nylon x Electric Guitar Duel",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sir Julián Sol - Soaring Improvised Falsetto Ad-Libs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Final Chorus: Stadium Overdrive — Peak Vocal & Choir Stack",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Peak Final Drop | full strings | synth-brass fanfare | booming 808 glides | soaring falsetto descants",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Julián Sol & Full Gospel Choir",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro: Solo Cathedral Organ & Spanish Nylon Resolution",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S14",
+    "runtime_s": 50,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 15 'alone December', Act 3, 5:01, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

@@ -1,0 +1,401 @@
+{
+  "track": 2,
+  "title": "silver",
+  "cover": false,
+  "act": 1,
+  "act_title": "Arrival",
+  "duration_s": 322.4,
+  "duration": "5:22",
+  "headline_cast": [
+    "julian_sol"
+  ],
+  "composition": "asymmetry",
+  "audio": "02 - silver.mp3",
+  "lyrics": "02-silver.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 32.24,
+      "start_tc": "00:00:00",
+      "end_tc": "00:32:06",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 32.24,
+      "end_s": 103.17,
+      "start_tc": "00:32:06",
+      "end_tc": "01:43:04",
+      "start_frame": 774,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 103.17,
+      "end_s": 154.75,
+      "start_tc": "01:43:04",
+      "end_tc": "02:34:18",
+      "start_frame": 2476,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 154.75,
+      "end_s": 206.34,
+      "start_tc": "02:34:18",
+      "end_tc": "03:26:08",
+      "start_frame": 3714,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 206.34,
+      "end_s": 257.92,
+      "start_tc": "03:26:08",
+      "end_tc": "04:17:22",
+      "start_frame": 4952,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 257.92,
+      "end_s": 283.71,
+      "start_tc": "04:17:22",
+      "end_tc": "04:43:17",
+      "start_frame": 6190,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 283.71,
+      "end_s": 312.73,
+      "start_tc": "04:43:17",
+      "end_tc": "05:12:17",
+      "start_frame": 6809,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 312.73,
+      "end_s": 322.4,
+      "start_tc": "05:12:17",
+      "end_tc": "05:22:10",
+      "start_frame": 7505,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: Semi-A Cappella & Solo Violin",
+      "Velvet Male Baritone - Sir Jide",
+      "Deep Gutter-Soul Tenor - Sir Tayo",
+      "Solo acoustic violin plays a soulful, expressive 4-bar minor phrase",
+      "Verse 1: Semi-A Cappella Motown x Solo Violin",
+      "Velvet Male Baritone - Sir Jide",
+      "Solo violin swells softly with warm vibrato",
+      "Instrumental Break: Solo Violin Cadenza to Trap-Motown Ignition",
+      "Subtle sleigh bells and low 808 sub-bass hum fade in underneath the violin",
+      "Chorus: Trap-Motown Drop",
+      "Full Resonance Trio",
+      "Verse 2: Dame Ife — Trap-Motown Violin Cypher",
+      "Heavy sliding 808s & stuttering hi-hats locked with rhythmic staccato solo violin riffs",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Verse 3: Vizion Wealth — Calm Dominance Glide",
+      "Drums strip back to weeping solo violin, warm Rhodes chords, and deep steady 808 sub-bass",
+      "Deep Male Baritone - Vizion Wealth",
+      "Trap drums, B3 organ, and soaring solo violin slam back in | escalation spiral",
+      "Bridge: Semi-A Cappella & Violin Breakdown",
+      "Sir Jide & Sir Tayo",
+      "Dame Ife",
+      "Solo violin climbs to a high, emotional sustained note — 1-beat silence",
+      "Full Resonance Trio & Vizion Wealth",
+      "Outro: Return to Semi-A Cappella & Solo Violin",
+      "Beat strips back to finger snaps, soft vocal harmonies, and solo acoustic violin",
+      "Velvet Male Baritone - Sir Jide",
+      "Deep Male Baritone - Vizion Wealth"
+    ],
+    "vocal_cues": [
+      "Velvet Male Baritone - Sir Jide",
+      "Deep Gutter-Soul Tenor - Sir Tayo",
+      "Velvet Male Baritone - Sir Jide",
+      "Solo violin swells softly with warm vibrato",
+      "Subtle sleigh bells and low 808 sub-bass hum fade in underneath the violin",
+      "Full Resonance Trio",
+      "Heavy sliding 808s & stuttering hi-hats locked with rhythmic staccato solo violin riffs",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Drums strip back to weeping solo violin, warm Rhodes chords, and deep steady 808 sub-bass",
+      "Deep Male Baritone - Vizion Wealth",
+      "Trap drums, B3 organ, and soaring solo violin slam back in | escalation spiral",
+      "Sir Jide & Sir Tayo",
+      "Dame Ife",
+      "Solo violin climbs to a high, emotional sustained note — 1-beat silence",
+      "Full Resonance Trio & Vizion Wealth",
+      "Beat strips back to finger snaps, soft vocal harmonies, and solo acoustic violin",
+      "Velvet Male Baritone - Sir Jide",
+      "Deep Male Baritone - Vizion Wealth"
+    ],
+    "lyric_lines": 104
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: Semi-A Cappella & Solo Violin",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Solo acoustic violin plays a soulful, expressive 4-bar minor phrase",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Verse 1: Semi-A Cappella Motown x Solo Violin",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Solo violin swells softly with warm vibrato",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Instrumental Break: Solo Violin Cadenza to Trap-Motown Ignition",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Subtle sleigh bells and low 808 sub-bass hum fade in underneath the violin",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Trap-Motown Drop",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Full Resonance Trio",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: Dame Ife — Trap-Motown Violin Cypher",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Heavy sliding 808s & stuttering hi-hats locked with rhythmic staccato solo violin riffs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Husky Mezzo-Soprano Rap - Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 3: Vizion Wealth — Calm Dominance Glide",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Drums strip back to weeping solo violin, warm Rhodes chords, and deep steady 808 sub-bass",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Male Baritone - Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Trap drums, B3 organ, and soaring solo violin slam back in | escalation spiral",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge: Semi-A Cappella & Violin Breakdown",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sir Jide & Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Solo violin climbs to a high, emotional sustained note — 1-beat silence",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Full Resonance Trio & Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Outro: Return to Semi-A Cappella & Solo Violin",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Beat strips back to finger snaps, soft vocal harmonies, and solo acoustic violin",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Deep Male Baritone - Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S1",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 2 'silver', Act 1, 5:22, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

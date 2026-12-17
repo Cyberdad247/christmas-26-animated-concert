@@ -1,0 +1,51 @@
+# Locked cast — Christmas 26. Reference images are law: pass into every
+# generation featuring the character; exact same face/hair/outfit.
+# Paths relative to ~/workspace/christmas-26/
+house_style:
+  name: "Modern Disney/Pixar 3D cinematic render, dramatic lighting, chrome-and-glow titles"
+  style_reference: "posters/rudolph-style-reference.webp"
+  exceptions: "TRI keeps Hercules/Muse flavor in house style; Vizion Wealth is anime by design; cinematic realistic bookends only at concert start/finish"
+cast:
+  vizion_wealth:
+    name: "Vizion Wealth"
+    role: "Host/narrator-elder, director between worlds (the user himself)"
+    style: "ANIME (locked 2026-12-17)"
+    look: "Deep-green velvet long coat, gold embroidery"
+    signature_light: "anime cel light, deep green + gold"
+    reference: "posters/vizion-wealth-reference.webp"
+  resonance:
+    name: "Resonance (Sir Jide, Sir Tayo, Dame Ife)"
+    role: "Brothers + sister, African Wakandan-type culture"
+    style: "House 3D"
+    look: "Modern luxury American designer fashion with a touch of Wakandan (not full ceremonial)"
+    signature_light: "warm gold + royal accents"
+    reference: null  # no single locked sheet yet; poster art in posters/
+  tri:
+    name: "TRI (Queen Ruby, Queen Emerald, Queen Gold)"
+    role: "Three queens, Hercules/Muses flavor; never triplets"
+    style: "House 3D, Muse flavor"
+    look: "Ruby: tall, long braids, ruby gown. Emerald: curvy, voluminous curls, emerald gown. Gold: petite, finger-wave bob, gold gown. Distinct crowns."
+    signature_light: "ruby / emerald / gold"
+    reference: "posters/tri-reference.webp"
+  mr_g:
+    name: "Mr. G (Mr. C.A.A.W.)"
+    role: "Green-furred Southern trap gangsta; reluctant stage manager in skits. Never called the Grinch in copy."
+    style: "House 3D"
+    look: "Slicked green hair, pointed ears, sunglasses, long fur coat, MR.G diamond chain, gold sneakers"
+    signature_light: "green + gold"
+    reference: "posters/mr-g-reference.webp"
+  breakout_boyz:
+    name: "The Breakout Boyz"
+    role: "Four-member crew/band; rigging + lighting in skits"
+    style: "House 3D"
+    look: "Hooded black leather + sunglasses; orange bomber + dreadlocks; long hair + denim jacket; short hair + black jacket"
+    signature_light: "chrome + streetlight amber"
+    reference: "posters/breakout-boyz-reference.jpg"
+  julian_sol:
+    name: "Sir Julián Sol"
+    role: "Golden-voiced Latino bandleader/conductor"
+    style: "House 3D"
+    look: "30s, bronze skin, slicked dark hair silver streak, trimmed beard, burgundy velvet coat gold embroidery, gold sun medallion"
+    signature_light: "amber"
+    reference: "posters/julian-sol-reference.webp"
+credit: "Made by Invisioned Marketing Inc."

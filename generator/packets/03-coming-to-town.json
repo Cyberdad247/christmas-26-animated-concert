@@ -1,0 +1,408 @@
+{
+  "track": 3,
+  "title": "coming to town",
+  "cover": false,
+  "act": 1,
+  "act_title": "Arrival",
+  "duration_s": 261.56,
+  "duration": "4:22",
+  "headline_cast": [
+    "resonance"
+  ],
+  "composition": "symmetry",
+  "audio": "03 - coming to town.mp3",
+  "lyrics": "03-coming-to-town.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 26.16,
+      "start_tc": "00:00:00",
+      "end_tc": "00:26:04",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 26.16,
+      "end_s": 83.7,
+      "start_tc": "00:26:04",
+      "end_tc": "01:23:17",
+      "start_frame": 628,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 83.7,
+      "end_s": 125.55,
+      "start_tc": "01:23:17",
+      "end_tc": "02:05:13",
+      "start_frame": 2009,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 125.55,
+      "end_s": 167.4,
+      "start_tc": "02:05:13",
+      "end_tc": "02:47:10",
+      "start_frame": 3013,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 167.4,
+      "end_s": 209.25,
+      "start_tc": "02:47:10",
+      "end_tc": "03:29:06",
+      "start_frame": 4018,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 209.25,
+      "end_s": 230.17,
+      "start_tc": "03:29:06",
+      "end_tc": "03:50:04",
+      "start_frame": 5022,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 230.17,
+      "end_s": 253.71,
+      "start_tc": "03:50:04",
+      "end_tc": "04:13:17",
+      "start_frame": 5524,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 253.71,
+      "end_s": 261.56,
+      "start_tc": "04:13:17",
+      "end_tc": "04:21:13",
+      "start_frame": 6089,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro",
+      "Crisp sleigh bells | elastic slap-bass riff on the one | warm Rhodes chords | bright horn swell",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Verse 1: Sir Jide",
+      "Genre: Upbeat Motown Soul x P-Funk Groove | tight live drums | warm B3 organ | crisp handclaps",
+      "Pre-Chorus: Sir Jide & Sir Tayo",
+      "Lush 4-part harmonies climbing | sleigh bells & tambourine build | bright brass stabs",
+      "Chorus: Full Resonance Trio & Vizion Wealth",
+      "Verse 2: Dame Ife",
+      "Beat shifts: bouncy 808 sub-bass & crisp snare snap under slap-bass | playful brass hits",
+      "Verse 3: Vizion Wealth",
+      "Beat strips to warm Rhodes piano, melodic slap-bass groove, and deep steady 808 pulse",
+      "Live funk drums and blazing brass section slam back in | uplifting escalation spiral",
+      "Bridge: Sir Tayo & Sir Jide",
+      "Beat strips to finger snaps, elastic slap-bass solo, and warm B3 organ",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Chorus: Full Resonance Trio & Vizion Wealth",
+      "Outro",
+      "Extended upbeat P-Funk groove fade | slap-bass solo | brass stabs | crisp sleigh bells",
+      "Vocal: Sir Jide",
+      "Vocal: Vizion Wealth"
+    ],
+    "vocal_cues": [
+      "Crisp sleigh bells | elastic slap-bass riff on the one | warm Rhodes chords | bright horn swell",
+      "Vocal: Velvet Male Baritone - Sir Jide",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Genre: Upbeat Motown Soul x P-Funk Groove | tight live drums | warm B3 organ | crisp handclaps",
+      "Lush 4-part harmonies climbing | sleigh bells & tambourine build | bright brass stabs",
+      "Beat shifts: bouncy 808 sub-bass & crisp snare snap under slap-bass | playful brass hits",
+      "Beat strips to warm Rhodes piano, melodic slap-bass groove, and deep steady 808 pulse",
+      "Live funk drums and blazing brass section slam back in | uplifting escalation spiral",
+      "Beat strips to finger snaps, elastic slap-bass solo, and warm B3 organ",
+      "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "Extended upbeat P-Funk groove fade | slap-bass solo | brass stabs | crisp sleigh bells",
+      "Vocal: Sir Jide",
+      "Vocal: Vizion Wealth"
+    ],
+    "lyric_lines": 109
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Crisp sleigh bells | elastic slap-bass riff on the one | warm Rhodes chords | bright horn swell",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Velvet Male Baritone - Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1: Sir Jide",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Genre: Upbeat Motown Soul x P-Funk Groove | tight live drums | warm B3 organ | crisp handclaps",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Chorus: Sir Jide & Sir Tayo",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Lush 4-part harmonies climbing | sleigh bells & tambourine build | bright brass stabs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Full Resonance Trio & Vizion Wealth",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Verse 2: Dame Ife",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat shifts: bouncy 808 sub-bass & crisp snare snap under slap-bass | playful brass hits",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 3: Vizion Wealth",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat strips to warm Rhodes piano, melodic slap-bass groove, and deep steady 808 pulse",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Live funk drums and blazing brass section slam back in | uplifting escalation spiral",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge: Sir Tayo & Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Beat strips to finger snaps, elastic slap-bass solo, and warm B3 organ",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Deep Gutter-Soul Tenor - Sir Tayo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Full Resonance Trio & Vizion Wealth",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Outro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Extended upbeat P-Funk groove fade | slap-bass solo | brass stabs | crisp sleigh bells",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Sir Jide",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vocal: Vizion Wealth",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S2",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 3 'coming to town', Act 1, 4:22, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

@@ -1,0 +1,35 @@
+# Model seats for the Christmas 26 living generator.
+# HONESTY RULE: a seat is only "live" when a verified endpoint + authorized
+# credential exist. Until then the router uses the local deterministic
+# fallback and reports the seat status. No network calls are made by this
+# codebase; wiring a seat is a separate, user-approved step.
+seats:
+  codex_astra_6_4:
+    name: "Codex Astra 6.4"
+    role: "Builder/compiler seat: production-packet compilation, code, shot-system design, storyboard text"
+    intended_route: "Bifrost gateway (OpenAI-compatible) on the Camelot mesh"
+    status: "BLOCKED"
+    status_note: >-
+      gpt-6-astra was reachable only via an AgentRouter token whose
+      client-fingerprint gate blocked production use; rolled back
+      2026-10-29/30. No spoofed identity, ever.
+    unblock: "A legitimate Astra/Codex endpoint + user-provided credential via secure vault, then a router adapter behind router.py"
+    fallback: "local_template_compiler"
+  gemini_4_neon:
+    name: "Gemini 4 Neon"
+    role: "Multimodal seat: anchor-image critique, storyboard vision checks, lip-sync QC"
+    intended_route: "Bifrost gateway (OpenAI-compatible) on the Camelot mesh"
+    status: "UNVERIFIED"
+    status_note: >-
+      Historical Gemini route was gemini-3.8-flash via Bifrost. No verified
+      "Gemini 4 Neon" endpoint exists in our records; do not invent one.
+    unblock: "User confirms the exact model id + route (Bifrost alias or Google API) and provides credential via secure vault"
+    fallback: "local_geometry_qc"
+  pepper:
+    name: "Pepper"
+    role: "Orchestrator: runs the loop, gates, notebook sync (assisted sessions), reporting"
+    intended_route: "this agent seat"
+    status: "LIVE"
+    status_note: "Orchestration and local generation run today, offline."
+    unblock: "n/a"
+    fallback: "n/a"

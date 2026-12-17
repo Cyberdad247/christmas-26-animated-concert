@@ -1,0 +1,523 @@
+{
+  "track": 12,
+  "title": "Last December",
+  "cover": false,
+  "act": 2,
+  "act_title": "Hearts",
+  "duration_s": 268.6,
+  "duration": "4:29",
+  "headline_cast": [
+    "breakout_boyz",
+    "tri"
+  ],
+  "composition": "symmetry",
+  "audio": "12 - Last December.mp3",
+  "lyrics": "12-Last-December.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 26.86,
+      "start_tc": "00:00:00",
+      "end_tc": "00:26:21",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 26.86,
+      "end_s": 85.95,
+      "start_tc": "00:26:21",
+      "end_tc": "01:25:23",
+      "start_frame": 645,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 85.95,
+      "end_s": 128.93,
+      "start_tc": "01:25:23",
+      "end_tc": "02:08:22",
+      "start_frame": 2063,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 128.93,
+      "end_s": 171.9,
+      "start_tc": "02:08:22",
+      "end_tc": "02:51:22",
+      "start_frame": 3094,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 171.9,
+      "end_s": 214.88,
+      "start_tc": "02:51:22",
+      "end_tc": "03:34:21",
+      "start_frame": 4126,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 214.88,
+      "end_s": 236.37,
+      "start_tc": "03:34:21",
+      "end_tc": "03:56:09",
+      "start_frame": 5157,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 236.37,
+      "end_s": 260.54,
+      "start_tc": "03:56:09",
+      "end_tc": "04:20:13",
+      "start_frame": 5673,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 260.54,
+      "end_s": 268.6,
+      "start_tc": "04:20:13",
+      "end_tc": "04:28:14",
+      "start_frame": 6253,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro: 1980s Synth Shimmer & EMO Guitar",
+      "Soaring Female Soprano - TRI Vocal 1",
+      "Gravelly Male Spoken - Chris",
+      "Husky Mezzo-Soprano - Dame Ife",
+      "1980s gated snare crack + sliding 808 sub-bass slam in!",
+      "116 BPM Synth-Pop x Funk-Rock Pocket | elastic slap bass | clean guitar licks | gated snare",
+      "Strained Male Rock Tenor - Alex",
+      "Soulful Male Groove - Sam",
+      "Verse 2: TRI — She-Said Perspective",
+      "Warm 1980s Rhodes & synth brass swell under sliding 808s and sleigh bells",
+      "Sultry Female Alto - TRI Vocal 2",
+      "Soaring Female Soprano - TRI Vocal 1",
+      "Pre-Chorus: Dual-Crew Tension Lift",
+      "Clean guitars switch to thick high-gain distortion | tubular bells | double-kick drum roll",
+      "Alex & TRI Lead Soprano",
+      "Chorus: Full 7-Voice Ensemble — TRI x The Breakout Boyz",
+      "Full TRI & Breakout Boyz Ensemble",
+      "Verse 3: Dame Ife & Roger — The Tag-Team Cypher",
+      "Beat shifts: heavy sliding 808 glides + stuttering drill hi-hats + overdriven tenor sax stabs",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Fast Male Drill MC - Roger",
+      "Bridge: 1980s Synth & Slap-Bass Breakdown",
+      "TRI Sultry Alto & Sam",
+      "TRI Lead Soprano & Alex",
+      "Chorus: Final Celebration Drop",
+      "Full TRI & Breakout Boyz Ensemble",
+      "Outro",
+      "Guitars and 808s drop to shimmering 1980s synth chords, clean guitar arpeggio, and sleigh bells",
+      "TRI Lead Soprano",
+      "Chris & Dame Ife"
+    ],
+    "vocal_cues": [
+      "Soaring Female Soprano - TRI Vocal 1",
+      "Gravelly Male Spoken - Chris",
+      "Husky Mezzo-Soprano - Dame Ife",
+      "1980s gated snare crack + sliding 808 sub-bass slam in!",
+      "116 BPM Synth-Pop x Funk-Rock Pocket | elastic slap bass | clean guitar licks | gated snare",
+      "Strained Male Rock Tenor - Alex",
+      "Soulful Male Groove - Sam",
+      "Warm 1980s Rhodes & synth brass swell under sliding 808s and sleigh bells",
+      "Sultry Female Alto - TRI Vocal 2",
+      "Soaring Female Soprano - TRI Vocal 1",
+      "Clean guitars switch to thick high-gain distortion | tubular bells | double-kick drum roll",
+      "Alex & TRI Lead Soprano",
+      "Beat shifts: heavy sliding 808 glides + stuttering drill hi-hats + overdriven tenor sax stabs",
+      "Husky Mezzo-Soprano Rap - Dame Ife",
+      "Fast Male Drill MC - Roger",
+      "TRI Sultry Alto & Sam",
+      "TRI Lead Soprano & Alex",
+      "TRI Lead Soprano",
+      "Chris & Dame Ife"
+    ],
+    "lyric_lines": 107
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro: 1980s Synth Shimmer & EMO Guitar",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Soaring Female Soprano - TRI Vocal 1",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Gravelly Male Spoken - Chris",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Husky Mezzo-Soprano - Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "1980s gated snare crack + sliding 808 sub-bass slam in!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "116 BPM Synth-Pop x Funk-Rock Pocket | elastic slap bass | clean guitar licks | gated snare",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Strained Male Rock Tenor - Alex",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Soulful Male Groove - Sam",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2: TRI — She-Said Perspective",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Warm 1980s Rhodes & synth brass swell under sliding 808s and sleigh bells",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Sultry Female Alto - TRI Vocal 2",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Soaring Female Soprano - TRI Vocal 1",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Chorus: Dual-Crew Tension Lift",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Clean guitars switch to thick high-gain distortion | tubular bells | double-kick drum roll",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Alex & TRI Lead Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Full 7-Voice Ensemble — TRI x The Breakout Boyz",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Full TRI & Breakout Boyz Ensemble",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Verse 3: Dame Ife & Roger — The Tag-Team Cypher",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Beat shifts: heavy sliding 808 glides + stuttering drill hi-hats + overdriven tenor sax stabs",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Husky Mezzo-Soprano Rap - Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Fast Male Drill MC - Roger",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge: 1980s Synth & Slap-Bass Breakdown",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "TRI Sultry Alto & Sam",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "TRI Lead Soprano & Alex",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus: Final Celebration Drop",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Full TRI & Breakout Boyz Ensemble",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Outro",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Guitars and 808s drop to shimmering 1980s synth chords, clean guitar arpeggio, and sleigh bells",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "TRI Lead Soprano",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chris & Dame Ife",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.32,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.68,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.219,
+          "y": 0.4,
+          "row": 1
+        },
+        {
+          "x": 0.781,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.32,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.68,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.219,
+          "y": 0.4,
+          "row": 1
+        },
+        {
+          "x": 0.781,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.32,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.68,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.62,
+          "row": 0
+        },
+        {
+          "x": 0.219,
+          "y": 0.4,
+          "row": 1
+        },
+        {
+          "x": 0.781,
+          "y": 0.4,
+          "row": 1
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 7,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 7,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 7,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S11",
+    "runtime_s": 50,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 12 'Last December', Act 2, 4:29, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

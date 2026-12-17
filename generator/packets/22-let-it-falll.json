@@ -1,0 +1,389 @@
+{
+  "track": 22,
+  "title": "let it falll",
+  "cover": false,
+  "act": 4,
+  "act_title": "Dawn",
+  "duration_s": 249.12,
+  "duration": "4:09",
+  "headline_cast": [
+    "julian_sol"
+  ],
+  "composition": "asymmetry",
+  "audio": "22 - let it falll.mp3",
+  "lyrics": "22-let-it-falll.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 24.91,
+      "start_tc": "00:00:00",
+      "end_tc": "00:24:22",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 24.91,
+      "end_s": 79.72,
+      "start_tc": "00:24:22",
+      "end_tc": "01:19:17",
+      "start_frame": 598,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 79.72,
+      "end_s": 119.58,
+      "start_tc": "01:19:17",
+      "end_tc": "01:59:14",
+      "start_frame": 1913,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 119.58,
+      "end_s": 159.44,
+      "start_tc": "01:59:14",
+      "end_tc": "02:39:10",
+      "start_frame": 2870,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 159.44,
+      "end_s": 199.3,
+      "start_tc": "02:39:10",
+      "end_tc": "03:19:07",
+      "start_frame": 3826,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 199.3,
+      "end_s": 219.23,
+      "start_tc": "03:19:07",
+      "end_tc": "03:39:05",
+      "start_frame": 4783,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 219.23,
+      "end_s": 241.65,
+      "start_tc": "03:39:05",
+      "end_tc": "04:01:16",
+      "start_frame": 5261,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 241.65,
+      "end_s": 249.12,
+      "start_tc": "04:01:16",
+      "end_tc": "04:09:03",
+      "start_frame": 5800,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Resonance - lush 5-part close-mic a cappella jazz hums, soft breath",
+      "Alex - close-mic velvet croon, warm chuckle",
+      "Roger - dry center cue over silky sax flourish right",
+      "Swinging brushed snare snaps into 116 BPM 808 bounce & sleigh bells!",
+      "Alex & Resonance 5-Part Harmony - silky, effortless phrasing with real breaths",
+      "Verse 1 | intimate neo-soul lounge | warm Rhodes left | clean jazz guitar right | walking bass & 808",
+      "Resonance Lead Tenor - silky close-mic R&B phrasing",
+      "Resonance Baritone - smooth velvet counter-line",
+      "Verse 2 | smooth Chicago jazz-hop pocket | crisp rimshots | silky tenor sax stabs right",
+      "Roger - laid-back copper-grit rhythmic flow with organic breaths",
+      "Chris - deep close-mic bass vocal over sliding 808",
+      "Chorus | expansive surround swing | full brass warmth | sleigh bells | 5-part harmonies",
+      "Alex & Resonance 5-Part Harmony",
+      "Bridge | playful 360-degree call-and-response | classic choir teasing -> live jazz-funk solo",
+      "Resonance 5-Part Harmony - teasing third-person swing, panning wide L/R",
+      "Alex - close-mic playful laugh",
+      "Resonance 5-Part Harmony",
+      "Chris - deep unbothered center ad-lib",
+      "Pre-Final Lift | beat strips to Rhodes chords, upright bass & close-mic intimacy",
+      "Alex & Resonance Lead Tenor - soulful duet with audible breaths",
+      "1-beat absolute vacuum silence — crisp brass & sleigh-bell lift into F# Major!",
+      "Full Resonance & Breakout Boyz Ensemble",
+      "Outro | crackling fireplace | lone saxophone sigh right | 5-part a cappella chord fade",
+      "Resonance - warm 5-part sustained F#-Major-9 harmony",
+      "Alex & Chris - quiet close-mic sign-off"
+    ],
+    "vocal_cues": [
+      "Resonance - lush 5-part close-mic a cappella jazz hums, soft breath",
+      "Alex - close-mic velvet croon, warm chuckle",
+      "Roger - dry center cue over silky sax flourish right",
+      "Swinging brushed snare snaps into 116 BPM 808 bounce & sleigh bells!",
+      "Alex & Resonance 5-Part Harmony - silky, effortless phrasing with real breaths",
+      "Resonance Lead Tenor - silky close-mic R&B phrasing",
+      "Resonance Baritone - smooth velvet counter-line",
+      "Roger - laid-back copper-grit rhythmic flow with organic breaths",
+      "Chris - deep close-mic bass vocal over sliding 808",
+      "Alex & Resonance 5-Part Harmony",
+      "Resonance 5-Part Harmony - teasing third-person swing, panning wide L/R",
+      "Alex - close-mic playful laugh",
+      "Resonance 5-Part Harmony",
+      "Chris - deep unbothered center ad-lib",
+      "Alex & Resonance Lead Tenor - soulful duet with audible breaths",
+      "1-beat absolute vacuum silence — crisp brass & sleigh-bell lift into F# Major!",
+      "Resonance - warm 5-part sustained F#-Major-9 harmony",
+      "Alex & Chris - quiet close-mic sign-off"
+    ],
+    "lyric_lines": 93
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Resonance - lush 5-part close-mic a cappella jazz hums, soft breath",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Alex - close-mic velvet croon, warm chuckle",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Roger - dry center cue over silky sax flourish right",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Swinging brushed snare snaps into 116 BPM 808 bounce & sleigh bells!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Alex & Resonance 5-Part Harmony - silky, effortless phrasing with real breaths",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1 | intimate neo-soul lounge | warm Rhodes left | clean jazz guitar right | walking bass & 808",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Resonance Lead Tenor - silky close-mic R&B phrasing",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Resonance Baritone - smooth velvet counter-line",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2 | smooth Chicago jazz-hop pocket | crisp rimshots | silky tenor sax stabs right",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Roger - laid-back copper-grit rhythmic flow with organic breaths",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chris - deep close-mic bass vocal over sliding 808",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus | expansive surround swing | full brass warmth | sleigh bells | 5-part harmonies",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Alex & Resonance 5-Part Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge | playful 360-degree call-and-response | classic choir teasing -> live jazz-funk solo",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Resonance 5-Part Harmony - teasing third-person swing, panning wide L/R",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Alex - close-mic playful laugh",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Resonance 5-Part Harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chris - deep unbothered center ad-lib",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Pre-Final Lift | beat strips to Rhodes chords, upright bass & close-mic intimacy",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Alex & Resonance Lead Tenor - soulful duet with audible breaths",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "1-beat absolute vacuum silence — crisp brass & sleigh-bell lift into F# Major!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Full Resonance & Breakout Boyz Ensemble",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Outro | crackling fireplace | lone saxophone sigh right | 5-part a cappella chord fade",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Resonance - warm 5-part sustained F#-Major-9 harmony",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Alex & Chris - quiet close-mic sign-off",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "hero_low",
+      "blocking": [
+        {
+          "x": 0.6180339887498948,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.6180339887498948,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.3333333333333333,
+            0.6666666666666666
+          ]
+        ],
+        "horizon_y": 0.6666666666666666,
+        "rule": "hero on golden point (0.618,0.382); negative space opposite"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.5,
+          "y": 0.55,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 1,
+      "x_span": 0.0,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S21",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 22 'let it falll', Act 4, 4:09, composition=asymmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

@@ -1,0 +1,57 @@
+{
+  "passed": 10,
+  "total": 10,
+  "all_pass": true,
+  "checks": [
+    {
+      "check": "23 audio files present + ffprobe durations",
+      "pass": true,
+      "detail": "total 95:07 (5707.32s)"
+    },
+    {
+      "check": "act totals computed",
+      "pass": true,
+      "detail": "Arrival 25:44; Hearts 24:04; The Long Night 19:48; Dawn 25:31"
+    },
+    {
+      "check": "23 lyrics files present",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "locked cast references exist",
+      "pass": true,
+      "detail": "6 references"
+    },
+    {
+      "check": "manifest.json built",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "manifest branches = 23 songs",
+      "pass": true,
+      "detail": "skits 24, skit_seconds 1420"
+    },
+    {
+      "check": "manifest credit line",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "23 packets generated",
+      "pass": true,
+      "detail": "found 23"
+    },
+    {
+      "check": "every packet: credit + 3 anchors + beat map",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "check": "config files present",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

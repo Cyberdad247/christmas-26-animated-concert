@@ -1,0 +1,437 @@
+{
+  "track": 21,
+  "title": "best 4 him prt.2 (Remix)",
+  "cover": true,
+  "act": 4,
+  "act_title": "Dawn",
+  "duration_s": 246.76,
+  "duration": "4:07",
+  "headline_cast": [
+    "vizion_wealth",
+    "resonance"
+  ],
+  "composition": "symmetry",
+  "audio": "21 - best 4 him prt.2 (Remix).mp3",
+  "lyrics": "21-best-4-him-prt-2-Remix.txt",
+  "beat_map": [
+    {
+      "section": "intro",
+      "start_s": 0.0,
+      "end_s": 24.68,
+      "start_tc": "00:00:00",
+      "end_tc": "00:24:16",
+      "start_frame": 0,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse",
+      "start_s": 24.68,
+      "end_s": 78.96,
+      "start_tc": "00:24:16",
+      "end_tc": "01:18:23",
+      "start_frame": 592,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus",
+      "start_s": 78.96,
+      "end_s": 118.44,
+      "start_tc": "01:18:23",
+      "end_tc": "01:58:11",
+      "start_frame": 1895,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "verse2",
+      "start_s": 118.44,
+      "end_s": 157.93,
+      "start_tc": "01:58:11",
+      "end_tc": "02:37:22",
+      "start_frame": 2843,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "chorus2",
+      "start_s": 157.93,
+      "end_s": 197.41,
+      "start_tc": "02:37:22",
+      "end_tc": "03:17:10",
+      "start_frame": 3790,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "bridge",
+      "start_s": 197.41,
+      "end_s": 217.15,
+      "start_tc": "03:17:10",
+      "end_tc": "03:37:04",
+      "start_frame": 4738,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "final_chorus",
+      "start_s": 217.15,
+      "end_s": 239.36,
+      "start_tc": "03:37:04",
+      "end_tc": "03:59:09",
+      "start_frame": 5212,
+      "status": "PLACEHOLDER — lock by beat marking"
+    },
+    {
+      "section": "outro",
+      "start_s": 239.36,
+      "end_s": 246.76,
+      "start_tc": "03:59:09",
+      "end_tc": "04:06:18",
+      "start_frame": 5745,
+      "status": "PLACEHOLDER — lock by beat marking"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [
+      "Intro | 360-degree cathedral hall | lone marching snare panning left to center | deep sub-bass hum",
+      "Sam - crisp live marching snare cadence: pa-rum-pum-pum-pum",
+      "Chris - close-mic center, slow audible inhale",
+      "Vizion Wealth - dry close-mic center, calm poised delivery",
+      "Massive wide-stereo distorted guitar riff + mono dubstep-808 wobble slam!",
+      "Chorus | 92 BPM | D Minor | full surround soundstage | wide choir | live rock drumline",
+      "Alex - close-mic velvet-fire tenor, natural breath pickups between phrases",
+      "Verse 1 | wide stereo separation | guitar left, screeching sax right | Chicago soul-drill pocket",
+      "Roger - close-mic center, copper-grit rapid cadence with organic breaths",
+      "Chris - intimate low-register bass vocal | deep dubstep sub-wobble center",
+      "Chorus | expansive binaural depth | thunderous live toms | enveloping 360-degree choir",
+      "Alex - soaring strained-silk belt with audible human phrasing",
+      "Verse 2 | Beat strips to close-mic pulse -> panning double-time snare rolls -> surround brass",
+      "Vizion Wealth - CALM DOMINANCE GLIDE | dry center close-mic",
+      "Stuttering double-time marching snares circling stereo field | PERCUSSIVE BARRAGE",
+      "Wide stereo distorted guitars & surround war toms | ESCALATION SPIRAL",
+      "Bridge | 360-degree live drumline solo x left guitar x right saxophone duel",
+      "Breakdown | 15-second viral node | sub-bass wobble & surround stomp-claps only",
+      "Vizion Wealth & Breakout Boyz - raw stadium crowd call-and-response",
+      "1-beat absolute vacuum silence — audible collective inhale!",
+      "Final Chorus | maximum HD surround overdrive | full orchestra, choir & dubstep-808 drop",
+      "Alex, Vizion Wealth & Full Breakout Boyz",
+      "Sam - solitary snare slowing organically",
+      "Vizion Wealth - dry close-mic sign-off"
+    ],
+    "vocal_cues": [
+      "Sam - crisp live marching snare cadence: pa-rum-pum-pum-pum",
+      "Chris - close-mic center, slow audible inhale",
+      "Vizion Wealth - dry close-mic center, calm poised delivery",
+      "Massive wide-stereo distorted guitar riff + mono dubstep-808 wobble slam!",
+      "Alex - close-mic velvet-fire tenor, natural breath pickups between phrases",
+      "Roger - close-mic center, copper-grit rapid cadence with organic breaths",
+      "Chris - intimate low-register bass vocal | deep dubstep sub-wobble center",
+      "Alex - soaring strained-silk belt with audible human phrasing",
+      "Vizion Wealth - CALM DOMINANCE GLIDE | dry center close-mic",
+      "Stuttering double-time marching snares circling stereo field | PERCUSSIVE BARRAGE",
+      "Wide stereo distorted guitars & surround war toms | ESCALATION SPIRAL",
+      "1-beat absolute vacuum silence — audible collective inhale!",
+      "Sam - solitary snare slowing organically",
+      "Vizion Wealth - dry close-mic sign-off"
+    ],
+    "lyric_lines": 92
+  },
+  "lip_sync_marks": [
+    {
+      "section": "Intro | 360-degree cathedral hall | lone marching snare panning left to center | deep sub-bass hum",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sam - crisp live marching snare cadence: pa-rum-pum-pum-pum",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chris - close-mic center, slow audible inhale",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - dry close-mic center, calm poised delivery",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Massive wide-stereo distorted guitar riff + mono dubstep-808 wobble slam!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus | 92 BPM | D Minor | full surround soundstage | wide choir | live rock drumline",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Alex - close-mic velvet-fire tenor, natural breath pickups between phrases",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 1 | wide stereo separation | guitar left, screeching sax right | Chicago soul-drill pocket",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Roger - close-mic center, copper-grit rapid cadence with organic breaths",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chris - intimate low-register bass vocal | deep dubstep sub-wobble center",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Chorus | expansive binaural depth | thunderous live toms | enveloping 360-degree choir",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Alex - soaring strained-silk belt with audible human phrasing",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Verse 2 | Beat strips to close-mic pulse -> panning double-time snare rolls -> surround brass",
+      "mode": "LIP_SYNC_LEAD",
+      "why": "lead vocal line; ensemble dances"
+    },
+    {
+      "section": "Vizion Wealth - CALM DOMINANCE GLIDE | dry center close-mic",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Stuttering double-time marching snares circling stereo field | PERCUSSIVE BARRAGE",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Wide stereo distorted guitars & surround war toms | ESCALATION SPIRAL",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Bridge | 360-degree live drumline solo x left guitar x right saxophone duel",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Breakdown | 15-second viral node | sub-bass wobble & surround stomp-claps only",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Vizion Wealth & Breakout Boyz - raw stadium crowd call-and-response",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "1-beat absolute vacuum silence — audible collective inhale!",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Final Chorus | maximum HD surround overdrive | full orchestra, choir & dubstep-808 drop",
+      "mode": "LIP_SYNC",
+      "why": "chorus/hook: lead + group mouths, close/medium only"
+    },
+    {
+      "section": "Alex, Vizion Wealth & Full Breakout Boyz",
+      "mode": "DANCE_CARRIED",
+      "why": "no lead vocal: stage action / skit handoff"
+    },
+    {
+      "section": "Sam - solitary snare slowing organically",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    },
+    {
+      "section": "Vizion Wealth - dry close-mic sign-off",
+      "mode": "REVIEW",
+      "why": "confirm at beat-marking pass"
+    }
+  ],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.38,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.62,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 4,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": "S20",
+    "runtime_s": 40,
+    "placement": "before number; chapter-marked skippable intro in standalone video",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "poster art (tracks 21-23 art pending)"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 21 'best 4 him prt.2 (Remix)', Act 4, 4:07, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}
