@@ -34,3 +34,7 @@ Made by Invisioned Marketing Inc.
 - OpenCode on the VPS (DeepSeek V4.1 Flash free) built the least-resource video pipeline: beat mapping, assembly, Anya G0-G5 gates; 3 pilot cuts pass 23/23 checks.
 - Open-source lip-sync seat on VPS: SadTalker installed, proof in progress. Neural Frames evaluated ($39-$299/mo), paused unpaid.
 - Concert player: concert.html — each number goes live as it's made.
+
+## Private production workflow
+
+See [production](production/README.md) for the 23-track visualizer tools, backstage transitions, choreography coordinates and audio verification report. Source recordings, reference art and rendered videos stay outside the repository.
