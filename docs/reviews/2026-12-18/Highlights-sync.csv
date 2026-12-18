@@ -1,0 +1,5 @@
+Track,Song,Start frame,Frames,Master in frame,Windows,Min correlation,Max absolute lag at 12 kHz (samples)
+1,jingle bell rock,0,729,2091,7,0.997798,0
+4,mr.grinch,729,864,0,7,0.997795,0
+8,Rudolph red  nose,1593,864,0,7,0.998438,0
+19,what's this,2457,864,0,7,0.998263,0

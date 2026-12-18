@@ -1,0 +1,24 @@
+Act,Track,Title,Chapter seconds,Correlation at +10s,Offset in 12kHz samples
+1,1,Act 1  •  01  jingle bell rock,0.0,0.999833,0
+1,2,Act 1  •  02  silver,250.8333,0.999953,0
+1,3,Act 1  •  03  coming to town,573.25,0.999475,0
+1,4,Act 1  •  04  mr.grinch,834.8333,0.999451,0
+1,5,Act 1  •  05  Santa Claus,1025.625,0.999255,0
+1,6,Act 1  •  06  jingle bells,1288.7917,0.998873,0
+2,7,Act 2  •  07  gilded winter,0.0,0.998348,0
+2,8,Act 2  •  08  Rudolph red  nose,227.1667,0.999551,0
+2,9,Act 2  •  09  Only You Under My Tree,448.1667,0.999877,0
+2,10,Act 2  •  10  Gettin' Nuttin' For Christmas (Remix),680.5417,0.999739,0
+2,11,Act 2  •  11  Only You Under My Tree (Remix),897.75,0.999693,0
+2,12,Act 2  •  12  Last December,1174.9583,0.999066,0
+3,13,Act 3  •  13  last Christmas,0.0,0.999231,0
+3,14,Act 3  •  14  North Pole Bounce (Remix),210.0,0.999199,0
+3,15,Act 3  •  15  alone December,418.6667,0.999605,0
+3,16,Act 3  •  16  Dancing around the tree,719.4583,0.999527,0
+3,17,Act 3  •  17  most wonderful time,946.625,0.999797,0
+4,18,Act 4  •  18  Joy to the World,0.0,0.999626,0
+4,19,Act 4  •  19  what's this,306.0,0.999099,0
+4,20,Act 4  •  20  best for him,526.8333,0.999096,0
+4,21,Act 4  •  21  best 4 him prt.2 (Remix),802.375,0.998899,0
+4,22,Act 4  •  22  let it falll,1049.1667,0.999991,0
+4,23,Act 4  •  23  please get here,1298.2917,0.999272,0

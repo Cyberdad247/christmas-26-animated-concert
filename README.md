@@ -28,7 +28,11 @@ in Watch links as videos publish.
 
 Made by Invisioned Marketing Inc.
 
-## Production status (2026-12-17)
+## Production status (2026-12-18)
+
+The [four-act music review](docs/reviews/2026-12-18/README.md) covers all 23 tracks in 1:35:08. It includes the Bifrost sequence and three full pilots. All 161 sampled audio windows matched their expected positions. Character animation, lip-sync review, skits and bookends remain open.
+
+## Previous milestone (2026-12-17)
 - Pilots drafted full-length: mr.grinch (sync v2, section-timed to waveform), Rudolph red nose, what's this. Animation scenes + true lip sync still in progress.
 - ChatGPT seated as script/shot-list builder; G0 Installment 01 (skits S0-S5 + track 01 shot bible) in docs/.
 - OpenCode on the VPS (DeepSeek V4.1 Flash free) built the least-resource video pipeline: beat mapping, assembly, Anya G0-G5 gates; 3 pilot cuts pass 23/23 checks.

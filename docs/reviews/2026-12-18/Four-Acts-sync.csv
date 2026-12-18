@@ -1,0 +1,24 @@
+Track,Song,Start frame,Frames,Master in frame,Windows,Min correlation,Max absolute lag at 12 kHz (samples)
+1,jingle bell rock,0,6020,0,7,0.997723,0
+2,silver,6020,7738,0,7,0.999564,0
+3,coming to town,13758,6278,0,7,0.999089,0
+4,mr.grinch,20036,4579,0,7,0.998028,0
+5,Santa Claus,24615,6316,0,7,0.998437,0
+6,jingle bells,30931,6134,0,7,0.998543,0
+7,gilded winter,37065,5452,0,7,0.999315,0
+8,Rudolph red  nose,42517,5304,0,7,0.999276,0
+9,Only You Under My Tree,47821,5577,0,7,0.999391,0
+10,Gettin' Nuttin' For Christmas (Remix),53398,5213,0,7,0.997297,0
+11,Only You Under My Tree (Remix),58611,6653,0,7,0.998052,0
+12,Last December,65264,6447,0,7,0.997617,0
+13,last Christmas,71711,5040,0,7,0.998563,0
+14,North Pole Bounce (Remix),76751,5008,0,7,0.998502,0
+15,alone December,81759,7219,0,7,0.99817,0
+16,Dancing around the tree,88978,5452,0,7,0.999009,0
+17,most wonderful time,94430,5799,0,7,0.99864,0
+18,Joy to the World,100229,7344,0,7,0.997991,0
+19,what's this,107573,5300,0,7,0.997613,0
+20,best for him,112873,6613,0,7,0.99922,0
+21,best 4 him prt.2 (Remix),119486,5923,0,7,0.99658,0
+22,let it falll,125409,5979,0,7,0.999093,0
+23,please get here,131388,5597,0,7,0.998633,0
