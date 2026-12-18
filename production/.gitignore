@@ -1,0 +1,17 @@
+*
+!.gitignore
+!README.md
+!Geometry/
+!Geometry/**
+**/__pycache__/
+*.pyc
+*.mp3
+*.mp4
+*.wav
+*.zip
+*.webp
+*.yuv
+*.env
+**/T01/env
+**/T01/progress
+**/T01/stage
