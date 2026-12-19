@@ -23,12 +23,24 @@ the Camelot VPS.
 - `generator/` — packet compiler, geometry engine, timing, gates
   (23 production packets in `generator/packets/`)
 
-Audio and video live on YouTube (Private-first rollout); track cards plug
-in Watch links as videos publish.
+The site uses Watch links as videos publish. The repository also tracks cinematic media with Git LFS. Repository visibility and YouTube visibility are independent.
 
 Made by Invisioned Marketing Inc.
 
-## Production status (2026-12-18)
+## Cinematic verification · 2026-12-19
+
+The [cinematics directory](cinematics/) contains 23 standalone track entries and three ordered byte ranges of one 5,678,410,319-byte film. The split files share the MP4 extension but require reassembly for playback. See the [film manifest](cinematics/00-christmas26-full-concert.SHA256SUMS.txt).
+
+Run the [Anya and Merlin verification bootstrap](docs/verification/Christmas26-Anya-Merlin-Bootstrap.md) in the authorized operator workspace. For a quick offline check, use Python 3.10+ and Git from the repository root.
+
+```sh
+python3 tools/verify_cinematics.py
+python3 -m unittest discover -s tools -p 'test_verify_cinematics.py'
+```
+
+The default command checks committed pointers only. With actual local LFS files, add `--media cinematics` to check all bytes, or `--media cinematics --film-only` for the three parts and combined film. These commands neither download assets nor write a reconstructed film. A successful hash check still requires a separate playback, performance and release review.
+
+## Earlier music review (2026-12-18)
 
 The [four-act music review](docs/reviews/2026-12-18/README.md) covers all 23 tracks in 1:35:08. It includes the Bifrost sequence and three full pilots. All 161 sampled audio windows matched their expected positions. Character animation, lip-sync review, skits and bookends remain open.
 
