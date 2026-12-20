@@ -29,3 +29,11 @@ jobs:
           if git ls-files output/ private/ media/ .vercel/ | grep -q .; then
             echo 'Private or generated files tracked'; exit 1
           fi
+      - name: Check static site and catalog (offline)
+        run: |
+          node tools/build-static.mjs
+          python3 tools/check_site.py
+      - name: Check cinematic LFS index and checksum manifests (offline)
+        run: |
+          python3 tools/verify_cinematics.py
+          python3 -m unittest discover -s tools -p 'test_verify_cinematics.py'

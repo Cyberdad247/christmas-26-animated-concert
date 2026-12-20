@@ -2,7 +2,7 @@
 Checks files, references, verified durations, packets, credit line."""
 import json
 from . import CREDIT
-from .catalog import ROOT, GEN_ROOT, ACTS, SONGS, audio_path, lyrics_path, slug
+from .catalog import ROOT, GEN_ROOT, ACTS, SONGS, NO_LYRICS, audio_path, lyrics_path, slug
 from .timing import all_timings
 from .tree import REFERENCES
 
@@ -17,8 +17,9 @@ def run_gates() -> dict:
           f"total {t['total']} ({t['total_seconds']}s)")
     check("act totals computed", len(t["acts"]) == len(ACTS),
           "; ".join(f"{a['title']} {a['duration']}" for a in t["acts"].values()))
-    check(f"{len(SONGS)} lyrics files present",
-          all(lyrics_path(n).exists() for n, *_ in SONGS))
+    lyric_songs = [n for n, *_ in SONGS if n not in NO_LYRICS]
+    check(f"{len(lyric_songs)} lyrics files present",
+          all(lyrics_path(n).exists() for n in lyric_songs))
     missing_refs = [r for r in REFERENCES if not (ROOT / "posters" / r).exists()]
     check("locked cast references exist", not missing_refs,
           f"missing: {missing_refs}" if missing_refs else f"{len(REFERENCES)} references")

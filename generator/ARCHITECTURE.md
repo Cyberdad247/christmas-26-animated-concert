@@ -5,7 +5,7 @@ code (`generator/` package, Python 3 stdlib only, offline) plus the
 NotebookLM notebook **"Christmas 26 — Animated Concert"** as living
 mirror. Local files are the record; the notebook is where packets,
 anchor maps, and Studio imagery accumulate so the system that generates
-song 23 has learned from songs 1–22.
+song 24 has learned from songs 1–23.
 
 Design sources: `../CONCERT-DESIGN.md` (concert bible, skits, cinematic
 bookends amendment), `../LIVING-GENERATOR.md` (organ definitions),
@@ -18,9 +18,9 @@ bookends amendment), `../LIVING-GENERATOR.md` (organ definitions),
 | Layer | Contents | Where |
 |---|---|---|
 | Roots | Locked cast bible, house style, reference images, design docs | `config/cast.yaml`, `../posters/*-reference.*`, design MDs |
-| Trunk | Spine — "dreams don't come true… visions do" — four acts, cinematic realistic bookends | `manifest.json` trunk; Act I Arrival 1–6, II Hearts 7–12, III The Long Night 13–17, IV Dawn 18–23 |
-| Branches | 23 songs, exact titles/capitalization, covers flagged (10, 11, 14, 21) | `generator/catalog.py`, `manifest.json` branches |
-| Leaves | Per song: skit slot (S0–S23), 3 anchor frames, production packet, standalone video | `packets/`, `../concert/numbers/` (release) |
+| Trunk | Spine — "dreams don't come true… visions do" — four acts, an encore, cinematic realistic bookends | `manifest.json` trunk; Act I Arrival 1–6, II Hearts 7–12, III The Long Night 13–17, IV Dawn 18–23, V Encore 24 |
+| Branches | 24 songs, exact titles/capitalization, covers flagged (10, 11, 14, 21, 24) | `generator/catalog.py`, `manifest.json` branches |
+| Leaves | Per song: skit slot (S0–S23; the encore has no skit), 3 anchor frames, production packet, standalone video | `packets/`, `../concert/numbers/` (release) |
 
 Growth is branching, never replacement: no generated output may
 contradict the roots (cast locks, spine, credit line).
@@ -107,10 +107,12 @@ Act I.
 
 ## 5. Quality gates
 
-`gates.py` (all must pass; report in `gate-report.json`): 23 audio
+`gates.py` (all must pass; report in `gate-report.json`): 24 audio
 files with ffprobe durations; act totals; 23 lyrics files; locked cast
-references exist; manifest built with 23 branches + credit; 23 packets;
+references exist; manifest built with 24 branches + credit; 24 packets;
 every packet carries credit + 3 anchors + beat map; configs present.
+The encore (track 24) has no lyric sheet yet, so 23 lyric files are
+expected by `gates.py`.
 Human/model gates layered on top at production time: anchor vs
 reference consistency, mouths 1–2 frames before phoneme, dance hits on
 beat, family-friendly, credit on every asset.
@@ -123,7 +125,7 @@ clients. Sync is one-way local → notebook per production step: upload
 packet MDs / anchor maps as sources or saved notes, generate Studio
 infographic/slide-deck anchor imagery, pull conclusions back into local
 files (the record). Re-upload design docs after amendments. The
-notebook already holds all 23 songs, design docs, and the 75-poster
+notebook already holds all 24 songs, design docs, and the 75-poster
 book; anchor-map, timing/lip-sync, and living-generator-protocol notes
 are being added in assisted sessions.
 
@@ -136,7 +138,7 @@ credits over S23 wrap party). Numbers/skits stay house animated style;
 Vizion Wealth anime throughout. Standalone videos carry a 3-second
 realistic sting.
 
-Outputs: full concert film (~2:03 with skits + bookends), 23 standalone
+Outputs: full concert film (~2:03 with skits + bookends, plus the encore), 24 standalone
 videos (skit intro chapter-marked + title card + number + end card,
 1920×1080 master, 1080×1920 verticals), "Backstage in Vizionville"
 skits film/playlist, poster thumbnails. Playlist order = concert
@@ -150,5 +152,5 @@ generator/
   config/   models.yaml  cast.yaml
   generator/  catalog.py tree.py timing.py geometry.py
               packet.py gates.py router.py cli.py
-  packets/  01-jingle-bell-rock.json/.md … 23-please-get-here.json/.md
+  packets/  01-jingle-bell-rock.json/.md … 24-this-christmas.json/.md
 ```

@@ -50,6 +50,7 @@ ACTS.append({"n": 5, "title": "Encore", "tracks": [24], "function": "London Fros
 # Skit attached BEFORE each track (CONCERT-DESIGN §6.4/§6.6); S23 is outro.
 SKIT_BEFORE = {n: f"S{n-1}" for n in range(1, 24)}
 SKIT_BEFORE[24] = None
+NO_LYRICS = {24}  # London Frost encore has no lyric sheet yet
 SKIT_RUNTIME = {"S0": 90, "S6": 120, "S12": 120, "S17": 150, "S23": 120}
 def skit_runtime(skit: str) -> int:
     if skit is None: return 0

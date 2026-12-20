@@ -55,3 +55,32 @@ class VerificationTests(unittest.TestCase):
     def test_repository_index(self):
         entries, _ = v.inventory(v.git("rev-parse", "HEAD").strip())
         self.assertEqual(len(entries), 26)
+
+    def test_v2_manifest(self):
+        text = "# header\n" + "0" * 64 + "  10  film.mp4\n" + "1" * 64 + "  20  track.mp4\n"
+        entries = v.parse_manifest_v2(text)
+        self.assertEqual(entries["film.mp4"], ("0" * 64, 10))
+        self.assertEqual(len(entries), 2)
+        with self.assertRaisesRegex(ValueError, "malformed"):
+            v.parse_manifest_v2("bad row\n")
+        with self.assertRaisesRegex(ValueError, "duplicate"):
+            v.parse_manifest_v2("0" * 64 + "  1  a.mp4\n" + "1" * 64 + "  1  a.mp4\n")
+
+    def test_v2_repository_index(self):
+        entries = v.inventory_v2(v.git("rev-parse", "HEAD").strip())
+        self.assertEqual(len(entries), 24)
+        self.assertIn(v.V2_BASE + ".mp4", entries)
+        self.assertIn("23-please-get-here.animated.mp4", entries)
+
+    def test_v2_files(self):
+        folder = self.root / "v2"
+        folder.mkdir()
+        name = v.V2_BASE + ".mp4"
+        data = b"film"
+        (folder / name).write_bytes(data)
+        entries = {name: (hashlib.sha256(data).hexdigest(), len(data))}
+        v.verify_v2_files(folder, entries)
+        v.verify_v2_files(folder, entries, film_only=True)
+        (folder / name).write_bytes(b"xxxx")
+        with self.assertRaisesRegex(ValueError, "digest mismatch"):
+            v.verify_v2_files(folder, entries)

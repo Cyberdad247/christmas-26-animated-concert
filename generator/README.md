@@ -18,15 +18,19 @@ python3 -m generator.cli status       # model-seat status
 
 See [Motion Edition](motion/README.md) for the 24-track Sculta build and film assembly. The encore follows S23 and has no extra skit. Lyrics and performance approval remain pending.
 
-## Proven (ran 2026-12-17)
+## Proven (catalog checked 2026-12-20)
 
-- Manifest: 23 branches, music **95:07** by ffprobe (5,707.32s; the
-  Suno listing's 94:58 rounds), acts Arrival 25:44 / Hearts 24:04 /
-  The Long Night 19:48 / Dawn 25:31, 24 skits = 1,420s (23:40).
-- 23 packets generated, each with beat-map skeleton (24fps), lip-sync
+- Manifest: 24 branches (23 songs plus the London Frost encore), music
+  **99:41** by ffprobe (5,981.3s), acts Arrival 25:44 / Hearts 24:04 /
+  The Long Night 19:48 / Dawn 25:31 / Encore 4:34, 24 skits = 1,420s
+  (23:40). The encore follows S23 and has no skit.
+- 24 packets generated, each with beat-map skeleton (24fps), lip-sync
   vs dance marks parsed from lyric structure, 3 geometric anchor specs
   with blocking coordinates, skit slot, render spec, gate checklist.
-- Gates: **10/10 PASS** (`gate-report.json`).
+  The encore has no lyric sheet yet, so 23 lyric files are expected.
+- Gates: **10/10 PASS** in the checked-in `gate-report.json`, which is
+  the 2026-12-18 23-track snapshot. Re-run `python3 -m generator.cli gates`
+  with audio, lyrics and posters in place to refresh it for 24 tracks.
 
 ## Pending / not claimed
 

@@ -17,7 +17,7 @@ All 24 songs share a 3D stage renderer, with retained pilot excerpts on tracks 1
 
 ## Motion Edition and London Frost encore
 
-The four original acts are followed by track 24, **This Christmas** (4:34). The MP3 credits 1vizionrecords. London Frost is the performance name from the title. The [player](concert.html#24) loads numbered local MP4s without uploading them. Public builds include a silent eight-second excerpt. The original film and LFS set retain their original numbering and hashes.
+The four original acts are followed by track 24, **This Christmas** (4:34). The MP3 credits 1vizionrecords. London Frost is the performance name from the title. The [player](concert.html#24) loads numbered local MP4s without uploading them. Public builds include a silent seven-second excerpt. The original film and LFS set retain their original numbering and hashes.
 
 [Motion pipeline](generator/motion/README.md) · [24-track technical results](generator/motion/results.csv) · [Encore packet](generator/packets/24-this-christmas.md)
 
@@ -31,7 +31,7 @@ the Camelot VPS.
 
 - `index.html` — least-resource static concert site (single file, no
   dependencies, no build step)
-- `artwork/` — 23 cover images
+- `artwork/` — 24 cover images
 - `docs/` — concert design bible, living generator spec, animation concepts
 - `generator/` — packet compiler, geometry engine, timing, gates
   (24 production packets in `generator/packets/`)
@@ -44,14 +44,20 @@ Made by Invisioned Marketing Inc.
 
 The [cinematics directory](cinematics/) contains 23 standalone track entries and three ordered byte ranges of one 5,678,410,319-byte film. The split files share the MP4 extension but require reassembly for playback. See the [film manifest](cinematics/00-christmas26-full-concert.SHA256SUMS.txt).
 
+The [cinematics-v2 directory](cinematics-v2/) contains 23 animated masters and one 916 MB full film, listed in [its checksum manifest](cinematics-v2/00-christmas26-full-concert.animated.SHA256SUMS.txt). Both film sets cover the original 23-track show. The London Frost encore (track 24, This Christmas) has artwork and a silent preview on the site, but no film master in either LFS set. The catalog manifest carries all 24 tracks.
+
+**Release policy:** full masters stay private. The public site serves silent previews only; full videos play from local files or authenticated storage. See [RIGHTS.md](RIGHTS.md).
+
 Run the [Anya and Merlin verification bootstrap](docs/verification/Christmas26-Anya-Merlin-Bootstrap.md) in the authorized operator workspace. For a quick offline check, use Python 3.10+ and Git from the repository root.
 
 ```sh
+node tools/build-static.mjs
+python3 tools/check_site.py
 python3 tools/verify_cinematics.py
 python3 -m unittest discover -s tools -p 'test_verify_cinematics.py'
 ```
 
-The default command checks committed pointers only. With actual local LFS files, add `--media cinematics` to check all bytes, or `--media cinematics --film-only` for the three parts and combined film. These commands neither download assets nor write a reconstructed film. A successful hash check still requires a separate playback, performance and release review.
+The default command checks committed pointers only, for both `cinematics/` and `cinematics-v2/`. With actual local LFS files, add `--media cinematics` to check v1 bytes, `--media-v2 cinematics-v2` to check the v2 masters and film, or add `--film-only` for the films only. These commands neither download assets nor write a reconstructed film. A successful hash check still requires a separate playback, performance and release review.
 
 ## Earlier music review (2026-12-18)
 
