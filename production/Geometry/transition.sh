@@ -1,0 +1,3 @@
+set -e
+python Geometry/skit.py 'media/01 - jingle bell rock.mp3' 'media/02 - silver.mp3'
+ffmpeg -v error -y -ss 245.8 -i Christmas26-Jingle-Bell-Rock.mp4 -i stage.mp4 -t 8 -i films/T02.mp4 -i transition.wav -filter_complex "[0:v]scale=960:540,setsar=1,fps=24,tpad=stop_mode=clone:stop_duration=1,trim=end_frame=120,setpts=PTS-STARTPTS[a];[1:v]setsar=1,setpts=PTS-STARTPTS[b];[2:v]setsar=1,setpts=PTS-STARTPTS[c];[a][b][c]concat=n=3:v=1:a=0,setpts=N/(24*TB)[v]" -map '[v]' -map 3:a -metadata artist=1vizionrecords -metadata comment='Made by Invisioned Marketing Inc.' -r 24 -fps_mode cfr -c:v libx264 -crf 18 -preset veryfast -c:a aac -b:a 224k -movflags +faststart Christmas26-S01.mp4
