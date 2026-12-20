@@ -11,6 +11,19 @@ This file is a tracking note, not legal advice. The producer confirms each item 
 - Release one track at a time, after its technical checks and the producer's approval pass.
 - Every asset carries the credit line: Made by Invisioned Marketing Inc.
 
+## Release gate
+
+Run `python3 tools/check_release.py <master>.mp4` on each master before release. The six checks are: catalog match, full-length duration, clean video decode, stereo AAC audio, audible sound level, SHA-256 integrity. The tool prints PASS or FAIL for each check and the file digest for the release record.
+
+## Release line status · 2026-12-20
+
+From the shared release thread:
+
+- Track 01 `Jingle Bell Rock` and track 02 `Silver` have full-length masters verified with sound in the private release line (540p, 24 fps, about 101 MB each).
+- Private cloud storage and authenticated Vercel playback are not set up yet. No full recording has a public upload or a public streaming link.
+- Tracks 03–24 wait in concert order. Each track needs the release gate and the rights review before it goes out.
+- Cinematic character refinement for track 01 is open.
+
 ## Track status
 
 Status values: `ORIGINAL` (first-party work), `COVER` (third-party song, licence needed), `TO CONFIRM` (not recorded yet).

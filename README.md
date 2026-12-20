@@ -54,10 +54,18 @@ Run the [Anya and Merlin verification bootstrap](docs/verification/Christmas26-A
 node tools/build-static.mjs
 python3 tools/check_site.py
 python3 tools/verify_cinematics.py
-python3 -m unittest discover -s tools -p 'test_verify_cinematics.py'
+python3 -m unittest discover -s tools -p 'test_*.py'
 ```
 
 The default command checks committed pointers only, for both `cinematics/` and `cinematics-v2/`. With actual local LFS files, add `--media cinematics` to check v1 bytes, `--media-v2 cinematics-v2` to check the v2 masters and film, or add `--film-only` for the films only. These commands neither download assets nor write a reconstructed film. A successful hash check still requires a separate playback, performance and release review.
+
+Before a track goes out, run the release gate on its master (needs `ffmpeg` and `ffprobe` on PATH):
+
+```sh
+python3 tools/check_release.py path/to/01-jingle-bell-rock.animated.mp4
+```
+
+The gate checks the catalog match, full-length duration, clean video decode, stereo AAC audio, audible sound level and SHA-256 integrity. It reads local files only and prints the digest for the release record. Add `--track N` if the file name has no track number, or `--sha256 HEX` to compare with a digest you hold. The gate is a technical check; the rights review in [RIGHTS.md](RIGHTS.md) still applies.
 
 ## Earlier music review (2026-12-18)
 

@@ -36,4 +36,4 @@ jobs:
       - name: Check cinematic LFS index and checksum manifests (offline)
         run: |
           python3 tools/verify_cinematics.py
-          python3 -m unittest discover -s tools -p 'test_verify_cinematics.py'
+          python3 -m unittest discover -s tools -p 'test_*.py'
