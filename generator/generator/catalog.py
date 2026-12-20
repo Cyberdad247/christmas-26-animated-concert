@@ -1,4 +1,4 @@
-"""Song catalog: the 23 branches of the World Tree. Source of truth for
+"""Song catalog: the concert branches of the World Tree. Source of truth for
 track order, acts, skit attachment, headline cast. Titles keep exact
 capitalization from the Suno playlist / CONCERT-DESIGN.md."""
 from pathlib import Path
@@ -42,12 +42,17 @@ SONGS = [
     (21, "best 4 him prt.2 (Remix)", True, ["vizion_wealth", "resonance"], "symmetry"),
     (22, "let it falll", False, ["julian_sol"], "asymmetry"),
     (23, "please get here", False, ["resonance", "vizion_wealth"], "symmetry"),
+    (24, "This Christmas", True, ["london_frost"], "symmetry"),
 ]
+
+ACTS.append({"n": 5, "title": "Encore", "tracks": [24], "function": "London Frost joins after the four original acts."})
 
 # Skit attached BEFORE each track (CONCERT-DESIGN §6.4/§6.6); S23 is outro.
 SKIT_BEFORE = {n: f"S{n-1}" for n in range(1, 24)}
+SKIT_BEFORE[24] = None
 SKIT_RUNTIME = {"S0": 90, "S6": 120, "S12": 120, "S17": 150, "S23": 120}
 def skit_runtime(skit: str) -> int:
+    if skit is None: return 0
     return SKIT_RUNTIME.get(skit, 50 if skit in
         {"S3", "S9", "S11", "S14", "S19", "S22"} else 40)
 

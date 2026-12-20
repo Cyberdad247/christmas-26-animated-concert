@@ -2,7 +2,7 @@
 Checks files, references, verified durations, packets, credit line."""
 import json
 from . import CREDIT
-from .catalog import ROOT, GEN_ROOT, SONGS, audio_path, lyrics_path, slug
+from .catalog import ROOT, GEN_ROOT, ACTS, SONGS, audio_path, lyrics_path, slug
 from .timing import all_timings
 from .tree import REFERENCES
 
@@ -12,12 +12,12 @@ def run_gates() -> dict:
         checks.append({"check": name, "pass": bool(ok), "detail": detail})
 
     t = all_timings()
-    check("23 audio files present + ffprobe durations",
-          len(t["songs"]) == 23 and all(s["duration_s"] > 60 for s in t["songs"].values()),
+    check(f"{len(SONGS)} audio files present + ffprobe durations",
+          len(t["songs"]) == len(SONGS) and all(s["duration_s"] > 60 for s in t["songs"].values()),
           f"total {t['total']} ({t['total_seconds']}s)")
-    check("act totals computed", len(t["acts"]) == 4,
+    check("act totals computed", len(t["acts"]) == len(ACTS),
           "; ".join(f"{a['title']} {a['duration']}" for a in t["acts"].values()))
-    check("23 lyrics files present",
+    check(f"{len(SONGS)} lyrics files present",
           all(lyrics_path(n).exists() for n, *_ in SONGS))
     missing_refs = [r for r in REFERENCES if not (ROOT / "posters" / r).exists()]
     check("locked cast references exist", not missing_refs,
@@ -26,11 +26,11 @@ def run_gates() -> dict:
     check("manifest.json built", manifest.exists())
     if manifest.exists():
         m = json.loads(manifest.read_text())
-        check("manifest branches = 23 songs", m["totals"]["songs"] == 23,
+        check("manifest matches catalog", m["totals"]["songs"] == len(SONGS),
               f"skits {m['totals']['skits']}, skit_seconds {m['totals']['skit_seconds']}")
         check("manifest credit line", m["credit"] == CREDIT)
     packets = sorted((GEN_ROOT / "packets").glob("*.json"))
-    check("23 packets generated", len(packets) == 23, f"found {len(packets)}")
+    check(f"{len(SONGS)} packets generated", len(packets) == len(SONGS), f"found {len(packets)}")
     bad = []
     for n, title, *_ in SONGS:
         p = GEN_ROOT / "packets" / f"{n:02d}-{slug(title)}.json"

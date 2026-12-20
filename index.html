@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Christmas 26 — Least-Resource Concert Site</title>
+  <title>Christmas 26 — Motion Edition</title>
 <style>
   :root {
     --bg:#0a0a0f; --bg-subtle:#12121a; --card:#1a1a24;
@@ -54,9 +54,17 @@
     <header class='hero'>
       <h1>Christmas 26</h1>
       <div class='sub'>Animated Concert</div>
-      <div class="runtime">runtime ~2:03 with skits and cinematic realistic bookends</div>
+      <div class="runtime">24 songs · Four acts and an encore · 1vizionrecords</div>
       <div class="credit">Made by Invisioned Marketing Inc.</div>
     </header>
+    <section id="encore" aria-label="Encore" style="background:#0b1728;border:1px solid #455169;border-radius:18px;padding:clamp(16px,4vw,42px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:28px;align-items:center">
+      <video controls muted loop playsinline preload="none" poster="artwork/24.jpg" style="width:100%;border-radius:10px" aria-label="Silent animation preview for This Christmas" src="frost.webm"></video>
+      <div><small style="color:#9cdafa;letter-spacing:.18em">24 &nbsp; / &nbsp; ENCORE</small>
+      <h2 style="font:normal clamp(32px,5vw,60px) Georgia;margin:12px 0">This Christmas</h2>
+      <p>London Frost &nbsp; · &nbsp; 4:34</p>
+      <p>Watch the silent preview or open the concert player to play your own review files.</p>
+      <a style="display:inline-block;padding:12px 18px;border-radius:24px;background:#ffdb90;color:#101527;font-weight:bold;text-decoration:none" href="concert.html#24">Open concert player →</a></div>
+    </section>
     <!-- Acts -->
     <div class='acts'>
       <div class='act'><h3>I Arrival (25:44)</h3></div>
@@ -273,13 +281,12 @@
         <button class='play-btn' data-track='23'>Play</button>
         
       </article>
+      <article class='track-card' tabindex='0'>
+        <div class='number'>Track 24</div><img class='art' src='artwork/24.jpg' alt='London Frost on the crystal stage'>
+        <div class='title'>This Christmas</div><div class='duration'>4:34 · London Frost</div><div class='skit'>Encore</div>
+        <button class='play-btn' data-track='24'>Open player</button>
+      </article>
     </section>
-    <!-- Shared audio element (preload=none) -->
-    <audio class='shared-audio' preload='none'>
-      <source src='audio/NN - title.mp3' type='audio/mpeg'>
-      Your browser does not support the audio element.
-    </audio>
-    <div class='no-audio'>Audio not available. This site is static; audio plays on the full concert platform.</div>
     <!-- Cast section -->
     <section class='gen-section'>
       <h3>Cast</h3>
@@ -329,21 +336,11 @@
       document.documentElement.classList.remove('no-js');
     </script>
     <noscript><p style='color:red;'>JavaScript is disabled. Content is fully readable without JS.</p></noscript>
-    <!-- Shared audio player toggle -->
     <script>
-      const aud = document.querySelector('.shared-audio');
-      const btns = document.querySelectorAll('.play-btn');
-      btns.forEach(b => {
-        b.addEventListener('click', e => {
-          e.preventDefault();
-          aud.src = 'audio/' + e.target.dataset.track + ' - ' + document.querySelector('.track-card.number').innerText.replace('Track ', '') + '.mp3';
-          aud.play().catch(() => { showNoAudio(); });
-        });
-      });
-      function showNoAudio() {
-        document.querySelector('.no-audio').style.display='block';
-        aud.style.display='none';
-      }
+    document.querySelectorAll('.play-btn').forEach(button => {
+      button.textContent = 'Open player';
+      button.onclick = () => { location.href = 'concert.html#' + button.dataset.track; };
+    });
     </script>
   </div> <!-- /container -->
 <p style="text-align:center"><a href="concert.html">▶ Watch the concert, video by video</a></p></body>

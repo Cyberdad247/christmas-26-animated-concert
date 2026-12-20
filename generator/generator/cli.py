@@ -1,7 +1,7 @@
 """CLI: python3 -m generator.cli {build-tree|packet <n|all>|gates|status}
 Run from ~/workspace/christmas-26/generator/ . Offline, stdlib only."""
 import json, sys
-from .catalog import GEN_ROOT
+from .catalog import GEN_ROOT, SONGS
 from .tree import build_manifest
 from .packet import build_packet
 from .gates import run_gates
@@ -19,7 +19,7 @@ def main(argv=None) -> int:
               f"({m['totals']['skit_seconds']}s)")
     elif cmd == "packet":
         which = argv[1] if len(argv) > 1 else "all"
-        nums = range(1, 24) if which == "all" else [int(which)]
+        nums = [s[0] for s in SONGS] if which == "all" else [int(which)]
         for n in nums:
             p = build_packet(n)
             print(f"packet {n:02d} {p['title']} ({p['duration']}) "

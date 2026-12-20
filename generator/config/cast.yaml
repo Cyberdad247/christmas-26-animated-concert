@@ -6,6 +6,9 @@ house_style:
   style_reference: "posters/rudolph-style-reference.webp"
   exceptions: "TRI keeps Hercules/Muse flavor in house style; Vizion Wealth is anime by design; cinematic realistic bookends only at concert start/finish"
 cast:
+  london_frost:
+    name: "London Frost"
+    status: "Encore performance name, trio staging provisional"
   vizion_wealth:
     name: "Vizion Wealth"
     role: "Host/narrator-elder, director between worlds (the user himself)"

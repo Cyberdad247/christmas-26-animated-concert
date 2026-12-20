@@ -7,14 +7,16 @@ import json, re
 from . import CREDIT
 from .catalog import (GEN_ROOT, SONGS, SKIT_BEFORE, skit_runtime,
                       audio_path, lyrics_path, slug, act_of)
-from .timing import duration_s, mmss, beat_map
+from .timing import frame_of, timecode, duration_s, mmss, beat_map
 from .geometry import anchor_specs
 from .router import route
 
-CAST_COUNT = {"vizion_wealth": 1, "resonance": 3, "tri": 3, "mr_g": 1,
+CAST_COUNT = {"london_frost": 3, "vizion_wealth": 1, "resonance": 3, "tri": 3, "mr_g": 1,
               "breakout_boyz": 4, "julian_sol": 1}
 
 def lyric_structure(n: int) -> dict:
+    if n == 24 and not lyrics_path(n).exists():
+        return {"sections": [], "vocal_cues": [], "lyric_lines": 0, "status": "lyrics pending"}
     text = lyrics_path(n).read_text(errors="replace")
     sections = re.findall(r"^\[(.+?)\]\s*$", text, re.M)
     vocal_cues = [s for s in sections if not re.search(
@@ -77,6 +79,15 @@ def build_packet(n: int) -> dict:
                   f"credit present: {CREDIT}"],
         "credit": CREDIT,
     }
+    if n == 24:
+        cues = json.loads((GEN_ROOT / "motion/encore.json").read_text())["sections"]
+        packet["lyrics"] = lyrics_path(n).name if lyrics_path(n).exists() else None
+        packet["skit"]["placement"] = "Encore after S23"
+        packet["render_spec"].update(review="960x540", mesh="generator/motion/frost.sculta", thumbnail="artwork/24.jpg")
+        packet["beat_map"] = [
+            dict(section=label, start_s=start, end_s=end, start_tc=timecode(start),
+                 end_tc=timecode(end), start_frame=frame_of(start), status="Editorial cue, alignment pending")
+            for (start,label), (end,_) in zip(cues, cues[1:] + [[packet["duration_s"],"end"]])]
     out_dir = GEN_ROOT / "packets"
     out_dir.mkdir(exist_ok=True)
     stem = f"{n:02d}-{slug(title)}"
@@ -93,7 +104,7 @@ def packet_md(p: dict) -> str:
     return f"""# Packet {p['track']:02d} — {p['title']}
 
 Act {p['act']} {p['act_title']} · {p['duration']} · cast: {', '.join(p['headline_cast'])}
-· composition: {p['composition']} · skit {p['skit']['id']} ({p['skit']['runtime_s']}s before)
+· composition: {p['composition']} · {p['skit']['placement'] if p["track"]==24 else 'skit '+str(p['skit']['id'])}
 
 {p['compiler_note']} Vision QC: {p['seat_states']['vision_qc']} seat, local geometry QC.
 

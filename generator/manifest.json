@@ -84,6 +84,16 @@
         "function": "Generosity at sunrise, wonder, faith, homecoming. Every chair filled.",
         "music_seconds": 1531.4,
         "music": "25:31"
+      },
+      {
+        "n": 5,
+        "title": "Encore",
+        "tracks": [
+          24
+        ],
+        "function": "London Frost joins after the four original acts.",
+        "music_seconds": 273.98,
+        "music": "4:34"
       }
     ]
   },
@@ -697,14 +707,40 @@
         "standalone_video": "concert/numbers/23-please-get-here.mp4",
         "packet": "generator/packets/23-please-get-here.json"
       }
+    },
+    {
+      "n": 24,
+      "title": "This Christmas",
+      "slug": "this-christmas",
+      "cover": true,
+      "act": 5,
+      "headline_cast": [
+        "london_frost"
+      ],
+      "composition": "symmetry",
+      "audio": "audio/24 - This Christmas.mp3",
+      "lyrics": null,
+      "duration_s": 273.98,
+      "duration": "4:34",
+      "leaves": {
+        "skit_before": null,
+        "skit_runtime_s": 0,
+        "anchors": [
+          "opening",
+          "chorus_peak",
+          "closing"
+        ],
+        "standalone_video": "concert/numbers/24-this-christmas.mp4",
+        "packet": "generator/packets/24-this-christmas.json"
+      }
     }
   ],
   "totals": {
-    "songs": 23,
-    "music_seconds": 5707.32,
-    "music": "95:07",
+    "songs": 24,
+    "music_seconds": 5981.3,
+    "music": "99:41",
     "skits": 24,
     "skit_seconds": 1420,
-    "film_estimate": "music + skits + bookends (~2:03)"
+    "film_estimate": "music + skits + bookends and encore"
   }
 }

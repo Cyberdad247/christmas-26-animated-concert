@@ -1,5 +1,5 @@
 """World Tree organ: builds manifest.json — roots (cast/style/docs),
-trunk (spine + 4 acts + bookends), branches (23 songs), leaves
+trunk (spine + 4 acts + encore + bookends), branches including encore, leaves
 (skit + 3 anchors + standalone video per song)."""
 import json
 from . import CREDIT
@@ -20,7 +20,7 @@ def build_manifest() -> dict:
             "n": n, "title": title, "slug": slug(title), "cover": cover,
             "act": act["n"], "headline_cast": cast, "composition": mode,
             "audio": str(audio_path(n).relative_to(ROOT)),
-            "lyrics": str(lyrics_path(n).relative_to(ROOT)),
+            "lyrics": None if n == 24 and not lyrics_path(n).exists() else str(lyrics_path(n).relative_to(ROOT)),
             "duration_s": t["songs"][n]["duration_s"],
             "duration": t["songs"][n]["duration"],
             "leaves": {
@@ -54,7 +54,7 @@ def build_manifest() -> dict:
         "branches": songs,
         "totals": {"songs": len(songs), "music_seconds": t["total_seconds"],
                    "music": t["total"], "skits": 24, "skit_seconds": skit_total,
-                   "film_estimate": "music + skits + bookends (~2:03)"},
+                   "film_estimate": "music + skits + bookends and encore"},
     }
     out = GEN_ROOT / "manifest.json"
     out.write_text(json.dumps(manifest, indent=2, ensure_ascii=False))

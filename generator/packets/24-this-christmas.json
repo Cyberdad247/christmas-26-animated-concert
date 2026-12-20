@@ -1,0 +1,290 @@
+{
+  "track": 24,
+  "title": "This Christmas",
+  "cover": true,
+  "act": 5,
+  "act_title": "Encore",
+  "duration_s": 273.98,
+  "duration": "4:34",
+  "headline_cast": [
+    "london_frost"
+  ],
+  "composition": "symmetry",
+  "audio": "24 - This Christmas.mp3",
+  "lyrics": null,
+  "beat_map": [
+    {
+      "section": "Overture",
+      "start_s": 0,
+      "end_s": 34,
+      "start_tc": "00:00:00",
+      "end_tc": "00:34:00",
+      "start_frame": 0,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Solo",
+      "start_s": 34,
+      "end_s": 62,
+      "start_tc": "00:34:00",
+      "end_tc": "01:02:00",
+      "start_frame": 816,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Chorus",
+      "start_s": 62,
+      "end_s": 88,
+      "start_tc": "01:02:00",
+      "end_tc": "01:28:00",
+      "start_frame": 1488,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Uptown",
+      "start_s": 88,
+      "end_s": 122,
+      "start_tc": "01:28:00",
+      "end_tc": "02:02:00",
+      "start_frame": 2112,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Solo",
+      "start_s": 122,
+      "end_s": 149,
+      "start_tc": "02:02:00",
+      "end_tc": "02:29:00",
+      "start_frame": 2928,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Chorus",
+      "start_s": 149,
+      "end_s": 161,
+      "start_tc": "02:29:00",
+      "end_tc": "02:41:00",
+      "start_frame": 3576,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "London",
+      "start_s": 161,
+      "end_s": 190,
+      "start_tc": "02:41:00",
+      "end_tc": "03:10:00",
+      "start_frame": 3864,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Guitar",
+      "start_s": 190,
+      "end_s": 201,
+      "start_tc": "03:10:00",
+      "end_tc": "03:21:00",
+      "start_frame": 4560,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Choir",
+      "start_s": 201,
+      "end_s": 238,
+      "start_tc": "03:21:00",
+      "end_tc": "03:58:00",
+      "start_frame": 4824,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Home",
+      "start_s": 238,
+      "end_s": 262,
+      "start_tc": "03:58:00",
+      "end_tc": "04:22:00",
+      "start_frame": 5712,
+      "status": "Editorial cue, alignment pending"
+    },
+    {
+      "section": "Finale",
+      "start_s": 262,
+      "end_s": 273.98,
+      "start_tc": "04:22:00",
+      "end_tc": "04:34:00",
+      "start_frame": 6288,
+      "status": "Editorial cue, alignment pending"
+    }
+  ],
+  "lyric_structure": {
+    "sections": [],
+    "vocal_cues": [],
+    "lyric_lines": 0,
+    "status": "lyrics pending"
+  },
+  "lip_sync_marks": [],
+  "lip_sync_rule": "mouths 1-2 frames BEFORE phoneme; dance/drum hits ON beat; never lip-sync wide shots",
+  "anchors": {
+    "opening": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "proscenium_wide",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "cold open on signature image; song starts <3s"
+    },
+    "chorus_peak": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "orbit",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "title card lands here (standalone); dance hit ON downbeat"
+    },
+    "closing": {
+      "composition": {
+        "primary": [
+          0.5,
+          0.38196601125010515
+        ],
+        "secondary": [
+          [
+            0.38196601125010515,
+            0.5
+          ],
+          [
+            0.6180339887498948,
+            0.5
+          ]
+        ],
+        "horizon_y": 0.6180339887498948,
+        "rule": "mirror about x=0.5; hero on center axis"
+      },
+      "camera": "aerial_reveal",
+      "blocking": [
+        {
+          "x": 0.14,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.5,
+          "y": 0.58,
+          "row": 0
+        },
+        {
+          "x": 0.86,
+          "y": 0.58,
+          "row": 0
+        }
+      ],
+      "note": "resolve to symmetry; handoff to skit/next number"
+    }
+  },
+  "anchor_qc": {
+    "opening": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "chorus_peak": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    },
+    "closing": {
+      "performers": 3,
+      "x_span": 0.72,
+      "in_frame": true,
+      "method": "local geometry QC (seat UNVERIFIED, no vision call)"
+    }
+  },
+  "skit": {
+    "id": null,
+    "runtime_s": 0,
+    "placement": "Encore after S23",
+    "outro_skit": null
+  },
+  "render_spec": {
+    "master": "1920x1080",
+    "fps": 24,
+    "vertical": "1080x1920 reframe on signature moment",
+    "thumbnail": "artwork/24.jpg",
+    "review": "960x540",
+    "mesh": "generator/motion/frost.sculta"
+  },
+  "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 24 'This Christmas', Act 5, 4:34, composition=symmetry.",
+  "seat_states": {
+    "builder": "BLOCKED",
+    "vision_qc": "UNVERIFIED"
+  },
+  "gates": [
+    "timing verified from audio",
+    "anchors match locked references",
+    "lip-sync marks reviewed",
+    "family-friendly",
+    "credit present: Made by Invisioned Marketing Inc."
+  ],
+  "credit": "Made by Invisioned Marketing Inc."
+}

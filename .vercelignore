@@ -1,0 +1,7 @@
+cinematics/
+audio/
+lyrics/
+posters/
+concert/
+**/node_modules/
+**/__pycache__/

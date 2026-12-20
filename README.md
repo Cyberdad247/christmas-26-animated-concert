@@ -2,11 +2,17 @@
 
 By **1vizionrecords**. Dreams don't come true… visions do.
 
-A 23-song animated concert film (~2:03 with backstage skits and cinematic
-realistic bookends) that also breaks down into one standalone video per
+The original 23-song animated concert film (~2:03 with backstage skits and cinematic
+realistic bookends) also breaks down into one standalone video per
 song. Four acts: I Arrival, II Hearts, III The Long Night, IV Dawn.
 
 **Live site:** https://cyberdad247.github.io/christmas-26-animated-concert/
+
+## Motion Edition and London Frost encore
+
+The four original acts are followed by track 24, **This Christmas** (4:34). The MP3 credits 1vizionrecords. London Frost is the performance name from the title. The [player](concert.html#24) loads numbered local MP4s without uploading them. Public builds include a silent eight-second excerpt. The original film and LFS set retain their original numbering and hashes.
+
+[Motion pipeline](generator/motion/README.md) · [24-track technical results](generator/motion/results.csv) · [Encore packet](generator/packets/24-this-christmas.md)
 
 ## The living generator
 
@@ -21,7 +27,7 @@ the Camelot VPS.
 - `artwork/` — 23 cover images
 - `docs/` — concert design bible, living generator spec, animation concepts
 - `generator/` — packet compiler, geometry engine, timing, gates
-  (23 production packets in `generator/packets/`)
+  (24 production packets in `generator/packets/`)
 
 The site uses Watch links as videos publish. The repository also tracks cinematic media with Git LFS. Repository visibility and YouTube visibility are independent.
 

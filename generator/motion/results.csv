@@ -1,0 +1,25 @@
+Track,Title,Billing,File,Edit,Width,Height,FPS,Frames,Video s,Audio s,AV difference ms,Full correlation,Min correlation 7 windows,Max absolute lag samples at 12kHz,SHA256,Technical check
+01,Jingle Bell Rock,Resonance   ×   Breakout Boyz,01-Jingle-Bell-Rock.mp4,stage + prior footage,960,540,24,6020,250.8333,250.8,33.33,0.998859,0.997689,0,34c659f59545d449fbc094549951f7c722aa031c3edd70a8482c2bcba675431a,PASS
+02,Silver,Sir Julián Sol,02-Silver.mp4,stage,960,540,24,7738,322.4167,322.4,16.67,0.99972,0.998864,0,66f89c14f9f8a3cc148cc1891a26aa47a36e13918f219bdc4f0c675a53ad7101,PASS
+03,Coming to Town,Resonance,03-Coming-to-Town.mp4,stage,960,540,24,6278,261.5833,261.56,23.33,0.999477,0.998057,0,ef3f7f5ae08acd1b6f6741cc2f300bd063644f75c003174e59e89493fe16b779,PASS
+04,Mr. Grinch,Mr. G,04-Mr-Grinch.mp4,stage + prior footage,960,540,24,4579,190.7917,190.76,31.67,0.999612,0.9989,0,075e473c0b05783713281ef67f118deae4cde96222c8f443fc58224530c4c842,PASS
+05,Santa Claus,Resonance   ×   TRI,05-Santa-Claus.mp4,stage,960,540,24,6316,263.1667,263.16,6.67,0.999256,0.999012,0,6f89ca51a61f42e5a10e1f3feb8f4007ed330bf1e22cb699ef9b68413e1a4e29,PASS
+06,Jingle Bells,Breakout Boyz   ×   Resonance,06-Jingle-Bells.mp4,stage,960,540,24,6134,255.5833,255.56,23.33,0.999522,0.998608,0,84fce1e83269aca312caabe594733df64ca412804245cb456d363ee0ed366321,PASS
+07,Gilded Winter,Sir Julián Sol,07-Gilded-Winter.mp4,stage,960,540,24,5452,227.1667,227.16,6.67,0.999655,0.999502,0,185d622efbe6d712fe3592c6bd480275dd7d88e0f04850a4398f54f0ac61ddfe,PASS
+08,Rudolph Red Nose,Resonance,08-Rudolph-Red-Nose.mp4,stage + pilot,1280,720,24,5304,221.0,221.0,0.0,0.999659,0.999117,0,0ce12a18ddd4bf5313752bc5a90de010630229a11b76bd9a3368a9ebb8acfc8f,PASS
+09,Only You Under My Tree,TRI,09-Only-You-Under-My-Tree.mp4,stage,960,540,24,5577,232.375,232.36,15.0,0.999436,0.997985,0,879ca9b38a31b65679abac971f87cac08c3f79503d25801a10839f7432cf9459,PASS
+10,Gettin’ Nuttin’ for Christmas,Mr. G,10-Gettin-Nuttin-for-Christmas.mp4,stage,960,540,24,5213,217.2083,217.2,8.33,0.999347,0.999129,0,6dcd355ce761d64a6cd52212e2bd5e07597993e7bb662eae58ce8dd0deb31162,PASS
+11,Only You Under My Tree,TRI,11-Only-You-Under-My-Tree.mp4,stage,960,540,24,6653,277.2083,277.2,8.33,0.998614,0.998345,0,56b67c4c67b5cc16f93d93790fa12d6742736cf87137a4cf55d3c97032ed33d3,PASS
+12,Last December,Breakout Boyz   ×   TRI,12-Last-December.mp4,stage,960,540,24,6447,268.625,268.6,25.0,0.999009,0.998184,0,ee5f5ed725f413289a2a5ae3f2a98488022713e6a84f7f3194926bc61b4546a8,PASS
+13,Last Christmas,TRI   ×   Mr. G,13-Last-Christmas.mp4,stage,960,540,24,5040,210.0,210.0,0.0,0.999192,0.998075,0,cc3fbc6f6bc2b507eafeeffd432009f4fe3ae841dba94b1e1d214b62cf583758,PASS
+14,North Pole Bounce,Mr. G   ×   Breakout Boyz,14-North-Pole-Bounce.mp4,stage,960,540,24,5008,208.6667,208.64,26.67,0.999111,0.998353,0,9ab798b978f7d7dad25e4109abb54fefc4249660d6edc70ff2a3228fbb142265,PASS
+15,Alone December,Sir Julián Sol,15-Alone-December.mp4,stage,960,540,24,7219,300.7917,300.76,31.67,0.99893,0.998751,0,a7e7f89858d46037ab0fe870b305166707aee588d2e3c3003fcc09e9127f4654,PASS
+16,Dancing Around the Tree,Sir Julián Sol   ×   Breakout Boyz,16-Dancing-Around-the-Tree.mp4,stage,960,540,24,5452,227.1667,227.16,6.67,0.999111,0.997801,0,e56f61507b9f2ed3d1150d76781300e866a5ae14ffe86de14667c962786f67cb,PASS
+17,Most Wonderful Time,Sir Julián Sol   ×   Resonance,17-Most-Wonderful-Time.mp4,stage,960,540,24,5799,241.625,241.6,25.0,0.999215,0.997072,0,c1be08d3748aaa6841e8934e4d736e7fa5c99fe7601dac8bd7aca792ce3d91b8,PASS
+18,Joy to the World,Mr. G   ×   TRI   ×   Sir Julián Sol,18-Joy-to-the-World.mp4,stage,960,540,24,7344,306.0,306.0,0.0,0.999294,0.9983,0,80650e0c500dd84bbecb7fc760fa7c36abbcf0d1d21ae12d4f2d1f668e045a6f,PASS
+19,What’s This,Sir Julián Sol,19-What-s-This.mp4,stage + pilot,1280,720,24,5300,220.8333,220.8,33.33,0.998862,0.998401,0,b787f0d387f13278151e62f04a6a639e7b1473718f81a7f7b30569034ee998bc,PASS
+20,Best for Him,Vizion Wealth,20-Best-for-Him.mp4,stage,960,540,24,6613,275.5417,275.52,21.67,0.999457,0.999147,0,3c19087882112b8f76a724301439492e07cecfe9dac0e6bd25af53f90c85ab26,PASS
+21,"Best 4 Him, Part 2",Vizion Wealth   ×   Resonance,21-Best-4-Him-Part-2.mp4,stage,960,540,24,5923,246.7917,246.76,31.67,0.999118,0.998549,0,c547b6ddd22cd1b29da8816beb1fb10e9193aa87a080dfe7ebe07470cb86ef80,PASS
+22,Let It Fall,Sir Julián Sol,22-Let-It-Fall.mp4,stage,960,540,24,5979,249.125,249.12,5.0,0.999772,0.999493,0,69d8d2ef16c99c26f60463e322de3b9a31cb848a8dd3a097226f6fa1855b605f,PASS
+23,Please Get Here,Resonance   ×   Vizion Wealth,23-Please-Get-Here.mp4,stage,960,540,24,5597,233.2083,233.2,8.33,0.999305,0.996429,0,ca83b953f56bf4e62af590c7a81a845cc31c3eb59333812e9b1eaf666687763e,PASS
+24,This Christmas,London Frost  /  1vizionrecords,24-This-Christmas.mp4,stage + Sculta mesh,960,540,24,6576,274.0,273.96,40.0,0.999146,0.998066,0,d12b0e1d5f53ed7fe254881292ab35ce07472317773e508a8b2d02dc93df80d6,PASS

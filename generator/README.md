@@ -9,12 +9,14 @@ only, fully offline, no Docker. Architecture: [ARCHITECTURE.md](ARCHITECTURE.md)
 
 ```bash
 cd ~/workspace/christmas-26/generator
-python3 -m generator.cli build-tree   # World Tree manifest.json (23 songs)
-python3 -m generator.cli packet all   # 23 production packets (JSON+MD)
+python3 -m generator.cli build-tree   # World Tree manifest.json (24 songs)
+python3 -m generator.cli packet all   # 24 production packets (JSON+MD)
 python3 -m generator.cli packet 4     # one packet (mr.grinch, pilot #1)
 python3 -m generator.cli gates        # quality gates -> gate-report.json
 python3 -m generator.cli status       # model-seat status
 ```
+
+See [Motion Edition](motion/README.md) for the optional Sculta render path. The encore follows S23 and has no extra skit. Lyrics and performance approval remain pending.
 
 ## Proven (ran 2026-12-17)
 

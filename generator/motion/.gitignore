@@ -1,0 +1,9 @@
+work/
+out/
+node_modules/
+show
+fonts/
+references/
+art/
+work-frost.glb
+__pycache__/
