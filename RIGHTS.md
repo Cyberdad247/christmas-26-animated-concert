@@ -28,32 +28,34 @@ From the shared release thread:
 
 Status values: `ORIGINAL` (first-party work), `COVER` (third-party song, licence needed), `TO CONFIRM` (not recorded yet).
 
-| # | Manifest title | Remix/cover flag | Status | Notes |
+The producer confirmed on 2026-12-20 that all 24 songs are originals, so none needs a song licence. Titles that match well-known songs or characters are the producer's own songs. The remixes are remixes of the producer's own songs.
+
+| # | Manifest title | Remix | Status | Notes |
 |---|---|---|---|---|
-| 1 | jingle bell rock | | TO CONFIRM | Title matches a well-known song; confirm author and licence |
-| 2 | silver | | TO CONFIRM | |
-| 3 | coming to town | | TO CONFIRM | Title may reference a classic song; confirm |
-| 4 | mr.grinch | | TO CONFIRM | Title matches a third-party character; check character rights and song rights |
-| 5 | Santa Claus | | TO CONFIRM | |
-| 6 | jingle bells | | TO CONFIRM | Traditional melody; confirm arrangement and recording |
-| 7 | gilded winter | | TO CONFIRM | |
-| 8 | Rudolph red nose | | TO CONFIRM | Title matches a third-party character; check character and song rights |
-| 9 | Only You Under My Tree | | TO CONFIRM | |
-| 10 | Gettin' Nuttin' For Christmas (Remix) | cover | TO CONFIRM | Confirm source song and remix licence |
-| 11 | Only You Under My Tree (Remix) | cover | TO CONFIRM | Confirm source and remix licence |
-| 12 | Last December | | TO CONFIRM | |
-| 13 | last Christmas | | TO CONFIRM | Title matches a well-known song; confirm |
-| 14 | North Pole Bounce (Remix) | cover | TO CONFIRM | Confirm source and remix licence |
-| 15 | alone December | | TO CONFIRM | |
-| 16 | Dancing around the tree | | TO CONFIRM | |
-| 17 | most wonderful time | | TO CONFIRM | Title matches a well-known song; confirm |
-| 18 | Joy to the World | | TO CONFIRM | Traditional melody; confirm arrangement and recording |
-| 19 | what's this | | TO CONFIRM | Title matches a third-party song; confirm |
-| 20 | best for him | | TO CONFIRM | |
-| 21 | best 4 him prt.2 (Remix) | cover | TO CONFIRM | Confirm source and remix licence |
-| 22 | let it falll | | TO CONFIRM | |
-| 23 | please get here | | TO CONFIRM | |
-| 24 | This Christmas | cover | TO CONFIRM | London Frost encore; confirm source and licence |
+| 1 | jingle bell rock |  | ORIGINAL | Original song by the producer |
+| 2 | silver |  | ORIGINAL | Original song by the producer |
+| 3 | coming to town |  | ORIGINAL | Original song by the producer |
+| 4 | mr.grinch |  | ORIGINAL | Original song by the producer |
+| 5 | Santa Claus |  | ORIGINAL | Original song by the producer |
+| 6 | jingle bells |  | ORIGINAL | Original song by the producer |
+| 7 | gilded winter |  | ORIGINAL | Original song by the producer |
+| 8 | Rudolph red nose |  | ORIGINAL | Original song by the producer |
+| 9 | Only You Under My Tree |  | ORIGINAL | Original song by the producer |
+| 10 | Gettin' Nuttin' For Christmas (Remix) | remix | ORIGINAL | Original song by the producer |
+| 11 | Only You Under My Tree (Remix) | remix | ORIGINAL | Original song by the producer |
+| 12 | Last December |  | ORIGINAL | Original song by the producer |
+| 13 | last Christmas |  | ORIGINAL | Original song by the producer |
+| 14 | North Pole Bounce (Remix) | remix | ORIGINAL | Original song by the producer |
+| 15 | alone December |  | ORIGINAL | Original song by the producer |
+| 16 | Dancing around the tree |  | ORIGINAL | Original song by the producer |
+| 17 | most wonderful time |  | ORIGINAL | Original song by the producer |
+| 18 | Joy to the World |  | ORIGINAL | Original song by the producer |
+| 19 | what's this |  | ORIGINAL | Original song by the producer |
+| 20 | best for him |  | ORIGINAL | Original song by the producer |
+| 21 | best 4 him prt.2 (Remix) | remix | ORIGINAL | Original song by the producer |
+| 22 | let it falll |  | ORIGINAL | Original song by the producer |
+| 23 | please get here |  | ORIGINAL | Original song by the producer |
+| 24 | This Christmas | remix | ORIGINAL | Original song by the producer |
 
 ## Other items to confirm
 
