@@ -15,7 +15,7 @@
   "beat_map": [
     {
       "section": "intro",
-      "start_s": 0.0,
+      "start_s": 0,
       "end_s": 30.08,
       "start_tc": "00:00:00",
       "end_tc": "00:30:02",
@@ -306,19 +306,19 @@
   "anchor_qc": {
     "opening": {
       "performers": 1,
-      "x_span": 0.0,
+      "x_span": 0,
       "in_frame": true,
       "method": "local geometry QC (seat UNVERIFIED, no vision call)"
     },
     "chorus_peak": {
       "performers": 1,
-      "x_span": 0.0,
+      "x_span": 0,
       "in_frame": true,
       "method": "local geometry QC (seat UNVERIFIED, no vision call)"
     },
     "closing": {
       "performers": 1,
-      "x_span": 0.0,
+      "x_span": 0,
       "in_frame": true,
       "method": "local geometry QC (seat UNVERIFIED, no vision call)"
     }
@@ -333,7 +333,12 @@
     "master": "1920x1080",
     "fps": 24,
     "vertical": "1080x1920 reframe on signature moment",
-    "thumbnail": "poster art (tracks 21-23 art pending)"
+    "thumbnail": "artwork/15.jpg",
+    "review": "960x540",
+    "engine": "Sculta 0.4.7",
+    "renderer": "generator/motion/stage3d.cpp",
+    "mesh_build": "generator/motion/meshes.py",
+    "chapter": 15
   },
   "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 15 'alone December', Act 3, 5:01, composition=asymmetry.",
   "seat_states": {

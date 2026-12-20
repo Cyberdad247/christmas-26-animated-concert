@@ -4,7 +4,7 @@
   "cover": false,
   "act": 3,
   "act_title": "The Long Night",
-  "duration_s": 210.0,
+  "duration_s": 210,
   "duration": "3:30",
   "headline_cast": [
     "tri",
@@ -16,8 +16,8 @@
   "beat_map": [
     {
       "section": "intro",
-      "start_s": 0.0,
-      "end_s": 21.0,
+      "start_s": 0,
+      "end_s": 21,
       "start_tc": "00:00:00",
       "end_tc": "00:21:00",
       "start_frame": 0,
@@ -25,7 +25,7 @@
     },
     {
       "section": "verse",
-      "start_s": 21.0,
+      "start_s": 21,
       "end_s": 67.2,
       "start_tc": "00:21:00",
       "end_tc": "01:07:05",
@@ -53,7 +53,7 @@
     {
       "section": "chorus2",
       "start_s": 134.4,
-      "end_s": 168.0,
+      "end_s": 168,
       "start_tc": "02:14:10",
       "end_tc": "02:48:00",
       "start_frame": 3226,
@@ -61,7 +61,7 @@
     },
     {
       "section": "bridge",
-      "start_s": 168.0,
+      "start_s": 168,
       "end_s": 184.8,
       "start_tc": "02:48:00",
       "end_tc": "03:04:19",
@@ -80,7 +80,7 @@
     {
       "section": "outro",
       "start_s": 203.7,
-      "end_s": 210.0,
+      "end_s": 210,
       "start_tc": "03:23:17",
       "end_tc": "03:30:00",
       "start_frame": 4889,
@@ -454,7 +454,12 @@
     "master": "1920x1080",
     "fps": 24,
     "vertical": "1080x1920 reframe on signature moment",
-    "thumbnail": "poster art (tracks 21-23 art pending)"
+    "thumbnail": "artwork/13.jpg",
+    "review": "960x540",
+    "engine": "Sculta 0.4.7",
+    "renderer": "generator/motion/stage3d.cpp",
+    "mesh_build": "generator/motion/meshes.py",
+    "chapter": 13
   },
   "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 13 'last Christmas', Act 3, 3:30, composition=symmetry.",
   "seat_states": {

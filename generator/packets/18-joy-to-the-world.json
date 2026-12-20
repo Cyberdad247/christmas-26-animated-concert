@@ -4,7 +4,7 @@
   "cover": false,
   "act": 4,
   "act_title": "Dawn",
-  "duration_s": 306.0,
+  "duration_s": 306,
   "duration": "5:06",
   "headline_cast": [
     "mr_g",
@@ -17,7 +17,7 @@
   "beat_map": [
     {
       "section": "intro",
-      "start_s": 0.0,
+      "start_s": 0,
       "end_s": 30.6,
       "start_tc": "00:00:00",
       "end_tc": "00:30:14",
@@ -81,7 +81,7 @@
     {
       "section": "outro",
       "start_s": 296.82,
-      "end_s": 306.0,
+      "end_s": 306,
       "start_tc": "04:56:20",
       "end_tc": "05:06:00",
       "start_frame": 7124,
@@ -476,7 +476,12 @@
     "master": "1920x1080",
     "fps": 24,
     "vertical": "1080x1920 reframe on signature moment",
-    "thumbnail": "poster art (tracks 21-23 art pending)"
+    "thumbnail": "artwork/18.jpg",
+    "review": "960x540",
+    "engine": "Sculta 0.4.7",
+    "renderer": "generator/motion/stage3d.cpp",
+    "mesh_build": "generator/motion/meshes.py",
+    "chapter": 18
   },
   "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 18 'Joy to the World', Act 4, 5:06, composition=symmetry.",
   "seat_states": {

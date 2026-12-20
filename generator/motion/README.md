@@ -1,16 +1,21 @@
-# Motion Edition • London Frost
+# Christmas 26 · Sculta concert
 
-The World Tree catalog feeds timing, packet generation, the 24-track manifest and stage preparation. Track 24 is an encore after S23. It has eleven editorial cues. Gating still requires the lyric file and human sign-off. The renderer uses spectral energy for mouth movement. The performers are provisional 2D rigs with three-dimensional ornaments.
+The first four acts lead into a London Frost encore. The new film combines 24 music videos, 24 brief scored backstage dialogue cards and an end credit. Timing is in frames at 24 fps. The original film concept with longer live-action bookends and voiced skits remains a separate production goal.
 
-## Rebuild the encore
+## How the renderer works
 
-Use a separate clean checkout on Linux with Node 22, npm, Python 3.11+, NumPy, SciPy, Pillow, g++, libcairo.so.2 and FFmpeg with libx264.
+The generator assigns every song a renderer, mesh builder, cover and chapter. The locked npm CLI for [Sculta](https://github.com/wrong-nebula/sculta) 0.4.7 runs in strict mode to export seven meshes as OBJ and GLB. It is a separate GPL-3.0-or-later tool, excluded from the static site. The software rasterizer reads the OBJ meshes, transforms the articulated head, shoulders, arms, hands, torso, legs and props, and resolves occlusion with a depth buffer. A shared clock drives weight shifts, elbow and knee articulation, mouth opening, camera movement and rotating stage lights. The system uses music energy for the mouth movement. It does not infer words. Background projections and excerpts from prior pilots are 2D. The arm and leg movement cycles repeat.
 
-1. Place the original recording at `audio/24 - This Christmas.mp3` in the repository root. Keep it outside Git. Copy the original Complete Sources references directory and the Motion kit fonts directory into `generator/motion/`. The two fonts are Montserrat_700Bold.ttf and PlayfairDisplay_400Regular_Italic.ttf.
-2. In `generator/`, run `python3 -m generator.cli packet 24`. With all masters present, run `python3 -m generator.cli build-tree` to refresh measured times. MP3 container times may differ slightly between encodings. Run `python3 -m generator.cli gates` to inspect missing production inputs.
-3. Run `bash motion/build.sh` from `generator/`. The build uses [Sculta](https://github.com/wrong-nebula/sculta) 0.4.7 via its locked GPL-3.0-or-later npm CLI dependency. Strict mesh evaluation emits OBJ for the renderer and GLB for reuse. The projection in frost.hpp expects the supplied beveled box topology. Sculta itself is not bundled in the website.
-4. Inspect `motion/out/24-This-Christmas.mp4` and `motion/work/24.qc`. The full decode and seven audio samples check delivery integrity. They do not verify lip sync. Original act results come from the prior Motion exports. The Sculta scene is enabled for track 24 only.
+## Rebuild
 
-## Deployment
+Use a fresh Linux checkout with 18 GB free, Node.js 22, npm, Python 3.11 or later, Pillow, NumPy, SciPy, GNU g++ and FFmpeg with ffprobe, libx264 and libvpx. Keep private inputs outside version control.
 
-From the repository root run `node tools/build-static.mjs` in a clean workspace. Vercel serves dist only. The static player accepts local numbered MP4s and retains them in browser memory until the page closes. The original media, generator code and review copies stay out of the deployment.
+1. Copy the 23 original MP3s from the Complete Sources media directory to audio/ at repository root. Add the encore as audio/24 - This Christmas.mp3. Retain the numbered filenames.
+2. Place Christmas26-Bifrost.mp4, mr.grinch pilot.mp4, Rudolph red nose pilot.mp4 and what's this pilot.mp4 at repository root.
+3. Copy the Complete Sources references and art directories and the Motion Edition fonts into generator/motion/. The supplied production kit includes the fonts and packets.
+4. Run bash generator/motion/build.sh. This creates meshes, cues, stage plates, interludes, full song videos in out/, split archives, previews and two chaptered films. The process runs one song at a time. The original encore workflow is preserved in legacy-encore.sh.
+5. Use python3 generator/motion/test_pipeline.py to check the packet and chapter contract. Run node tools/build-static.mjs from the repository root for a web-only build. The static build copies only the two pages, covers and approved silent excerpts. Local files play through browser object URLs.
+
+## Quality checks
+
+Each song must decode without errors. Its frame count, video packet timestamps, A/V duration, full audio correlation and seven sampled windows are checked before the next render. The assembly step aligns decoded master audio to the nearest output frame with trailing silence. It verifies the compressed archives against individual checksums. inspect_film.py decodes the assembled movie and compares three windows per song against the original PCM. These checks cover technical delivery. Review character likeness, mouth shapes, dialogue and rights separately.

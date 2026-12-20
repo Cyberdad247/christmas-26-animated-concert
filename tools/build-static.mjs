@@ -10,6 +10,12 @@ for(const [i,s] of songs.entries()){
  if (readFileSync(cover).readUInt16BE()!==0xffd8)throw Error('Invalid JPEG '+cover);
  copyFileSync(cover,'dist/'+cover);
 }
-if (readFileSync('frost.webm').readUInt32BE()!==0x1a45dfa3)throw Error('Preview missing');
-for(const file of ['index.html','concert.html','frost.webm'])copyFileSync(file,'dist/'+file);
-console.log('Built '+songs.length+' tracks, public assets only');
+mkdirSync('dist/previews',{recursive:true});
+for(const [i,t] of songs.entries()){
+ const path='previews/'+String(i+1).padStart(2,'0')+'.webm';
+ if(t.preview!==path||readFileSync(path).readUInt32BE()!==0x1a45dfa3)throw Error('Bad preview '+path);
+ if(!(t.chapter>=0)||i>0&&songs[i-1].chapter>=t.chapter)throw Error('Invalid cue');
+ copyFileSync(path,'dist/'+path);
+}
+for(const file of ['index.html','concert.html'])copyFileSync(file,'dist/'+file);
+console.log('Verified '+songs.length+' chapter links, covers and previews');

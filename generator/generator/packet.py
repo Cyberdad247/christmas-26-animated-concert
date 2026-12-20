@@ -79,11 +79,13 @@ def build_packet(n: int) -> dict:
                   f"credit present: {CREDIT}"],
         "credit": CREDIT,
     }
+    packet["render_spec"].update(review="960x540", engine="Sculta 0.4.7",
+        renderer="generator/motion/stage3d.cpp", mesh_build="generator/motion/meshes.py",
+        chapter=n, thumbnail=f"artwork/{n:02d}.jpg")
     if n == 24:
         cues = json.loads((GEN_ROOT / "motion/encore.json").read_text())["sections"]
         packet["lyrics"] = lyrics_path(n).name if lyrics_path(n).exists() else None
         packet["skit"]["placement"] = "Encore after S23"
-        packet["render_spec"].update(review="960x540", mesh="generator/motion/frost.sculta", thumbnail="artwork/24.jpg")
         packet["beat_map"] = [
             dict(section=label, start_s=start, end_s=end, start_tc=timecode(start),
                  end_tc=timecode(end), start_frame=frame_of(start), status="Editorial cue, alignment pending")

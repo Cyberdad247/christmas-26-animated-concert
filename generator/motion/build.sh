@@ -2,13 +2,23 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 export OPENBLAS_NUM_THREADS=1
+for file in ../../Christmas26-Bifrost.mp4 ../../"mr.grinch pilot.mp4" ../../"Rudolph red nose pilot.mp4" ../../"what's this pilot.mp4" fonts/Montserrat_700Bold.ttf fonts/PlayfairDisplay_400Regular_Italic.ttf;do
+ test -f "$file" || { echo "Missing $file";exit 1; }
+done
+for dir in work out filmwork;do
+ test ! -e "$dir" || { echo "Start with a clean checkout. $dir exists."; exit 1; }
+done
+mkdir work out filmwork
+cp "../../mr.grinch pilot.mp4" work/pilot04.mp4
+cp "../../Rudolph red nose pilot.mp4" work/pilot08.mp4
+cp "../../what's this pilot.mp4" work/pilot19.mp4
 npm ci --ignore-scripts --no-audit --no-fund
-node_modules/.bin/sculta eval --strict --critique --out frost.obj frost.sculta
-node_modules/.bin/sculta eval --strict --out work-frost.glb frost.sculta
-mkdir -p work out
-g++ -O3 -std=c++17 show.cpp -o show -l:libcairo.so.2
-python3 prep.py 24
-if [ -f out/24-This-Christmas.mp4 ]; then echo "Move the previous render before rebuilding."; exit 1; fi
-python3 render.py 24
-python3 qc.py out/24-This-Christmas.mp4
-ffmpeg -v error -xerror -i out/24-This-Christmas.mp4 -f null -
+python3 meshes.py
+g++ -O3 -march=native -ffast-math -std=c++17 stage3d.cpp -o show
+python3 prep.py $(seq 1 24)
+python3 interlude.py
+python3 run.py
+python3 previews.py
+python3 assemble.py
+python3 inspect_film.py Christmas26-Film
+python3 inspect_film.py Christmas26-Full-540p

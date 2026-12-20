@@ -1,0 +1,25 @@
+Track,Title,Billing,File,Edit,Width,Height,FPS,Frames,Video s,Audio s,AV difference ms,Full correlation,Min correlation 7 windows,Max absolute lag samples at 12kHz,SHA256,Technical check
+01,Jingle Bell Rock,Resonance   ×   Breakout Boyz,01-Jingle-Bell-Rock.mp4,Sculta 3D + footage,960,540,24,6020,250.8333,250.8,33.33,0.997969,0.995618,0,ea44c04c09a1cb62dc17173f100f3ea266a8bda5c5f790f8e859efa7f9fbabd9,PASS
+02,Silver,Sir Julián Sol,02-Silver.mp4,Sculta 3D,960,540,24,7738,322.4167,322.4,16.67,0.999514,0.995763,0,7a03bc5b41fca70255e79a741bf89b4ee5a52fd871c1a95642278f8deaa88fd2,PASS
+03,Coming to Town,Resonance,03-Coming-to-Town.mp4,Sculta 3D,960,540,24,6278,261.5833,261.56,23.33,0.999054,0.997163,0,ddf53dec6a80fe88b8600cf278d2426874411d51fc872a60a213f0bb90a57059,PASS
+04,Mr. Grinch,Mr. G,04-Mr-Grinch.mp4,Sculta 3D + footage,960,540,24,4579,190.7917,190.76,31.67,0.999286,0.996859,0,3affe3e2068cd0182331cfdf40d075427af96f91b2fb5d467d50981622e29c44,PASS
+05,Santa Claus,Resonance   ×   TRI,05-Santa-Claus.mp4,Sculta 3D,960,540,24,6316,263.1667,263.16,6.67,0.998598,0.998251,0,9a27c2018478444c29e709d2aad871fbc3a03e48a1ab6b12bb511e6c2f79be6f,PASS
+06,Jingle Bells,Breakout Boyz   ×   Resonance,06-Jingle-Bells.mp4,Sculta 3D,960,540,24,6134,255.5833,255.56,23.33,0.999089,0.996814,0,110341e4b167af60fba53de4ddd2af73f9b19b901cd9b041cdd2e650aefe146d,PASS
+07,Gilded Winter,Sir Julián Sol,07-Gilded-Winter.mp4,Sculta 3D,960,540,24,5452,227.1667,227.16,6.67,0.999361,0.998972,0,9e7f38c89f9f12963b26eec8f5afa2a9cf785dd67a97991dc32509b9b9a7d3e9,PASS
+08,Rudolph Red Nose,Resonance,08-Rudolph-Red-Nose.mp4,Sculta 3D + footage,960,540,24,5304,221.0,221.0,0.0,0.999343,0.998265,0,aba082e82429e7611b13108054c61952d0e0bb4af99cad7ecdb811d26bd4b1b1,PASS
+09,Only You Under My Tree,TRI,09-Only-You-Under-My-Tree.mp4,Sculta 3D,960,540,24,5577,232.375,232.36,15.0,0.998851,0.996893,0,3afd6664e69656e0f29c4b48eaaf8dd0b6d90161171de628ebccf2192309989e,PASS
+10,Gettin’ Nuttin’ for Christmas,Mr. G,10-Gettin-Nuttin-for-Christmas.mp4,Sculta 3D,960,540,24,5213,217.2083,217.2,8.33,0.998744,0.998482,0,61133eef352ebaa761d46afce72d606bda745e21dd5a4b1aa8d56bd69a157b80,PASS
+11,Only You Under My Tree,TRI,11-Only-You-Under-My-Tree.mp4,Sculta 3D,960,540,24,6653,277.2083,277.2,8.33,0.997307,0.996438,0,d58a81ff25c5f74b76faae26055335caadf40a338f134a7748874a9a6e1b1f96,PASS
+12,Last December,Breakout Boyz   ×   TRI,12-Last-December.mp4,Sculta 3D,960,540,24,6447,268.625,268.6,25.0,0.998128,0.996715,0,04ea914ccc0e742fab0fe743a0d0182dda0e70936c36157d580819b346b5e456,PASS
+13,Last Christmas,TRI   ×   Mr. G,13-Last-Christmas.mp4,Sculta 3D,960,540,24,5040,210.0,210.0,0.0,0.998522,0.99678,0,76aeea1e379b86111c8f9369adeac528b633d7e34b8d8ca03d7a99b1631dab9b,PASS
+14,North Pole Bounce,Mr. G   ×   Breakout Boyz,14-North-Pole-Bounce.mp4,Sculta 3D,960,540,24,5008,208.6667,208.64,26.67,0.998375,0.996669,0,ff052d007a8b4fe8c2384bb528eb95dc7280e7523ffbcc2be03ed8c72a41b214,PASS
+15,Alone December,Sir Julián Sol,15-Alone-December.mp4,Sculta 3D,960,540,24,7219,300.7917,300.76,31.67,0.99799,0.997503,0,6a84fb31cce40ef2372c4c83a55c1fca1b76cafa7b24b30a191d831c241ea76d,PASS
+16,Dancing Around the Tree,Sir Julián Sol   ×   Breakout Boyz,16-Dancing-Around-the-Tree.mp4,Sculta 3D,960,540,24,5452,227.1667,227.16,6.67,0.998264,0.995789,0,75b6b2841631e7055e6e834c5e566c77650cc7d97e09ca846f6b689394b4d51f,PASS
+17,Most Wonderful Time,Sir Julián Sol   ×   Resonance,17-Most-Wonderful-Time.mp4,Sculta 3D,960,540,24,5799,241.625,241.6,25.0,0.998493,0.99484,0,4c710727dc724d8d5c642e086e8e99cd454e8d6028db55fb0a9007187e9a44e8,PASS
+18,Joy to the World,Mr. G   ×   TRI   ×   Sir Julián Sol,18-Joy-to-the-World.mp4,Sculta 3D,960,540,24,7344,306.0,306.0,0.0,0.998645,0.996693,0,b944cd9c4cae5fc28dd4b4d2820df648eab6380c225b570d4b28f1e543de5be7,PASS
+19,What’s This,Sir Julián Sol,19-What-s-This.mp4,Sculta 3D + footage,960,540,24,5300,220.8333,220.8,33.33,0.997855,0.996714,0,efb0a54677b24fd590701e8b1f6fc81c41f8405d298722da18a48c16c74eb85f,PASS
+20,Best for Him,Vizion Wealth,20-Best-for-Him.mp4,Sculta 3D,960,540,24,6613,275.5417,275.52,21.67,0.998923,0.998169,0,b7ad0f2470116b34266b9fa47ee094133c26731c933aa293e01121a0eb0c06c3,PASS
+21,"Best 4 Him, Part 2",Vizion Wealth   ×   Resonance,21-Best-4-Him-Part-2.mp4,Sculta 3D,960,540,24,5923,246.7917,246.76,31.67,0.998326,0.997025,0,7dfe967bf56b685268fd050b084b9d6a4014006fb18d7f788ce0ba79ba386b1b,PASS
+22,Let It Fall,Sir Julián Sol,22-Let-It-Fall.mp4,Sculta 3D,960,540,24,5979,249.125,249.12,5.0,0.999583,0.999361,0,c99358c688bea7bb9e50df629c5d7dda15dae17d729402e160dad24b076197c0,PASS
+23,Please Get Here,Resonance   ×   Vizion Wealth,23-Please-Get-Here.mp4,Sculta 3D,960,540,24,5597,233.2083,233.2,8.33,0.998738,0.997384,0,78bfcc635130008472e71cfbfb012295d230624d669234d52a9933341da3ef1a,PASS
+24,This Christmas,London Frost  /  1vizionrecords,24-This-Christmas.mp4,Sculta 3D,960,540,24,6576,274.0,273.96,40.0,0.998478,0.996699,0,fd6172b2c9a041dcc25a0b0d210cc5a44c9b55d2cc71426b246464709373621f,PASS

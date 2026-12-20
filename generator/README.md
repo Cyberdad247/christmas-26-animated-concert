@@ -16,7 +16,7 @@ python3 -m generator.cli gates        # quality gates -> gate-report.json
 python3 -m generator.cli status       # model-seat status
 ```
 
-See [Motion Edition](motion/README.md) for the optional Sculta render path. The encore follows S23 and has no extra skit. Lyrics and performance approval remain pending.
+See [Motion Edition](motion/README.md) for the 24-track Sculta build and film assembly. The encore follows S23 and has no extra skit. Lyrics and performance approval remain pending.
 
 ## Proven (ran 2026-12-17)
 
@@ -41,6 +41,4 @@ See [Motion Edition](motion/README.md) for the optional Sculta render path. The 
 - Notebook principle extraction (Beyond Brute Force, Anya Omega, World
   Tree, VidMuse) is in flight in an assisted NotebookLM session; its
   results refine packet format/geometry rules when they land.
-- Animation rendering and lip-sync generation are external tools
-  (user-approved; paid tools are the user's signup/payment — no billing
-  actions by the agent). Tracks 21–23 poster art still pending.
+- The Sculta build animates the performers. Phoneme-level alignment and full cast dialogue are still pending.

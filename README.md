@@ -6,7 +6,14 @@ The original 23-song animated concert film (~2:03 with backstage skits and cinem
 realistic bookends) also breaks down into one standalone video per
 song. Four acts: I Arrival, II Hearts, III The Long Night, IV Dawn.
 
-**Live site:** https://cyberdad247.github.io/christmas-26-animated-concert/
+[Live concert](https://christmas-26-animated-concert.vercel.app/) · [Player](https://christmas-26-animated-concert.vercel.app/concert.html#1)
+
+## Sculta concert
+
+All 24 songs share a 3D stage renderer, with retained pilot excerpts on tracks 1, 4, 8 and 19. The continuous cut includes one brief scored dialogue card per song and final credits. Choose the downloaded film in the player to enable chapter seeking, or select numbered songs from the ZIPs. The public player offers silent excerpts.
+
+[Build and verification](generator/motion/README.md) · [Chapter timeline](generator/motion/timeline.json) · [Technical checks](generator/motion/sculta-qc.csv)
+
 
 ## Motion Edition and London Frost encore
 

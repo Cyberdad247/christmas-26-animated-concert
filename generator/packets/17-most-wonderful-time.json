@@ -16,7 +16,7 @@
   "beat_map": [
     {
       "section": "intro",
-      "start_s": 0.0,
+      "start_s": 0,
       "end_s": 24.16,
       "start_tc": "00:00:00",
       "end_tc": "00:24:04",
@@ -395,7 +395,12 @@
     "master": "1920x1080",
     "fps": 24,
     "vertical": "1080x1920 reframe on signature moment",
-    "thumbnail": "poster art (tracks 21-23 art pending)"
+    "thumbnail": "artwork/17.jpg",
+    "review": "960x540",
+    "engine": "Sculta 0.4.7",
+    "renderer": "generator/motion/stage3d.cpp",
+    "mesh_build": "generator/motion/meshes.py",
+    "chapter": 17
   },
   "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 17 'most wonderful time', Act 3, 4:02, composition=symmetry.",
   "seat_states": {

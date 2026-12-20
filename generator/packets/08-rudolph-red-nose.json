@@ -4,7 +4,7 @@
   "cover": false,
   "act": 2,
   "act_title": "Hearts",
-  "duration_s": 221.0,
+  "duration_s": 221,
   "duration": "3:41",
   "headline_cast": [
     "resonance"
@@ -15,7 +15,7 @@
   "beat_map": [
     {
       "section": "intro",
-      "start_s": 0.0,
+      "start_s": 0,
       "end_s": 22.1,
       "start_tc": "00:00:00",
       "end_tc": "00:22:02",
@@ -79,7 +79,7 @@
     {
       "section": "outro",
       "start_s": 214.37,
-      "end_s": 221.0,
+      "end_s": 221,
       "start_tc": "03:34:09",
       "end_tc": "03:41:00",
       "start_frame": 5145,
@@ -386,7 +386,12 @@
     "master": "1920x1080",
     "fps": 24,
     "vertical": "1080x1920 reframe on signature moment",
-    "thumbnail": "poster art (tracks 21-23 art pending)"
+    "thumbnail": "artwork/08.jpg",
+    "review": "960x540",
+    "engine": "Sculta 0.4.7",
+    "renderer": "generator/motion/stage3d.cpp",
+    "mesh_build": "generator/motion/meshes.py",
+    "chapter": 8
   },
   "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 8 'Rudolph red nose', Act 2, 3:41, composition=asymmetry.",
   "seat_states": {

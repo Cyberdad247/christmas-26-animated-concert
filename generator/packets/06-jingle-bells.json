@@ -16,7 +16,7 @@
   "beat_map": [
     {
       "section": "intro",
-      "start_s": 0.0,
+      "start_s": 0,
       "end_s": 25.56,
       "start_tc": "00:00:00",
       "end_tc": "00:25:13",
@@ -452,7 +452,12 @@
     "master": "1920x1080",
     "fps": 24,
     "vertical": "1080x1920 reframe on signature moment",
-    "thumbnail": "poster art (tracks 21-23 art pending)"
+    "thumbnail": "artwork/06.jpg",
+    "review": "960x540",
+    "engine": "Sculta 0.4.7",
+    "renderer": "generator/motion/stage3d.cpp",
+    "mesh_build": "generator/motion/meshes.py",
+    "chapter": 6
   },
   "compiler_note": "Packet compiled locally (seat BLOCKED, fallback active). Track 6 'jingle bells', Act 1, 4:16, composition=symmetry.",
   "seat_states": {
