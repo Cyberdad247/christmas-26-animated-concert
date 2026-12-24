@@ -1,0 +1,34 @@
+{
+  "track": 15,
+  "title": "Alone December",
+  "artist": "Sir Julián Sol",
+  "privacy": "private",
+  "engine": {
+    "repository": "https://github.com/antgroup/echomimic_v2",
+    "mode": "semi-body",
+    "gpu": "16-24GB recommended; benchmark required",
+    "revision": null
+  },
+  "pilot": {
+    "duration_seconds": 5,
+    "reference": "private/julian-portrait.png",
+    "audio": "private/julian-pilot.wav",
+    "pose": "private/julian-pose",
+    "output": "output/julian-pilot.mp4"
+  },
+  "master": {
+    "preserve_original_audio": true,
+    "fps": 24,
+    "shot_seconds": 5,
+    "style": "anime-inspired burgundy and gold, winter snow to golden summer memories"
+  },
+  "gates": {
+    "G0": "verify source hashes and model revision",
+    "G1": "verify rights and private execution",
+    "G2": "approve identity and pose",
+    "G3": "verify duration and audio alignment",
+    "G4": "review mouth motion against vocals",
+    "G5": "approve final composite before private release"
+  },
+  "status": "configuration-only; GPU inference pending"
+}
